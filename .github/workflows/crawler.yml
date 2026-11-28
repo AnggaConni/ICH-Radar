@@ -2,7 +2,7 @@ name: ICH Shared Heritage Auto-Crawler
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 19 * * *"
   workflow_dispatch:
     inputs:
       crawl_mode:
@@ -116,11 +116,11 @@ jobs:
           else
             echo "PIPELINE=scheduled_auto" >> "$GITHUB_ENV"
             echo "DATA_ENRICH_LIMIT=2" >> "$GITHUB_ENV"
-            echo "DATA_DISCOVERY_LIMIT=3" >> "$GITHUB_ENV"
+            echo "DATA_DISCOVERY_LIMIT=1" >> "$GITHUB_ENV"
             echo "RESOURCE_ENRICH_LIMIT=1" >> "$GITHUB_ENV"
             echo "FREE_DISCOVERY_AI_LIMIT=0" >> "$GITHUB_ENV"
             echo "DEEPSEEK_PROMOTION_LIMIT=1" >> "$GITHUB_ENV"
-            echo "Scheduled run: Main ICH discovery/enrichment + autonomous RSS preservation."
+            echo "Scheduled run: conservative daily ICH discovery/enrichment + read-only quality audit."
           fi
 
       - name: Validate Python syntax
@@ -164,11 +164,9 @@ jobs:
           elif [ "$PIPELINE" = "scheduled_auto" ]; then
             echo "=== SCHEDULED STAGE 1/2: MAIN ICH DISCOVERY + ENRICHMENT ==="
             CRAWL_MODE=data_only DATA_ENRICH_LIMIT="$DATA_ENRICH_LIMIT" DATA_DISCOVERY_LIMIT="$DATA_DISCOVERY_LIMIT" python scraper.py
-            echo "=== SCHEDULED STAGE 2/3: MULTI-PROVIDER WEB DISCOVERY ==="
-            python web_search_discovery.py
-            echo "=== SCHEDULED STAGE 3/3: RSS PRESERVATION + PROMOTION ==="
-            PROMOTE_TO_MAIN_ARCHIVE=1 DEEPSEEK_PROMOTION_LIMIT="$DEEPSEEK_PROMOTION_LIMIT" FREE_DISCOVERY_AI_LIMIT=0 python free_discovery.py
-          else
+            echo "=== SCHEDULED STAGE 2/2: READ-ONLY INVENTORY QUALITY AUDIT ==="
+            python inventory_quality_audit.py
+                    else
             CRAWL_MODE="$PIPELINE" DATA_ENRICH_LIMIT="$DATA_ENRICH_LIMIT" DATA_DISCOVERY_LIMIT="$DATA_DISCOVERY_LIMIT" RESOURCE_ENRICH_LIMIT="$RESOURCE_ENRICH_LIMIT" python scraper.py
           fi
 
