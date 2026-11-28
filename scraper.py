@@ -428,7 +428,7 @@ class GeminiQuotaExhausted(RuntimeError):
     """Project quota/billing allowance is exhausted; stop this run cleanly."""
 
 
-def call_gemini(api_key, prompt, model="gemini-3.8-flash", max_output_tokens=8192):
+def call_gemini(api_key, prompt, model="gemini-3.8-flash", max_output_tokens=4096):
     """Call Gemini text-only; external search providers supply evidence."""
     # Groq is the primary inference provider; Gemini remains a fallback.
     groq_key = os.getenv("GROQ_API_KEY", "").strip()
@@ -592,7 +592,7 @@ def call_gemini(api_key, prompt, model="gemini-3.8-flash", max_output_tokens=819
     return None
 
 def call_ai(api_key, prompt, model="gemini-3.8-flash", max_output_tokens=8192):
-    """Groq/Gemini inference with OrcaRouter automatic-routing fallback."""
+    """Groq/Gemini inference with best-effort OrcaRouter free fallback."""
     try:
         result = call_gemini(api_key, prompt, model=model, max_output_tokens=max_output_tokens)
         if result is not None:
@@ -606,17 +606,17 @@ def call_ai(api_key, prompt, model="gemini-3.8-flash", max_output_tokens=8192):
             response = requests.post(
                 "https://api.orcarouter.ai/v1/chat/completions",
                 headers={"Authorization": "Bearer " + orca_key, "Content-Type": "application/json"},
-                json={"model": "orcarouter/auto", "messages": [{"role": "user", "content": prompt}],
+                json={"model": "orcarouter/free", "messages": [{"role": "user", "content": prompt}],
                       "temperature": 0, "response_format": {"type": "json_object"},
                       "max_tokens": max_output_tokens},
                 timeout=120)
             response.raise_for_status()
             content = response.json()["choices"][0]["message"]["content"]
             result = json.loads(content)
-            log.info("AI inference succeeded with OrcaRouter (orcarouter/auto).")
+            log.info("AI inference succeeded with OrcaRouter Free.")
             return result
         except Exception as exc:
-            log.error("OrcaRouter fallback failed: %s", str(exc)[:250])
+            log.warning("OrcaRouter Free unavailable; skipping AI request (best-effort fallback): %s", str(exc)[:250])
     else:
         log.warning("OrcaRouter fallback unavailable: ORCA_KEY not configured.")
     return None
@@ -751,7 +751,7 @@ Set "categories_valid" to true only when at least one selected category is clear
         if not evidence:
             log.warning("No retrieved evidence for %s; preserving the existing record without AI enrichment.", element_name)
             continue
-        updated_item = call_ai(api_key, prompt, model="gemini-3.8-flash", max_output_tokens=4096)
+        updated_item = call_ai(api_key, prompt, model="gemini-3.8-flash", max_output_tokens=2048)
         if updated_item and isinstance(updated_item, dict):
             allowed_sources = set(current_sources) | {entry.get("url") for entry in evidence if entry.get("url")}
             proposed_sources = updated_item.get("source_urls", [])
@@ -844,8 +844,8 @@ def discover_new_items(api_key, inventory, max_items=None):
         existing_names = [item.get("element_name", "").lower() for item in inventory]
         target = random.choice(KEYWORDS)
         log.info(f"Discovery Phase [{i+1}/{max_discoveries_per_run}] Targeting: {target}")
-        evidence, evidence_errors = search_evidence(f"{target} intangible cultural heritage tradition", max_items=6)
-        evidence_block = "\n".join(f"- {entry.get('title','')} | {entry.get('provider','')} | {entry.get('url','')}\n{entry.get('text','')[:2500]}" for entry in evidence)
+        evidence, evidence_errors = search_evidence(f"{target} intangible cultural heritage tradition", max_items=4)
+        evidence_block = "\n".join(f"- {entry.get('title','')} | {entry.get('provider','')} | {entry.get('url','')}\n{entry.get('text','')[:900]}" for entry in evidence)
         if not evidence:
             log.warning("No evidence returned for keyword '%s'; skipping AI discovery.", target)
             continue
@@ -926,7 +926,7 @@ Explain the mechanism in "drr_mechanism".
         ]
         """
         
-        raw_response = call_ai(api_key, prompt, model="gemini-3.8-flash")
+        raw_response = call_ai(api_key, prompt, model="gemini-3.8-flash", max_output_tokens=2048)
         new_items = normalize_discovery_candidates(raw_response)
         if new_items is None:
             log.warning("Discovery response format mismatch: expected candidate array/object; got %s. Preview: %s",
