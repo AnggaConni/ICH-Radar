@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:58:08.840954+00:00",
+  "generated_at": "2026-11-28T20:15:08.221351+00:00",
   "inventory": [
     {
       "id": "ich-2c75579d",
@@ -7,6 +7,13 @@
       "category": "Social Practices & Rituals",
       "thumbnail_url": "https://www.slq.qld.gov.au/__data/assets/image/0006/528399/Bunya-Dreaming-Festival-2020-Jo-Anne-Driessens-Image-18374531100-0001-0029.jpg",
       "country": "Australia"
+    },
+    {
+      "id": "ich-df8d78b4",
+      "element_name": "Khokhloma Painting (Хохломская роспись)",
+      "category": "Traditional Craftsmanship",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Khohloma_set_1996.JPG/1280px-Khohloma_set_1996.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "country": "Russia"
     },
     {
       "id": "ich-86fa28f5",
@@ -693,13 +700,6 @@
       "category": "Culinary Traditions",
       "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Bakar_Batu.jpg/1280px-Bakar_Batu.jpg",
       "country": "Indonesia"
-    },
-    {
-      "id": "ich-d3f94d8f",
-      "element_name": "Ashik Art of Azerbaijan",
-      "category": "Oral Traditions",
-      "thumbnail_url": "https://ich.unesco.org/img/photo/thumb/00253-CLT-08-THS-8588-LRG.jpg",
-      "country": "Azerbaijan"
     }
   ],
   "articles": [
