@@ -1,21 +1,19 @@
 {
-  "generated_at": "2026-11-28T10:02:57.113295+00:00",
-  "inventory_total": 361,
+  "generated_at": "2026-11-29T00:14:04.549904+00:00",
+  "inventory_total": 362,
   "completion_status_counts": {
-    "COMPLETE": 360,
-    "UNSET": 1
+    "COMPLETE": 361,
+    "INCOMPLETE": 1
   },
   "missing_field_counts": {
     "drr_classification": 311,
     "hazard_categories": 311,
-    "province_or_region": 34,
+    "province_or_region": 35,
     "coordinates": 3,
-    "materials_or_tools": 3,
-    "process_or_recipe": 2,
-    "shared_heritage_metadata": 1
+    "materials_or_tools": 1
   },
-  "average_content_completeness_percent": 93.46,
-  "average_evidence_coverage_percent": 97.23,
+  "average_content_completeness_percent": 93.58,
+  "average_evidence_coverage_percent": 97.38,
   "records_with_gaps": 320,
   "gap_patterns_top_20": [
     {
@@ -37,7 +35,7 @@
       "missing_fields": [
         "province_or_region"
       ],
-      "count": 7
+      "count": 9
     },
     {
       "missing_fields": [
@@ -63,105 +61,9 @@
         "hazard_categories"
       ],
       "count": 1
-    },
-    {
-      "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "count": 1
-    },
-    {
-      "missing_fields": [
-        "province_or_region",
-        "process_or_recipe",
-        "materials_or_tools",
-        "shared_heritage_metadata"
-      ],
-      "count": 1
     }
   ],
   "enrichment_queue_top_50": [
-    {
-      "id": "ich-be3bda1b",
-      "element_name": "Traditional Burmese greeting ceremony (နှုတ်ဆိုဆင်ခြင်)",
-      "completion_status": "UNSET",
-      "missing_fields": [
-        "province_or_region",
-        "process_or_recipe",
-        "materials_or_tools",
-        "shared_heritage_metadata"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
-        "shared_heritage_metadata": "missing",
-        "drr_classification": "complete",
-        "hazard_categories": "complete"
-      },
-      "content_completeness_percent": 73,
-      "evidence_coverage_percent": 50,
-      "evidence_url_count": 2,
-      "enrichment_priority_score": 26,
-      "priority_fields": [
-        "process_or_recipe",
-        "shared_heritage_metadata",
-        "materials_or_tools",
-        "province_or_region"
-      ],
-      "categories": [
-        "Social Practices & Rituals"
-      ],
-      "country": "Myanmar"
-    },
-    {
-      "id": "ich-5d64cbf7",
-      "element_name": "Merantau (Minangkabau Out-migration Tradition)",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "complete",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "complete",
-        "hazard_categories": "complete"
-      },
-      "content_completeness_percent": 83,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 9,
-      "enrichment_priority_score": 16,
-      "priority_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "categories": [
-        "Social Practices & Rituals",
-        "Oral Traditions",
-        "Culinary Traditions"
-      ],
-      "country": "Indonesia"
-    },
     {
       "id": "ich-5782a6f3",
       "element_name": "Traditional weaving of Al Sadu",
@@ -1901,6 +1803,76 @@
       ],
       "categories": "Culinary Traditions",
       "country": "Ukraine"
+    },
+    {
+      "id": "ich-2ba6c99b",
+      "element_name": "Wayuu Normative System, applied by the Pütchipü'üi (Palabrero)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 4,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Social Practices & Rituals",
+      "country": "Colombia"
+    },
+    {
+      "id": "ich-9996e8fc",
+      "element_name": "Artisanal Talavera Pottery of Puebla and Tlaxcala (Mexico)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 21,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Traditional Craftsmanship",
+      "country": "Mexico"
     }
   ],
   "records": [
@@ -13357,10 +13329,7 @@
       "id": "ich-5d64cbf7",
       "element_name": "Merantau (Minangkabau Out-migration Tradition)",
       "completion_status": "COMPLETE",
-      "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
@@ -13371,20 +13340,17 @@
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 83,
+      "content_completeness_percent": 100,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 9,
-      "enrichment_priority_score": 16,
-      "priority_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
+      "evidence_url_count": 12,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
       "categories": [
         "Social Practices & Rituals",
         "Oral Traditions",
@@ -14466,12 +14432,9 @@
     {
       "id": "ich-be3bda1b",
       "element_name": "Traditional Burmese greeting ceremony (နှုတ်ဆိုဆင်ခြင်)",
-      "completion_status": "UNSET",
+      "completion_status": "COMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "process_or_recipe",
-        "materials_or_tools",
-        "shared_heritage_metadata"
+        "province_or_region"
       ],
       "field_status": {
         "element_name": "complete",
@@ -14483,26 +14446,58 @@
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
-        "shared_heritage_metadata": "missing",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 73,
-      "evidence_coverage_percent": 50,
-      "evidence_url_count": 2,
-      "enrichment_priority_score": 26,
+      "content_completeness_percent": 97,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 5,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "process_or_recipe",
-        "shared_heritage_metadata",
-        "materials_or_tools",
         "province_or_region"
       ],
       "categories": [
         "Social Practices & Rituals"
       ],
       "country": "Myanmar"
+    },
+    {
+      "id": "ich-6ed0cf85",
+      "element_name": "Traditional hand puppetry in Egypt",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "province_or_region"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "missing",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 97,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 4,
+      "enrichment_priority_score": 3,
+      "priority_fields": [
+        "province_or_region"
+      ],
+      "categories": [
+        "Performing Arts"
+      ],
+      "country": "Egypt"
     }
   ]
 }
