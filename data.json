@@ -24919,7 +24919,11 @@
         "https://ich.unesco.org/en/RL/traditional-weaving-of-al-sadu-01586",
         "https://saudicultures.com/discover-al-sadu-the-art-of-traditional-arabian-weaving/",
         "https://www.abudhabiculture.ae/en/experience/heritage/al-sadu",
-        "https://www.alsadusociety.org/al-sadu-weaving-in-kuwait"
+        "https://www.alsadusociety.org/al-sadu-weaving-in-kuwait",
+        "https://archiqoo.com/unesco/intangible_sub_lists.php?uw_country=kuwait&subsite=traditional_weaving_of_al_sadu",
+        "https://brill.com/display/book/9789004435926/BP000012.xml",
+        "https://pdfs.semanticscholar.org/991f/42e17f03a9f8a2a3e8377b9f0b4b467b59bf.pdf",
+        "https://ksaforunesco.org/heritages/al-sadu-traditional-weaving"
       ],
       "scraped_at": "2026-04-27T01:49:27.361069Z",
       "location": {
@@ -24940,7 +24944,12 @@
           "women's craft",
           "Arabian Peninsula",
           "intangible cultural heritage"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_relevance": false
       },
       "resume_tata_cara": {
         "type": "Warp-faced plain weave on a horizontal ground loom",
@@ -25069,6 +25078,29 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "coordinates",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "province_or_region",
+          "coordinates",
+          "hazard_categories"
+        ],
+        "checked_at": "2026-11-30T01:07:00.408478Z"
       }
     },
     {
@@ -40203,7 +40235,7 @@
     {
       "id": "ich-4bb465e2",
       "element_name": "The Legend of Lake Toba",
-      "category": "Oral Traditions",
+      "category": "Culinary Traditions",
       "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Legenda_Danau_Toba.png/500px-Legenda_Danau_Toba.png",
       "source_urls": [
         "https://en.wikipedia.org/wiki/Lake_Toba",
@@ -40228,7 +40260,7 @@
       "resume_analisa": {
         "description": "The Legend of Lake Toba is a famous Indonesian folktale from North Sumatra that explains the origin of Lake Toba and Samosir Island. It tells the story of a poor farmer named Toba who catches a magical fish that transforms into a beautiful woman. They marry under the condition that Toba never reveals her true identity. They have a son, but Toba eventually breaks his promise in a fit of anger, leading to a catastrophic flood that forms the vast lake and the island in its center.",
         "cultural_significance": "This legend is a cornerstone for the Batak community, symbolizing themes of loyalty, betrayal, and supernatural intervention. It emphasizes the importance of keeping promises and highlights the dire consequences of breaking them, reflecting cultural values of integrity and accountability. The narrative also underscores the spiritual and moral interconnectedness of human emotions with nature, suggesting that human transgressions can lead to natural calamities. For the indigenous Batak people, Lake Toba is considered the source and soul of their life and land.",
-        "drr_relevance": true,
+        "drr_relevance": false,
         "drr_mechanism": "The legend serves as a cautionary tale, implicitly promoting responsible behavior and respect for the environment by depicting a catastrophic flood as a consequence of human actions and broken promises. This narrative fosters a harmonious relationship with nature, contributing to ecological resilience and indirectly to disaster risk reduction by discouraging actions that could lead to environmental degradation. The story's moral lesson about the severe consequences of disrespect for nature can be seen as a traditional way of understanding and communicating the potential for natural disasters and the importance of ethical conduct. Furthermore, the cultural values of the Batak Toba tribe, as influenced by their deep connection to Lake Toba, foster the sustainability of the lake's ecosystem services, including protection against environmental threats.",
         "gemini_tags": [
           "Folklore",
@@ -40239,7 +40271,11 @@
           "Moral Tale",
           "Environmental Ethics",
           "Disaster Myth"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": []
       },
       "resume_tata_cara": {
         "type": "narrative_sequence",
@@ -40257,8 +40293,14 @@
       },
       "shared_heritage_detection": {
         "is_shared": false,
-        "confidence_score": null,
-        "related_elements": []
+        "confidence_score": 0.95,
+        "related_elements": [
+          {
+            "country": "...",
+            "element_name": "...",
+            "relationship_reason": "..."
+          }
+        ]
       },
       "completion_status": "COMPLETE",
       "resource_enriched_at": null,
@@ -40334,6 +40376,27 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Culinary Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "materials_or_tools",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "materials_or_tools",
+          "hazard_categories"
+        ],
+        "checked_at": "2026-11-30T01:07:22.480826Z"
       }
     },
     {
@@ -67212,19 +67275,19 @@
     }
   ],
   "summary": {
-    "generated_at": "2026-11-29T00:14:04.416511Z",
+    "generated_at": "2026-11-30T01:07:38.484703Z",
     "total_ich_elements": 362,
     "complete_records": 361,
     "incomplete_records": 1,
     "categories_breakdown": {
       "Traditional Craftsmanship": 127,
       "Social Practices & Rituals": 101,
-      "Culinary Traditions": 62,
+      "Culinary Traditions": 63,
       "Culinary Traditions | Social Practices & Rituals": 4,
       "Performing Arts": 44,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
-      "Oral Traditions": 44,
+      "Oral Traditions": 43,
       "Traditional Craftsmanship | Social Practices & Rituals | Culinary Traditions": 1,
       "Traditional Community Practice": 1,
       "Traditional Craftsmanship | Social Practices & Rituals": 3,
