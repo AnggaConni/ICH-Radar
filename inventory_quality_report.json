@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-30T01:07:38.665148+00:00",
+  "generated_at": "2026-12-01T08:52:15.809681+00:00",
   "inventory_total": 362,
   "completion_status_counts": {
     "COMPLETE": 361,
     "INCOMPLETE": 1
   },
   "missing_field_counts": {
-    "drr_classification": 309,
-    "hazard_categories": 309,
-    "province_or_region": 35,
+    "drr_classification": 307,
+    "hazard_categories": 307,
+    "province_or_region": 33,
     "coordinates": 3,
     "materials_or_tools": 1
   },
-  "average_content_completeness_percent": 93.62,
-  "average_evidence_coverage_percent": 97.38,
-  "records_with_gaps": 320,
+  "average_content_completeness_percent": 93.69,
+  "average_evidence_coverage_percent": 97.44,
+  "records_with_gaps": 318,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -29,7 +29,7 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 25
+      "count": 23
     },
     {
       "missing_fields": [
@@ -60,80 +60,6 @@
     }
   ],
   "enrichment_queue_top_50": [
-    {
-      "id": "ich-b0f059df",
-      "element_name": "Thanaka Face Painting",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 4,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Social Practices & Rituals",
-      "country": "Myanmar"
-    },
-    {
-      "id": "ich-5a6ba7da",
-      "element_name": "La Chandeleur and Crêpes",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 75,
-      "evidence_url_count": 3,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Culinary Traditions | Social Practices & Rituals",
-      "country": "France"
-    },
     {
       "id": "ich-16ef557c",
       "element_name": "Kānga pirau",
@@ -1863,6 +1789,76 @@
       ],
       "categories": "Social Practices & Rituals",
       "country": "France"
+    },
+    {
+      "id": "ich-ec3ba85b",
+      "element_name": "Ajrak (Block Printing)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 19,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Traditional Craftsmanship",
+      "country": "Pakistan"
+    },
+    {
+      "id": "ich-f2cfba96",
+      "element_name": "Pinisi Boat Building",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 13,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Traditional Craftsmanship",
+      "country": "Indonesia"
     }
   ],
   "records": [
@@ -1905,15 +1901,11 @@
       "id": "ich-b0f059df",
       "element_name": "Thanaka Face Painting",
       "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -1923,19 +1915,18 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 100,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 4,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+      "evidence_url_count": 8,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Social Practices & Rituals",
+        "Traditional Craftsmanship"
       ],
-      "categories": "Social Practices & Rituals",
       "country": "Myanmar"
     },
     {
@@ -2257,15 +2248,11 @@
       "id": "ich-5a6ba7da",
       "element_name": "La Chandeleur and Crêpes",
       "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -2275,19 +2262,17 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 75,
-      "evidence_url_count": 3,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+      "content_completeness_percent": 100,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 7,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Culinary Traditions"
       ],
-      "categories": "Culinary Traditions | Social Practices & Rituals",
       "country": "France"
     },
     {

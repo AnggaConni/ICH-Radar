@@ -313,14 +313,22 @@
         "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS2QTg9ef42kvZPVZZe_QbhidLUQ8u06_7gNW-EQH1uNwsgAVh_dLRcdjGlaug5OPQvvyV79f13t7MvMlNtuMU-oxoVfMKc3Til5nSeIIy2QCSWhZij0FSdfy2u5oSySQfC2Su3JTAyTFBbusxiLqS5HsoVri4c0FWB5f7dttFgg==",
         "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuesEtxol6C1qf23Q1lX3cOZ4_p9a8UHIliKhgDsO4pHKBOwYykscz-Ci8KQ1JuViskJOnnSLcPCye5enAB8YgE36MoLR43oYwXESO0aRtKnUggvQDOMVAq-v1kvn72khUzqyX8vYvaSUu_5ZSS0Ez",
         "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGaf_aY3IugpvfULIs1QHEutEoMduAVnF2ZQ1JjJv5qvy-RycrF6tniljeJtazH3PNvn8wZAZgztkIMAGwQDxVF0LFpGff0rcAJNlAaye_KDuc-IjHwDhrDPUPWiznbbr_0MPYfJpBlc8RHRC3Bh3euBI0klHaoqO_AbCm6LM=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgeY6gaBusZ3rWGe6Q-SqsKBUOZsgqFyDJmvKMfYz2NycSew2KZXE2sfQcIXwDyQYXETTZsn70aMu0d0u-LVXuncaee4It6zaHCaA5WWR9o93nFJIgpWNi8Cvvy81My5OkJlZN3IVElx3FKVv5mYt_heKa6pY="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgeY6gaBusZ3rWGe6Q-SqsKBUOZsgqFyDJmvKMfYz2NycSew2KZXE2sfQcIXwDyQYXETTZsn70aMu0d0u-LVXuncaee4It6zaHCaA5WWR9o93nFJIgpWNi8Cvvy81My5OkJlZN3IVElx3FKVv5mYt_heKa6pY=",
+        "https://globerovers.com/thanaka-thanakhar-painted-faces-myanmar-burma",
+        "https://en.wikipedia.org/wiki/Thanaka",
+        "https://www.gnlm.com.mm/myanma-thanaka-a-natural-cosmetic-and-a-cultural-heritage",
+        "https://www.moi.gov.mm/moi:eng/news/6725"
       ],
       "scraped_at": "2026-03-13T05:28:12.334524Z",
       "location": {
         "country": "Myanmar",
-        "provinces": [],
-        "lat": 19.7633,
-        "lng": 96.0785
+        "provinces": [
+          "Bagan Region",
+          "Mandalay Region",
+          "Bago Region"
+        ],
+        "lat": 17.1750495,
+        "lng": 95.9999652
       },
       "resume_analisa": {
         "description": "Thanaka is a pale yellow paste applied to the faces of women and children in Myanmar. It is derived from the bark of a medicinal tree, primarily found in the hill country of Myanmar. The paste is applied in various patterns, ranging from streaks along the cheekbones to full face masks extending from chin to forehead.",
@@ -333,7 +341,12 @@
           "Sun protection",
           "Ritual",
           "Herbal remedy"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_relevance": false
       },
       "resume_tata_cara": {
         "type": "Traditional Cosmetic Application",
@@ -650,7 +663,29 @@
       },
       "thumbnail_status": "incomplete",
       "thumbnail_last_checked": "2026-11-28T08:24:53.241318+00:00",
-      "thumbnail_error": "404 Client Error: Not Found for url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgeY6gaBusZ3rWGe6Q-SqsKBUOZsgqFyDJmvKMfYz2NycSew2KZXE2sfQcIXwDyQYXETTZsn70aMu0d0u-LVXuncaee4It"
+      "thumbnail_error": "404 Client Error: Not Found for url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgeY6gaBusZ3rWGe6Q-SqsKBUOZsgqFyDJmvKMfYz2NycSew2KZXE2sfQcIXwDyQYXETTZsn70aMu0d0u-LVXuncaee4It",
+      "categories": [
+        "Social Practices & Rituals",
+        "Traditional Craftsmanship"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-01T08:51:29.083562Z"
+      }
     },
     {
       "id": "ich-ec6118ad",
@@ -2750,19 +2785,25 @@
     {
       "id": "ich-5a6ba7da",
       "element_name": "La Chandeleur and Crêpes",
-      "category": "Culinary Traditions | Social Practices & Rituals",
+      "category": "Culinary Traditions",
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//couleurnature.com/blogs/news/la-chandeleur-a-delicious-french-tradition&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
         "https://couleurnature.com/blogs/news/la-chandeleur-a-delicious-french-tradition",
         "https://www.accentfrancais.com/en/french-culture/la-chandeleur-the-pancake-festival",
-        "https://www.tastefrance.com/us/france/articles/la-chandeleur-frances-festive-day-crepes-and-fortune"
+        "https://www.tastefrance.com/us/france/articles/la-chandeleur-frances-festive-day-crepes-and-fortune",
+        "https://monpanierlatin.co.uk/blogs/mpl-blog/la-chandeleur-what-is-la-chandeleur",
+        "https://cosetteinfrance.com/la-chandeleur-france-crepe-tradition",
+        "https://atlangue.com/fr/chandeleur-grande-degustation-crepes",
+        "https://www.hautsdefrance.fr/les-crepes-au-bon-gout-des-hauts-de-france"
       ],
       "scraped_at": "2026-03-13T07:17:46.002509Z",
       "location": {
         "country": "France",
-        "provinces": [],
-        "lat": 46.2276,
-        "lng": 2.2137
+        "provinces": [
+          "Hauts-de-France"
+        ],
+        "lat": 46.603354,
+        "lng": 1.8883335
       },
       "resume_analisa": {
         "description": "La Chandeleur, also known as Candlemas, is a traditional French holiday celebrated annually on February 2nd. It is widely recognized as 'Crêpe Day,' where families and friends gather to make and enjoy crêpes. This celebration is a blend of ancient pagan rituals, Christian traditions, and culinary customs. The round, golden shape of the crêpes symbolizes the sun and the return of light after the long winter months, embodying hope for spring and a bountiful harvest.",
@@ -2780,7 +2821,13 @@
           "Family Tradition",
           "Harvest Symbolism",
           "Good Luck Ritual"
-        ]
+        ],
+        "drr_category": "Social Cohesion & Mutual Aid",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Indirectly Related to DRR",
+        "drr_mechanism": "The tradition of gathering families and communities to make and share crêpes on La Chandeleur strengthens social bonds and mutual support networks, which can enhance community resilience and capacity to respond collectively during disasters, even though it does not directly mitigate specific hazards.",
+        "hazard_categories": [],
+        "drr_relevance": true
       },
       "resume_tata_cara": {
         "type": "Culinary Recipe",
@@ -3100,6 +3147,27 @@
         "reviewed_at": null,
         "last_checked_at": "2026-10-09T12:54:53.712901Z",
         "last_error": null
+      },
+      "categories": [
+        "Culinary Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-01T08:51:54.307390Z"
       }
     },
     {
@@ -67275,15 +67343,14 @@
     }
   ],
   "summary": {
-    "generated_at": "2026-11-30T01:07:38.484703Z",
+    "generated_at": "2026-12-01T08:52:15.635258Z",
     "total_ich_elements": 362,
     "complete_records": 361,
     "incomplete_records": 1,
     "categories_breakdown": {
-      "Traditional Craftsmanship": 127,
+      "Traditional Craftsmanship": 128,
       "Social Practices & Rituals": 101,
-      "Culinary Traditions": 63,
-      "Culinary Traditions | Social Practices & Rituals": 4,
+      "Culinary Traditions": 64,
       "Performing Arts": 44,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
@@ -67293,6 +67360,7 @@
       "Traditional Craftsmanship | Social Practices & Rituals": 3,
       "Social Practices & Rituals | Culinary Traditions": 2,
       "Social Practices & Rituals | Traditional Craftsmanship": 1,
+      "Culinary Traditions | Social Practices & Rituals": 3,
       "Performing Arts | Traditional Craftsmanship": 2,
       "Social Practices & Rituals | Traditional Craftsmanship | Culinary Traditions": 1,
       "Oral Traditions | Performing Arts | Social Practices & Rituals": 3,
