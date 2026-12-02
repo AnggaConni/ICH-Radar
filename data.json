@@ -5584,7 +5584,8 @@
         "https://www.tepapa.govt.nz/discover-collections/read-watch-play/maori/traditional-maori-food-gathering",
         "https://christchurchcitylibraries.com/learning/maori/kai/",
         "https://en.wikipedia.org/wiki/K%C4%81nga_pirau",
-        "https://www.researchgate.net/publication/268307238_Kaanga_Wai_Development_of_a_Modern_Preservation_Process_for_a_Traditional_Maori_Fermented_Food"
+        "https://www.researchgate.net/publication/268307238_Kaanga_Wai_Development_of_a_Modern_Preservation_Process_for_a_Traditional_Maori_Fermented_Food",
+        "https://teara.govt.nz/mi/kai-maori/page-4"
       ],
       "scraped_at": "2026-03-13T09:45:55.820039Z",
       "location": {
@@ -5604,7 +5605,13 @@
           "Corn",
           "Porridge",
           "New Zealand heritage"
-        ]
+        ],
+        "drr_category": "Resilient Livelihoods & Food Security",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Indirectly Related to DRR",
+        "drr_mechanism": "Fermentation preserves corn for extended periods, providing a stored food source that can sustain communities during periods of scarcity such as drought or post‑disaster food supply disruptions, thereby supporting food security and livelihood resilience.",
+        "hazard_categories": [],
+        "drr_relevance": true
       },
       "resume_tata_cara": {
         "type": "Fermentation",
@@ -5792,6 +5799,27 @@
         "reviewed_at": null,
         "last_checked_at": "2026-10-09T13:05:54.738975Z",
         "last_error": "resource_mapping.human_resources[0] had no valid direct evidence URL and was excluded; resource_mapping.institutional_resources[0] had no valid direct evidence URL and was excluded; value_chain.experience[0] had no valid direct evidence URL and was excluded; value_chain.education[0] had no valid direct evidence URL and was excluded; resource_mobilization.academic[0] had no valid direct evidence URL and was excluded; tourism_potential score reset to 0 because category-specific evidence URLs were absent; creative_industry_potential score reset to 0 because category-specific evidence URLs were absent"
+      },
+      "categories": [
+        "Culinary Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "province_or_region",
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-02T15:27:58.859179Z"
       }
     },
     {
@@ -11909,12 +11937,18 @@
         "https://www.wipo.int/tk/en/tkdl/",
         "https://pib.gov.in/PressReleasePage.aspx?PRID=2010040",
         "https://www.lingayasvidyapeeth.edu.in/indias-first-ai-digital-library-for-medicine/",
-        "https://www.stratjuris.com/blog/yoga-from-traditional-knowledge-to-ipr-yoga-is-no-yo-ga"
+        "https://www.stratjuris.com/blog/yoga-from-traditional-knowledge-to-ipr-yoga-is-no-yo-ga",
+        "https://www.easyayurveda.com/yogasana",
+        "https://en.wikipedia.org/wiki/Yoga_as_exercise",
+        "https://www.sahapedia.org/yoga-it-wasnt-always-about-asanas-and-fitness",
+        "https://en.wikipedia.org/wiki/Asana"
       ],
       "scraped_at": "2026-03-20T08:44:09.471933Z",
       "location": {
         "country": "India",
-        "provinces": [],
+        "provinces": [
+          "Karnataka"
+        ],
         "lat": 22.3511148,
         "lng": 78.6677428
       },
@@ -11930,7 +11964,12 @@
           "Intangible Cultural Heritage",
           "Mind-Body Practice",
           "Ancient Wisdom"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_relevance": false
       },
       "resume_tata_cara": {
         "type": "Holistic Mind-Body Practice",
@@ -12209,6 +12248,27 @@
         "reviewed_at": null,
         "last_checked_at": "2026-10-09T17:07:30.234103Z",
         "last_error": null
+      },
+      "categories": [
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-02T15:28:11.609649Z"
       }
     },
     {
@@ -67343,7 +67403,7 @@
     }
   ],
   "summary": {
-    "generated_at": "2026-12-01T08:52:15.635258Z",
+    "generated_at": "2026-12-02T15:28:44.806656Z",
     "total_ich_elements": 362,
     "complete_records": 361,
     "incomplete_records": 1,
