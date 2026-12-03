@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-02T15:28:44.968958+00:00",
+  "generated_at": "2026-12-03T20:05:56.355391+00:00",
   "inventory_total": 362,
   "completion_status_counts": {
     "COMPLETE": 361,
     "INCOMPLETE": 1
   },
   "missing_field_counts": {
-    "drr_classification": 305,
-    "hazard_categories": 305,
+    "drr_classification": 303,
+    "hazard_categories": 303,
     "province_or_region": 32,
     "coordinates": 3,
     "materials_or_tools": 1
   },
-  "average_content_completeness_percent": 93.74,
+  "average_content_completeness_percent": 93.78,
   "average_evidence_coverage_percent": 97.44,
   "records_with_gaps": 317,
   "gap_patterns_top_20": [
@@ -29,13 +29,13 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 21
+      "count": 19
     },
     {
       "missing_fields": [
         "province_or_region"
       ],
-      "count": 10
+      "count": 12
     },
     {
       "missing_fields": [
@@ -60,80 +60,6 @@
     }
   ],
   "enrichment_queue_top_50": [
-    {
-      "id": "ich-05ceeeb6",
-      "element_name": "Ohaguro",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 13,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Social Practices & Rituals",
-      "country": "Japan"
-    },
-    {
-      "id": "ich-71ec307e",
-      "element_name": "Traditional craftsmanship of the Mongol Ger and its associated customs",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Traditional Craftsmanship",
-      "country": "Mongolia"
-    },
     {
       "id": "ich-f5315716",
       "element_name": "Kithul Madeema / Kithul Kapeema (Tapping Kithul Palm Sap)",
@@ -1855,6 +1781,76 @@
       ],
       "categories": "Performing Arts",
       "country": "China"
+    },
+    {
+      "id": "ich-dabd953b",
+      "element_name": "Harvest ceremony of Saghay village",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Social Practices & Rituals",
+      "country": "Iran"
+    },
+    {
+      "id": "ich-4e044712",
+      "element_name": "Festividad de la Virgen de la Candelaria de Puno",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 5,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Social Practices & Rituals | Performing Arts",
+      "country": "Peru"
     }
   ],
   "records": [
@@ -3672,9 +3668,7 @@
       "element_name": "Ohaguro",
       "completion_status": "COMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
       "field_status": {
         "element_name": "complete",
@@ -3689,19 +3683,19 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 97,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 13,
-      "enrichment_priority_score": 10,
+      "evidence_url_count": 14,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
-      "categories": "Social Practices & Rituals",
+      "categories": [
+        "Social Practices & Rituals"
+      ],
       "country": "Japan"
     },
     {
@@ -4374,9 +4368,7 @@
       "element_name": "Traditional craftsmanship of the Mongol Ger and its associated customs",
       "completion_status": "COMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
       "field_status": {
         "element_name": "complete",
@@ -4391,19 +4383,19 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 97,
       "evidence_coverage_percent": 25,
       "evidence_url_count": 1,
-      "enrichment_priority_score": 10,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
-      "categories": "Traditional Craftsmanship",
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
       "country": "Mongolia"
     },
     {

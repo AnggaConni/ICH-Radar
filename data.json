@@ -13849,7 +13849,8 @@
         "https://www.edopedia.com/edo-a-z/ohaguro-haguro-black-teeth/",
         "https://thestoly.com/the-story-behind-ohaguro-the-japanese-teeth-blackening-custom/",
         "https://lisaswritopia.com/2018/09/10/suffering-for-beauty-ohaguro-the-practice-of-blackening-teeth/",
-        "https://www.uncannyjapan.com/ohaguro/"
+        "https://www.uncannyjapan.com/ohaguro/",
+        "https://heritageofjapan.wordpress.com/2012/08/29/the-ohaguro-the-japanese-teeth-blackening-custom-known-to-have-been-practised-from-the-kofun-period-was-shared-by-ancient-southeast-asian-tribes"
       ],
       "scraped_at": "2026-03-23T01:17:58.099400Z",
       "location": {
@@ -13869,7 +13870,12 @@
           "Dental Health Tradition",
           "Coming-of-Age Ritual",
           "Marital Status Indicator"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_relevance": false
       },
       "resume_tata_cara": {
         "type": "Teeth Dyeing",
@@ -14098,6 +14104,27 @@
         "reviewed_at": null,
         "last_checked_at": "2026-10-15T02:14:37.675201Z",
         "last_error": null
+      },
+      "categories": [
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "province_or_region",
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-03T20:05:21.203484Z"
       }
     },
     {
@@ -19027,7 +19054,13 @@
           "Textile arts",
           "Intangible Cultural Heritage",
           "Communal practice"
-        ]
+        ],
+        "drr_category": "Resilient Housing & Settlement Practices",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Indirectly Related to DRR",
+        "drr_mechanism": "The ger’s lightweight, flexible design and ability to be dismantled and re‑erected allow communities to quickly relocate and maintain shelter after wind‑related events, contributing to housing resilience.",
+        "hazard_categories": [],
+        "drr_relevance": true
       },
       "resume_tata_cara": {
         "type": "Crafting a traditional dwelling (Ger)",
@@ -19310,6 +19343,27 @@
         "reviewed_at": null,
         "last_checked_at": "2026-11-04T03:46:58.181686Z",
         "last_error": null
+      },
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "province_or_region",
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-03T20:05:36.021375Z"
       }
     },
     {
@@ -67403,7 +67457,7 @@
     }
   ],
   "summary": {
-    "generated_at": "2026-12-02T15:28:44.806656Z",
+    "generated_at": "2026-12-03T20:05:56.200797Z",
     "total_ich_elements": 362,
     "complete_records": 361,
     "incomplete_records": 1,
