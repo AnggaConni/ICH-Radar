@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-03T20:05:56.355391+00:00",
+  "generated_at": "2026-12-05T01:34:25.498160+00:00",
   "inventory_total": 362,
   "completion_status_counts": {
     "COMPLETE": 361,
     "INCOMPLETE": 1
   },
   "missing_field_counts": {
-    "drr_classification": 303,
-    "hazard_categories": 303,
+    "drr_classification": 301,
+    "hazard_categories": 301,
     "province_or_region": 32,
     "coordinates": 3,
     "materials_or_tools": 1
   },
-  "average_content_completeness_percent": 93.78,
+  "average_content_completeness_percent": 93.83,
   "average_evidence_coverage_percent": 97.44,
   "records_with_gaps": 317,
   "gap_patterns_top_20": [
@@ -29,21 +29,19 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 19
+      "count": 18
     },
     {
       "missing_fields": [
         "province_or_region"
       ],
-      "count": 12
+      "count": 13
     },
     {
       "missing_fields": [
-        "coordinates",
-        "drr_classification",
-        "hazard_categories"
+        "coordinates"
       ],
-      "count": 2
+      "count": 1
     },
     {
       "missing_fields": [
@@ -57,83 +55,17 @@
         "materials_or_tools"
       ],
       "count": 1
+    },
+    {
+      "missing_fields": [
+        "coordinates",
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "count": 1
     }
   ],
   "enrichment_queue_top_50": [
-    {
-      "id": "ich-f5315716",
-      "element_name": "Kithul Madeema / Kithul Kapeema (Tapping Kithul Palm Sap)",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 75,
-      "evidence_url_count": 3,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Traditional Community Practice",
-      "country": "Sri Lanka"
-    },
-    {
-      "id": "ich-8ebb50f6",
-      "element_name": "Arabic Coffee Rituals (Qahwa)",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "coordinates",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "complete",
-        "coordinates": "missing",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 6,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "coordinates",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Social Practices & Rituals",
-      "country": "Arabian Peninsula and Levant"
-    },
     {
       "id": "ich-6ddf23d7",
       "element_name": "Hilot",
@@ -1851,6 +1783,76 @@
       ],
       "categories": "Social Practices & Rituals | Performing Arts",
       "country": "Peru"
+    },
+    {
+      "id": "ich-ceb08f09",
+      "element_name": "Traditional Medicinal Knowledge and Healing Practices of the Batek People",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 5,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Social Practices & Rituals",
+      "country": "Malaysia"
+    },
+    {
+      "id": "ich-7c3c1098",
+      "element_name": "Traditional Couscous-Making in Kalampaki, Drama",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Culinary Traditions",
+      "country": "Greece"
     }
   ],
   "records": [
@@ -4403,9 +4405,7 @@
       "element_name": "Kithul Madeema / Kithul Kapeema (Tapping Kithul Palm Sap)",
       "completion_status": "COMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
       "field_status": {
         "element_name": "complete",
@@ -4420,19 +4420,19 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 97,
       "evidence_coverage_percent": 75,
       "evidence_url_count": 3,
-      "enrichment_priority_score": 10,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
-      "categories": "Traditional Community Practice",
+      "categories": [
+        "Culinary Traditions"
+      ],
       "country": "Sri Lanka"
     },
     {
@@ -4895,9 +4895,7 @@
       "element_name": "Arabic Coffee Rituals (Qahwa)",
       "completion_status": "COMPLETE",
       "missing_fields": [
-        "coordinates",
-        "drr_classification",
-        "hazard_categories"
+        "coordinates"
       ],
       "field_status": {
         "element_name": "complete",
@@ -4912,19 +4910,19 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 97,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 6,
-      "enrichment_priority_score": 10,
+      "evidence_url_count": 8,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "coordinates",
-        "drr_classification",
-        "hazard_categories"
+        "coordinates"
       ],
-      "categories": "Social Practices & Rituals",
+      "categories": [
+        "Culinary Traditions"
+      ],
       "country": "Arabian Peninsula and Levant"
     },
     {
