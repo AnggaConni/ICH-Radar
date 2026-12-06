@@ -24839,12 +24839,17 @@
         "https://www.thefarmatsanbenito.com/the-filipino-approach-to-wellness-treatments-and-their-deeper-meaning/",
         "https://en.wikipedia.org/wiki/History_of_medicine_in_the_Philippines",
         "https://www.scirp.org/journal/paperinformation.aspx?paperid=100373",
-        "https://www.scribd.com/document/636830701/Indigenous-Healing-Practices"
+        "https://www.scribd.com/document/636830701/Indigenous-Healing-Practices",
+        "https://www.massage-championship-world-tour.com/en/world-massage/philippines/hilot"
       ],
       "scraped_at": "2026-04-26T18:52:34.539860Z",
       "location": {
         "country": "Philippines",
-        "provinces": [],
+        "provinces": [
+          "Luzon",
+          "Visayas",
+          "Mindanao"
+        ],
         "lat": 12.7503486,
         "lng": 122.7312101
       },
@@ -24859,7 +24864,12 @@
           "Herbal Medicine",
           "Spiritual Healing",
           "Indigenous Knowledge"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_relevance": false
       },
       "resume_tata_cara": {
         "type": "Traditional Healing Practice (Therapeutic Massage and Energy Alignment)",
@@ -24974,6 +24984,27 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-06T00:46:45.077526Z"
       }
     },
     {
@@ -27828,12 +27859,17 @@
         "https://cbcn.ca/en/indigenous-traditional-healing",
         "https://nativeamericanconnections.org/traditional-healing/",
         "https://tribaltradeco.com/blogs/tribal-trade-co/important-indigenous-ceremonies",
-        "https://desertbloomhealthcare.com/gems-of-ancient-healing-traditional-native-american-health-practices/"
+        "https://desertbloomhealthcare.com/gems-of-ancient-healing-traditional-native-american-health-practices/",
+        "https://thecanadianencyclopedia.ca/en/article/smudging",
+        "https://en.wikipedia.org/wiki/Smudging"
       ],
       "scraped_at": "2026-05-11T02:06:30.727392Z",
       "location": {
         "country": "Canada, United States",
-        "provinces": [],
+        "provinces": [
+          "British Columbia",
+          "Manitoba"
+        ],
         "lat": 37.6056575,
         "lng": -82.3243095
       },
@@ -27851,7 +27887,13 @@
           "Sacred plants",
           "Holistic health",
           "Smudging"
-        ]
+        ],
+        "drr_category": "Social Cohesion & Mutual Aid",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Indirectly Related to DRR",
+        "drr_mechanism": "The ceremony strengthens community bonds and spiritual well‑being, which can enhance collective coping, mutual aid, and psychological resilience during and after disasters, thereby indirectly supporting disaster risk reduction.",
+        "hazard_categories": [],
+        "drr_relevance": true
       },
       "resume_tata_cara": {
         "type": "Purification Ritual",
@@ -27953,6 +27995,27 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-06T00:46:57.027819Z"
       }
     },
     {
@@ -67513,7 +67576,7 @@
     }
   ],
   "summary": {
-    "generated_at": "2026-12-05T01:34:25.320604Z",
+    "generated_at": "2026-12-06T00:47:19.774636Z",
     "total_ich_elements": 362,
     "complete_records": 361,
     "incomplete_records": 1,

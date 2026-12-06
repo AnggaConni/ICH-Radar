@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-05T01:34:25.498160+00:00",
+  "generated_at": "2026-12-06T00:47:19.957436+00:00",
   "inventory_total": 362,
   "completion_status_counts": {
     "COMPLETE": 361,
     "INCOMPLETE": 1
   },
   "missing_field_counts": {
-    "drr_classification": 301,
-    "hazard_categories": 301,
-    "province_or_region": 32,
+    "drr_classification": 299,
+    "hazard_categories": 299,
+    "province_or_region": 30,
     "coordinates": 3,
     "materials_or_tools": 1
   },
-  "average_content_completeness_percent": 93.83,
+  "average_content_completeness_percent": 93.89,
   "average_evidence_coverage_percent": 97.44,
-  "records_with_gaps": 317,
+  "records_with_gaps": 315,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -29,7 +29,7 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 18
+      "count": 16
     },
     {
       "missing_fields": [
@@ -66,80 +66,6 @@
     }
   ],
   "enrichment_queue_top_50": [
-    {
-      "id": "ich-6ddf23d7",
-      "element_name": "Hilot",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 6,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Social Practices & Rituals",
-      "country": "Philippines"
-    },
-    {
-      "id": "ich-447b4a7f",
-      "element_name": "Smudging Ceremony",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 4,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Social Practices & Rituals",
-      "country": "Canada, United States"
-    },
     {
       "id": "ich-b1961bbc",
       "element_name": "Ukrainian Borscht",
@@ -1853,6 +1779,76 @@
       ],
       "categories": "Culinary Traditions",
       "country": "Greece"
+    },
+    {
+      "id": "ich-35d727fa",
+      "element_name": "Kofar Mata Dye Pits (Kano Indigo Dyeing Tradition)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 16,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Traditional Craftsmanship",
+      "country": "Nigeria"
+    },
+    {
+      "id": "ich-47af1ec4",
+      "element_name": "Suguidanon (Epic Chanting)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 6,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Oral Traditions | Performing Arts",
+      "country": "Philippines"
     }
   ],
   "records": [
@@ -5489,15 +5485,11 @@
       "id": "ich-6ddf23d7",
       "element_name": "Hilot",
       "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -5507,19 +5499,17 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 100,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 6,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+      "evidence_url_count": 7,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Social Practices & Rituals"
       ],
-      "categories": "Social Practices & Rituals",
       "country": "Philippines"
     },
     {
@@ -6123,15 +6113,11 @@
       "id": "ich-447b4a7f",
       "element_name": "Smudging Ceremony",
       "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -6141,19 +6127,17 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 100,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 4,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+      "evidence_url_count": 6,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Social Practices & Rituals"
       ],
-      "categories": "Social Practices & Rituals",
       "country": "Canada, United States"
     },
     {
