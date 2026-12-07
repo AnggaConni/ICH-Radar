@@ -29656,7 +29656,10 @@
         "https://en.wikipedia.org/wiki/Borscht",
         "https://www.veselka.com/history-of-borscht/",
         "https://folklife.si.edu/magazine/history-of-borshch",
-        "https://thepeasantsdaughter.net/ukrainian-borscht-recipe/"
+        "https://thepeasantsdaughter.net/ukrainian-borscht-recipe/",
+        "https://ich.unesco.org/en/news/culture-of-ukrainian-borscht-cooking-inscribed-on-the-list-of-intangible-cultural-heritage-in-need-of-urgent-safeguarding-13412#0",
+        "https://www.i24news.tv/en/news/ukraine-conflict/1656676256-unesco-inscribes-ukrainian-borscht-soup-as-endangered-heritage",
+        "https://www.npr.org/2022/07/01/1109319174/unesco-declares-ukraine-borsch-ukrainian-heritage"
       ],
       "scraped_at": "2026-05-19T02:15:42.369851Z",
       "location": {
@@ -29678,7 +29681,13 @@
           "Eastern European cuisine",
           "diaspora food",
           "UNESCO Intangible Cultural Heritage"
-        ]
+        ],
+        "drr_category": "Social Cohesion & Mutual Aid",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Indirectly Related to DRR",
+        "drr_mechanism": "The practice reinforces social cohesion and collective identity, providing emotional support and community solidarity during the armed conflict, which indirectly enhances community resilience and capacity to cope with disaster impacts.",
+        "hazard_categories": [],
+        "drr_relevance": true
       },
       "resume_tata_cara": {
         "type": "Soup",
@@ -29800,6 +29809,27 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Culinary Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "province_or_region",
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-07T00:58:54.382931Z"
       }
     },
     {
@@ -32793,7 +32823,7 @@
     {
       "id": "ich-8827cc66",
       "element_name": "Kōauau (Māori Flute)",
-      "category": "Traditional Craftsmanship",
+      "category": "Performing Arts",
       "thumbnail_url": "https://images.metmuseum.org/CRDImages/mi/original/89.4.2636_front_CP1.jpg",
       "source_urls": [
         "https://en.wikipedia.org/wiki/Taonga",
@@ -32816,7 +32846,10 @@
         "https://www.massey.ac.nz/~antjcm/koauau.html",
         "https://www.haumanucollective.com/koauau",
         "https://www.tepapa.govt.nz/discover-collections/read-watch-play/maori/maori-musical-instruments-taonga-puoro/koauau-flute",
-        "https://www.jeremycloake.com/koauau"
+        "https://www.jeremycloake.com/koauau",
+        "https://teara.govt.nz/en/maori-musical-instruments-taonga-puoro/page-2",
+        "https://collections.tepapa.govt.nz/object/260365",
+        "https://en.wikipedia.org/wiki/K%C5%8Dauau"
       ],
       "scraped_at": "2026-06-01T02:41:02.348966Z",
       "location": {
@@ -32838,7 +32871,12 @@
           "New Zealand Indigenous Culture",
           "Oral Traditions",
           "Social Practices & Rituals"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_relevance": false
       },
       "resume_tata_cara": {
         "type": "Traditional Craftsmanship (Musical Instrument Making)",
@@ -32866,7 +32904,13 @@
       "shared_heritage_detection": {
         "is_shared": false,
         "confidence_score": 0.0,
-        "related_elements": []
+        "related_elements": [
+          {
+            "country": "New Zealand",
+            "element_name": "Kōauau",
+            "relationship_reason": "Same musical instrument tradition"
+          }
+        ]
       },
       "completion_status": "COMPLETE",
       "resource_enriched_at": null,
@@ -32942,6 +32986,28 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Performing Arts",
+        "Traditional Craftsmanship"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "province_or_region",
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-07T00:59:09.298634Z"
       }
     },
     {
@@ -67573,18 +67639,138 @@
         ],
         "checked_at": "2026-11-29T00:13:28.897580Z"
       }
+    },
+    {
+      "id": "ich-071cf265",
+      "element_name": "Craft of the Miller (Ambacht van de molenaar)",
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "categories_valid": true,
+      "category": "Traditional Craftsmanship",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.unesco.nl/nl/dossier/immaterieel-erfgoed&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://www.unesco.nl/nl/dossier/immaterieel-erfgoed"
+      ],
+      "scraped_at": "2026-12-07T00:59:22.909278Z",
+      "location": {
+        "country": "Netherlands",
+        "provinces": [],
+        "lat": 52.2498783,
+        "lng": 5.5416179
+      },
+      "resume_analisa": {
+        "description": "The craft of the miller encompasses the traditional skills, knowledge, and practices necessary to operate, maintain, and preserve historic wind- and watermills across the Netherlands.",
+        "cultural_significance": "Windmills and watermills hold an iconic place in Dutch national identity, landscape, and cultural history. Millers ensure the transmission of traditional technical craftsmanship and living heritage from one generation to the next.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "immaterieel cultureel erfgoed",
+          "UNESCO",
+          "miller craft",
+          "traditional craftsmanship",
+          "windmills",
+          "Netherlands"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": false,
+        "confidence_score": 0.3,
+        "related_elements": []
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
+      }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-06T00:47:19.774636Z",
-    "total_ich_elements": 362,
+    "generated_at": "2026-12-07T00:59:43.695909Z",
+    "total_ich_elements": 363,
     "complete_records": 361,
-    "incomplete_records": 1,
+    "incomplete_records": 2,
     "categories_breakdown": {
-      "Traditional Craftsmanship": 128,
+      "Traditional Craftsmanship": 129,
       "Social Practices & Rituals": 100,
       "Culinary Traditions": 66,
-      "Performing Arts": 44,
+      "Performing Arts": 45,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
       "Oral Traditions": 43,

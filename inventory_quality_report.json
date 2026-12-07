@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-06T00:47:19.957436+00:00",
-  "inventory_total": 362,
+  "generated_at": "2026-12-07T00:59:43.875533+00:00",
+  "inventory_total": 363,
   "completion_status_counts": {
     "COMPLETE": 361,
-    "INCOMPLETE": 1
+    "INCOMPLETE": 2
   },
   "missing_field_counts": {
-    "drr_classification": 299,
-    "hazard_categories": 299,
-    "province_or_region": 30,
+    "drr_classification": 297,
+    "hazard_categories": 297,
+    "province_or_region": 31,
     "coordinates": 3,
-    "materials_or_tools": 1
+    "materials_or_tools": 2,
+    "process_or_recipe": 1
   },
   "average_content_completeness_percent": 93.89,
-  "average_evidence_coverage_percent": 97.44,
-  "records_with_gaps": 315,
+  "average_evidence_coverage_percent": 97.25,
+  "records_with_gaps": 316,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -25,17 +26,17 @@
     },
     {
       "missing_fields": [
+        "province_or_region"
+      ],
+      "count": 15
+    },
+    {
+      "missing_fields": [
         "province_or_region",
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 16
-    },
-    {
-      "missing_fields": [
-        "province_or_region"
-      ],
-      "count": 13
+      "count": 14
     },
     {
       "missing_fields": [
@@ -63,17 +64,25 @@
         "hazard_categories"
       ],
       "count": 1
+    },
+    {
+      "missing_fields": [
+        "province_or_region",
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "count": 1
     }
   ],
   "enrichment_queue_top_50": [
     {
-      "id": "ich-b1961bbc",
-      "element_name": "Ukrainian Borscht",
-      "completion_status": "COMPLETE",
+      "id": "ich-071cf265",
+      "element_name": "Craft of the Miller (Ambacht van de molenaar)",
+      "completion_status": "INCOMPLETE",
       "missing_fields": [
         "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "process_or_recipe",
+        "materials_or_tools"
       ],
       "field_status": {
         "element_name": "complete",
@@ -85,60 +94,25 @@
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 7,
-      "enrichment_priority_score": 10,
+      "content_completeness_percent": 80,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 19,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "process_or_recipe",
+        "materials_or_tools",
+        "province_or_region"
       ],
-      "categories": "Culinary Traditions",
-      "country": "Ukraine"
-    },
-    {
-      "id": "ich-8827cc66",
-      "element_name": "Kōauau (Māori Flute)",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+      "categories": [
+        "Traditional Craftsmanship"
       ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 21,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Traditional Craftsmanship",
-      "country": "New Zealand"
+      "country": "Netherlands"
     },
     {
       "id": "ich-4c1f702a",
@@ -1849,6 +1823,41 @@
       ],
       "categories": "Oral Traditions | Performing Arts",
       "country": "Philippines"
+    },
+    {
+      "id": "ich-e8c9a11f",
+      "element_name": "Nanjing Yunjin Brocade",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 12,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Traditional Craftsmanship",
+      "country": "China"
     }
   ],
   "records": [
@@ -6495,9 +6504,7 @@
       "element_name": "Ukrainian Borscht",
       "completion_status": "COMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
       "field_status": {
         "element_name": "complete",
@@ -6512,19 +6519,19 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 97,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 7,
-      "enrichment_priority_score": 10,
+      "evidence_url_count": 10,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
-      "categories": "Culinary Traditions",
+      "categories": [
+        "Culinary Traditions"
+      ],
       "country": "Ukraine"
     },
     {
@@ -7162,9 +7169,7 @@
       "element_name": "Kōauau (Māori Flute)",
       "completion_status": "COMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
       "field_status": {
         "element_name": "complete",
@@ -7179,19 +7184,20 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 97,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 21,
-      "enrichment_priority_score": 10,
+      "evidence_url_count": 24,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
-      "categories": "Traditional Craftsmanship",
+      "categories": [
+        "Performing Arts",
+        "Traditional Craftsmanship"
+      ],
       "country": "New Zealand"
     },
     {
@@ -14431,6 +14437,45 @@
         "Performing Arts"
       ],
       "country": "Egypt"
+    },
+    {
+      "id": "ich-071cf265",
+      "element_name": "Craft of the Miller (Ambacht van de molenaar)",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "province_or_region",
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "missing",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 80,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 19,
+      "priority_fields": [
+        "process_or_recipe",
+        "materials_or_tools",
+        "province_or_region"
+      ],
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "country": "Netherlands"
     }
   ]
 }
