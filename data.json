@@ -33567,7 +33567,8 @@
         "https://www.tehrantimes.com/news/479633/A-view-of-Iranian-intangible-cultural-elements-on-UNESCO-list",
         "https://ich.unesco.org/en/multimedia/naqqali-iranian-dramatic-story-telling-0053500007",
         "https://ich.unesco.org/doc/src/6COM-8.9-Decision-EN.pdf",
-        "https://grokipedia.org/wiki/Naqqali"
+        "https://grokipedia.org/wiki/Naqqali",
+        "https://heritova.org/archive/naqqali-persian-dramatic-storytelling"
       ],
       "scraped_at": "2026-06-05T02:16:00Z",
       "location": {
@@ -33590,7 +33591,12 @@
           "Cultural Heritage",
           "Shahnameh",
           "Intangible Cultural Heritage"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_relevance": false
       },
       "resume_tata_cara": {
         "type": "Performance Art",
@@ -33706,6 +33712,28 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Performing Arts",
+        "Oral Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "province_or_region",
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-08T06:22:25.478761Z"
       }
     },
     {
@@ -67651,12 +67679,28 @@
       "category_valid": true,
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.unesco.nl/nl/dossier/immaterieel-erfgoed&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
-        "https://www.unesco.nl/nl/dossier/immaterieel-erfgoed"
+        "https://www.unesco.nl/nl/dossier/immaterieel-erfgoed",
+        "https://ich.unesco.org/en/RL/craft-of-the-miller-operating-windmills-and-watermills-01265",
+        "https://gildevanmolenaars.nl/vereniging/internationaal/craft-of-the-miller",
+        "https://heavenly-holland.com/unesco-intangible-cultural-heritage"
       ],
       "scraped_at": "2026-12-07T00:59:22.909278Z",
       "location": {
         "country": "Netherlands",
-        "provinces": [],
+        "provinces": [
+          "Friesland",
+          "Groningen",
+          "Drenthe",
+          "Overijssel",
+          "Gelderland",
+          "Utrecht",
+          "Flevoland",
+          "North Holland",
+          "South Holland",
+          "Zeeland",
+          "North Brabant",
+          "Limburg"
+        ],
         "lat": 52.2498783,
         "lng": 5.5416179
       },
@@ -67678,13 +67722,172 @@
         ],
         "drr_relevance": false
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "crafting_process",
+        "materials_and_tools": [],
+        "step_by_step": [
+          "Operate the windmill or watermill to harness wind or water energy",
+          "Adjust the mill’s mechanisms (sails, gears, millstones) for grinding or other processing tasks",
+          "Perform routine maintenance and repairs to keep the mill in good working order"
+        ]
+      },
       "shared_heritage_detection": {
         "is_shared": false,
         "confidence_score": 0.3,
-        "related_elements": []
+        "related_elements": [
+          {
+            "country": "...",
+            "element_name": "...",
+            "relationship_reason": "..."
+          }
+        ]
       },
       "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "process_or_recipe"
+        ],
+        "remaining_fields": [
+          "materials_or_tools"
+        ],
+        "checked_at": "2026-12-08T06:22:07.540036Z"
+      }
+    },
+    {
+      "id": "ich-8d5d83a9",
+      "element_name": "Carnival of Binche",
+      "categories": [
+        "Social Practices & Rituals",
+        "Performing Arts"
+      ],
+      "categories_valid": true,
+      "category": "Social Practices & Rituals",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//ich.unesco.org/en/social-practices-rituals-and-00055&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://ich.unesco.org/en/social-practices-rituals-and-00055",
+        "https://ich.unesco.org/debug/en/social-practices-rituals-and-00055"
+      ],
+      "scraped_at": "2026-12-08T06:22:44.766950Z",
+      "location": {
+        "country": "Belgium",
+        "provinces": [
+          "Hainaut"
+        ],
+        "lat": 50.36192,
+        "lng": 4.125217
+      },
+      "resume_analisa": {
+        "description": "The Carnival of Binche is a prominent festive celebration and ritual tradition taking place annually before Lent in the town of Binche, Belgium. Featured as an archetype of social practices, rituals, and festive events, the event brings together the entire community through music, dance, elaborate costumed processions, and public celebrations.",
+        "cultural_significance": "The carnival serves as a vital marker of communal identity, history, and seasonal transition, marking the end of winter and approaching spring. It fosters social unity across the local population through shared festive traditions, rituals, and collective remembrance.",
+        "drr_category": "Social Cohesion & Mutual Aid",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "Carnival of Binche",
+          "Social Practices",
+          "Rituals",
+          "Festive Events",
+          "Belgium"
+        ],
+        "drr_relevance": true
+      },
+      "resume_tata_cara": null,
+      "completion_status": "INCOMPLETE",
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.85,
+        "related_elements": [
+          {
+            "country": "France",
+            "element_name": "Carnival traditions of Northern France and Wallonia",
+            "relationship_reason": "Shares deep regional and historical roots in traditional pre-Lenten carnival processions across the Franco-Belgian cultural region."
+          }
+        ]
+      },
       "resource_enriched_at": null,
       "resource_enrichment_attempted_at": null,
       "resource_enrichment_status": "not_assessed",
@@ -67762,18 +67965,18 @@
     }
   ],
   "summary": {
-    "generated_at": "2026-12-07T00:59:43.695909Z",
-    "total_ich_elements": 363,
+    "generated_at": "2026-12-08T06:22:55.434454Z",
+    "total_ich_elements": 364,
     "complete_records": 361,
-    "incomplete_records": 2,
+    "incomplete_records": 3,
     "categories_breakdown": {
       "Traditional Craftsmanship": 129,
-      "Social Practices & Rituals": 100,
+      "Social Practices & Rituals": 101,
       "Culinary Traditions": 66,
-      "Performing Arts": 45,
+      "Performing Arts": 46,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
-      "Oral Traditions": 43,
+      "Oral Traditions": 44,
       "Traditional Craftsmanship | Social Practices & Rituals | Culinary Traditions": 1,
       "Traditional Craftsmanship | Social Practices & Rituals": 3,
       "Social Practices & Rituals | Culinary Traditions": 2,

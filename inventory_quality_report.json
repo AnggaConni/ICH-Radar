@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-07T00:59:43.875533+00:00",
-  "inventory_total": 363,
+  "generated_at": "2026-12-08T06:22:55.566051+00:00",
+  "inventory_total": 364,
   "completion_status_counts": {
     "COMPLETE": 361,
-    "INCOMPLETE": 2
+    "INCOMPLETE": 3
   },
   "missing_field_counts": {
-    "drr_classification": 297,
-    "hazard_categories": 297,
-    "province_or_region": 31,
+    "drr_classification": 296,
+    "hazard_categories": 296,
+    "province_or_region": 30,
     "coordinates": 3,
-    "materials_or_tools": 2,
+    "materials_or_tools": 3,
     "process_or_recipe": 1
   },
-  "average_content_completeness_percent": 93.89,
-  "average_evidence_coverage_percent": 97.25,
-  "records_with_gaps": 316,
+  "average_content_completeness_percent": 93.93,
+  "average_evidence_coverage_percent": 97.32,
+  "records_with_gaps": 317,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -28,7 +28,7 @@
       "missing_fields": [
         "province_or_region"
       ],
-      "count": 15
+      "count": 16
     },
     {
       "missing_fields": [
@@ -36,7 +36,13 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 14
+      "count": 13
+    },
+    {
+      "missing_fields": [
+        "materials_or_tools"
+      ],
+      "count": 2
     },
     {
       "missing_fields": [
@@ -48,12 +54,6 @@
       "missing_fields": [
         "province_or_region",
         "coordinates"
-      ],
-      "count": 1
-    },
-    {
-      "missing_fields": [
-        "materials_or_tools"
       ],
       "count": 1
     },
@@ -67,7 +67,6 @@
     },
     {
       "missing_fields": [
-        "province_or_region",
         "process_or_recipe",
         "materials_or_tools"
       ],
@@ -76,18 +75,17 @@
   ],
   "enrichment_queue_top_50": [
     {
-      "id": "ich-071cf265",
-      "element_name": "Craft of the Miller (Ambacht van de molenaar)",
+      "id": "ich-8d5d83a9",
+      "element_name": "Carnival of Binche",
       "completion_status": "INCOMPLETE",
       "missing_fields": [
-        "province_or_region",
         "process_or_recipe",
         "materials_or_tools"
       ],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -100,56 +98,19 @@
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 80,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 19,
+      "content_completeness_percent": 83,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 16,
       "priority_fields": [
         "process_or_recipe",
-        "materials_or_tools",
-        "province_or_region"
+        "materials_or_tools"
       ],
       "categories": [
-        "Traditional Craftsmanship"
+        "Social Practices & Rituals",
+        "Performing Arts"
       ],
-      "country": "Netherlands"
-    },
-    {
-      "id": "ich-4c1f702a",
-      "element_name": "Naqqali (Iranian Dramatic Storytelling)",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 11,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Performing Arts",
-      "country": "Iran"
+      "country": "Belgium"
     },
     {
       "id": "ich-eea51846",
@@ -1858,6 +1819,41 @@
       ],
       "categories": "Traditional Craftsmanship",
       "country": "China"
+    },
+    {
+      "id": "ich-d96694fb",
+      "element_name": "Ainu Oral Literature (Yukara)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 4,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Oral Traditions",
+      "country": "Japan"
     }
   ],
   "records": [
@@ -7310,9 +7306,7 @@
       "element_name": "Naqqali (Iranian Dramatic Storytelling)",
       "completion_status": "COMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
       "field_status": {
         "element_name": "complete",
@@ -7327,19 +7321,20 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 97,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 11,
-      "enrichment_priority_score": 10,
+      "evidence_url_count": 12,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
-      "categories": "Performing Arts",
+      "categories": [
+        "Performing Arts",
+        "Oral Traditions"
+      ],
       "country": "Iran"
     },
     {
@@ -14443,14 +14438,48 @@
       "element_name": "Craft of the Miller (Ambacht van de molenaar)",
       "completion_status": "INCOMPLETE",
       "missing_fields": [
-        "province_or_region",
+        "materials_or_tools"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 96,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 4,
+      "enrichment_priority_score": 4,
+      "priority_fields": [
+        "materials_or_tools"
+      ],
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "country": "Netherlands"
+    },
+    {
+      "id": "ich-8d5d83a9",
+      "element_name": "Carnival of Binche",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
         "process_or_recipe",
         "materials_or_tools"
       ],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -14463,19 +14492,19 @@
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 80,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 19,
+      "content_completeness_percent": 83,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 16,
       "priority_fields": [
         "process_or_recipe",
-        "materials_or_tools",
-        "province_or_region"
+        "materials_or_tools"
       ],
       "categories": [
-        "Traditional Craftsmanship"
+        "Social Practices & Rituals",
+        "Performing Arts"
       ],
-      "country": "Netherlands"
+      "country": "Belgium"
     }
   ]
 }
