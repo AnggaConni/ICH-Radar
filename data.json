@@ -34894,19 +34894,22 @@
     {
       "id": "ich-eea51846",
       "element_name": "Hospitality Rituals for a Son-in-Law (Ikirunguri cha Bhairwa and Ubhusara)",
-      "category": "Culinary Traditions | Social Practices & Rituals",
+      "category": "Culinary Traditions",
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.jamiiforums.com/threads/mila-na-desturi-zetu.722621/&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
         "https://www.jamiiforums.com/threads/mila-na-desturi-zetu.722621/",
         "https://fermentingforfoodies.com/togwa-recipe-tanzanian-fermented-maize-drink/",
         "https://www.youtube.com/watch?v=vS0uUMEHMj8",
         "https://orantcharitiesafrica.org/how-to-make-thobwa-malawian-recipes/",
-        "https://www.our-africa.org/tanzania/people-culture"
+        "https://www.our-africa.org/tanzania/people-culture",
+        "https://www.academia.edu/106081974/Cultural_Heritage_Assets_Rituals_Grinding_Hollows_and_Other_Socio_Cultural_Practices_in_Simiyu_Region_Tanzania"
       ],
       "scraped_at": "2026-09-05T01:55:42.537769Z",
       "location": {
         "country": "Tanzania",
-        "provinces": [],
+        "provinces": [
+          "Simiyu"
+        ],
         "lat": -6.5247123,
         "lng": 35.7878438
       },
@@ -34926,7 +34929,11 @@
           "Malawian Culture",
           "Social Cohesion",
           "Community Resilience"
-        ]
+        ],
+        "drr_category": "Social Cohesion & Mutual Aid",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Indirectly Related to DRR",
+        "hazard_categories": []
       },
       "resume_tata_cara": {
         "type": "ritual_sequence",
@@ -35054,6 +35061,28 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Culinary Traditions",
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-09T04:01:29.861458Z"
       }
     },
     {
@@ -67847,7 +67876,10 @@
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//ich.unesco.org/en/social-practices-rituals-and-00055&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
         "https://ich.unesco.org/en/social-practices-rituals-and-00055",
-        "https://ich.unesco.org/debug/en/social-practices-rituals-and-00055"
+        "https://ich.unesco.org/debug/en/social-practices-rituals-and-00055",
+        "https://cheeseweb.eu/2015/01/carnival-binche-unesco-designated-festival-belgium",
+        "https://europa.tips/en/carnival-binche-belgium-orange-throwing-festival",
+        "https://en.wikipedia.org/wiki/Carnival_of_Binche"
       ],
       "scraped_at": "2026-12-08T06:22:44.766950Z",
       "location": {
@@ -67855,8 +67887,8 @@
         "provinces": [
           "Hainaut"
         ],
-        "lat": 50.36192,
-        "lng": 4.125217
+        "lat": 50.6402809,
+        "lng": 4.6667145
       },
       "resume_analisa": {
         "description": "The Carnival of Binche is a prominent festive celebration and ritual tradition taking place annually before Lent in the town of Binche, Belgium. Featured as an archetype of social practices, rituals, and festive events, the event brings together the entire community through music, dance, elaborate costumed processions, and public celebrations.",
@@ -67875,7 +67907,23 @@
         ],
         "drr_relevance": true
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "ritual_sequence",
+        "materials_and_tools": [
+          "elaborate costume",
+          "wax masks",
+          "straw",
+          "sticks",
+          "blood oranges"
+        ],
+        "step_by_step": [
+          "Family members stuff straw into the Gilles costume",
+          "Wear wax masks",
+          "Carry sticks used to ward off spirits",
+          "Parade through the streets of Binche",
+          "Gilles throw blood oranges to the crowd"
+        ]
+      },
       "completion_status": "INCOMPLETE",
       "shared_heritage_detection": {
         "is_shared": true,
@@ -67961,27 +68009,160 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "SUCCESS",
+        "targeted_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "remaining_fields": [],
+        "checked_at": "2026-12-09T04:00:32.234996Z"
+      }
+    },
+    {
+      "id": "ich-df5ed3eb",
+      "element_name": "Vedic Chants",
+      "categories": [
+        "Oral Traditions",
+        "Performing Arts"
+      ],
+      "categories_valid": true,
+      "category": "Oral Traditions",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.privateschoolvillage.org/post/what-is-intangible-cultural-heritage-importance-meaning-examples&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://www.privateschoolvillage.org/post/what-is-intangible-cultural-heritage-importance-meaning-examples"
+      ],
+      "scraped_at": "2026-12-09T04:01:46.134495Z",
+      "location": {
+        "country": "India",
+        "provinces": [],
+        "lat": 22.3511148,
+        "lng": 78.6677428
+      },
+      "resume_analisa": {
+        "description": "Vedic chants refer to the ancient sacred oral recitations and verses originating from India that have been passed down orally across generations, embodying traditional knowledge, philosophical thought, and liturgical practices.",
+        "cultural_significance": "Representing one of the world's oldest surviving oral traditions, Vedic chanting serves as a cornerstone of Indian cultural and spiritual heritage, fostering identity, continuity, and community cohesion.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "Vedic Chants",
+          "Intangible Cultural Heritage",
+          "Oral Traditions",
+          "India",
+          "Sacred Recitation"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": false,
+        "confidence_score": 0.85,
+        "related_elements": []
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-08T06:22:55.434454Z",
-    "total_ich_elements": 364,
+    "generated_at": "2026-12-09T04:02:04.825589Z",
+    "total_ich_elements": 365,
     "complete_records": 361,
-    "incomplete_records": 3,
+    "incomplete_records": 4,
     "categories_breakdown": {
       "Traditional Craftsmanship": 129,
-      "Social Practices & Rituals": 101,
-      "Culinary Traditions": 66,
-      "Performing Arts": 46,
+      "Social Practices & Rituals": 102,
+      "Culinary Traditions": 67,
+      "Performing Arts": 47,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
-      "Oral Traditions": 44,
+      "Oral Traditions": 45,
       "Traditional Craftsmanship | Social Practices & Rituals | Culinary Traditions": 1,
       "Traditional Craftsmanship | Social Practices & Rituals": 3,
       "Social Practices & Rituals | Culinary Traditions": 2,
       "Social Practices & Rituals | Traditional Craftsmanship": 1,
-      "Culinary Traditions | Social Practices & Rituals": 3,
+      "Culinary Traditions | Social Practices & Rituals": 2,
       "Performing Arts | Traditional Craftsmanship": 2,
       "Social Practices & Rituals | Traditional Craftsmanship | Culinary Traditions": 1,
       "Oral Traditions | Performing Arts | Social Practices & Rituals": 3,

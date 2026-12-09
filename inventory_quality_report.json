@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-08T06:22:55.566051+00:00",
-  "inventory_total": 364,
+  "generated_at": "2026-12-09T04:02:04.977835+00:00",
+  "inventory_total": 365,
   "completion_status_counts": {
     "COMPLETE": 361,
-    "INCOMPLETE": 3
+    "INCOMPLETE": 4
   },
   "missing_field_counts": {
-    "drr_classification": 296,
-    "hazard_categories": 296,
+    "drr_classification": 295,
+    "hazard_categories": 295,
     "province_or_region": 30,
     "coordinates": 3,
     "materials_or_tools": 3,
     "process_or_recipe": 1
   },
-  "average_content_completeness_percent": 93.93,
-  "average_evidence_coverage_percent": 97.32,
-  "records_with_gaps": 317,
+  "average_content_completeness_percent": 93.97,
+  "average_evidence_coverage_percent": 97.26,
+  "records_with_gaps": 316,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -36,7 +36,7 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 13
+      "count": 12
     },
     {
       "missing_fields": [
@@ -67,6 +67,7 @@
     },
     {
       "missing_fields": [
+        "province_or_region",
         "process_or_recipe",
         "materials_or_tools"
       ],
@@ -75,17 +76,18 @@
   ],
   "enrichment_queue_top_50": [
     {
-      "id": "ich-8d5d83a9",
-      "element_name": "Carnival of Binche",
+      "id": "ich-df5ed3eb",
+      "element_name": "Vedic Chants",
       "completion_status": "INCOMPLETE",
       "missing_fields": [
+        "province_or_region",
         "process_or_recipe",
         "materials_or_tools"
       ],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "complete",
+        "province_or_region": "missing",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -98,56 +100,20 @@
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 83,
-      "evidence_coverage_percent": 50,
-      "evidence_url_count": 2,
-      "enrichment_priority_score": 16,
+      "content_completeness_percent": 80,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 19,
       "priority_fields": [
         "process_or_recipe",
-        "materials_or_tools"
+        "materials_or_tools",
+        "province_or_region"
       ],
       "categories": [
-        "Social Practices & Rituals",
+        "Oral Traditions",
         "Performing Arts"
       ],
-      "country": "Belgium"
-    },
-    {
-      "id": "ich-eea51846",
-      "element_name": "Hospitality Rituals for a Son-in-Law (Ikirunguri cha Bhairwa and Ubhusara)",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 5,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Culinary Traditions | Social Practices & Rituals",
-      "country": "Tanzania"
+      "country": "India"
     },
     {
       "id": "ich-a35aaa84",
@@ -1854,6 +1820,41 @@
       ],
       "categories": "Oral Traditions",
       "country": "Japan"
+    },
+    {
+      "id": "ich-0153cc3a",
+      "element_name": "Pathein Hti (Pathein Umbrella)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 16,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Traditional Craftsmanship",
+      "country": "Myanmar"
     }
   ],
   "records": [
@@ -7586,15 +7587,11 @@
       "id": "ich-eea51846",
       "element_name": "Hospitality Rituals for a Son-in-Law (Ikirunguri cha Bhairwa and Ubhusara)",
       "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -7604,19 +7601,18 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 100,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 5,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+      "evidence_url_count": 6,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Culinary Traditions",
+        "Social Practices & Rituals"
       ],
-      "categories": "Culinary Traditions | Social Practices & Rituals",
       "country": "Tanzania"
     },
     {
@@ -14472,14 +14468,47 @@
       "id": "ich-8d5d83a9",
       "element_name": "Carnival of Binche",
       "completion_status": "INCOMPLETE",
+      "missing_fields": [],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 100,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 5,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Social Practices & Rituals",
+        "Performing Arts"
+      ],
+      "country": "Belgium"
+    },
+    {
+      "id": "ich-df5ed3eb",
+      "element_name": "Vedic Chants",
+      "completion_status": "INCOMPLETE",
       "missing_fields": [
+        "province_or_region",
         "process_or_recipe",
         "materials_or_tools"
       ],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "complete",
+        "province_or_region": "missing",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -14492,19 +14521,20 @@
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 83,
-      "evidence_coverage_percent": 50,
-      "evidence_url_count": 2,
-      "enrichment_priority_score": 16,
+      "content_completeness_percent": 80,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 19,
       "priority_fields": [
         "process_or_recipe",
-        "materials_or_tools"
+        "materials_or_tools",
+        "province_or_region"
       ],
       "categories": [
-        "Social Practices & Rituals",
+        "Oral Traditions",
         "Performing Arts"
       ],
-      "country": "Belgium"
+      "country": "India"
     }
   ]
 }
