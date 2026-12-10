@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-09T04:02:04.977835+00:00",
-  "inventory_total": 365,
+  "generated_at": "2026-12-10T08:05:59.524287+00:00",
+  "inventory_total": 366,
   "completion_status_counts": {
     "COMPLETE": 361,
-    "INCOMPLETE": 4
+    "INCOMPLETE": 5
   },
   "missing_field_counts": {
-    "drr_classification": 295,
-    "hazard_categories": 295,
+    "drr_classification": 294,
+    "hazard_categories": 294,
     "province_or_region": 30,
     "coordinates": 3,
     "materials_or_tools": 3,
-    "process_or_recipe": 1
+    "process_or_recipe": 2
   },
   "average_content_completeness_percent": 93.97,
-  "average_evidence_coverage_percent": 97.26,
+  "average_evidence_coverage_percent": 97.27,
   "records_with_gaps": 316,
   "gap_patterns_top_20": [
     {
@@ -36,7 +36,7 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 12
+      "count": 11
     },
     {
       "missing_fields": [
@@ -68,6 +68,13 @@
     {
       "missing_fields": [
         "province_or_region",
+        "process_or_recipe"
+      ],
+      "count": 1
+    },
+    {
+      "missing_fields": [
+        "province_or_region",
         "process_or_recipe",
         "materials_or_tools"
       ],
@@ -76,8 +83,8 @@
   ],
   "enrichment_queue_top_50": [
     {
-      "id": "ich-df5ed3eb",
-      "element_name": "Vedic Chants",
+      "id": "ich-816f4476",
+      "element_name": "Traditional music of the Morin Khuur",
       "completion_status": "INCOMPLETE",
       "missing_fields": [
         "province_or_region",
@@ -110,19 +117,18 @@
         "province_or_region"
       ],
       "categories": [
-        "Oral Traditions",
-        "Performing Arts"
+        "Performing Arts",
+        "Traditional Craftsmanship"
       ],
-      "country": "India"
+      "country": "Mongolia"
     },
     {
-      "id": "ich-a35aaa84",
-      "element_name": "Mangú",
-      "completion_status": "COMPLETE",
+      "id": "ich-df5ed3eb",
+      "element_name": "Vedic Chants",
+      "completion_status": "INCOMPLETE",
       "missing_fields": [
         "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "process_or_recipe"
       ],
       "field_status": {
         "element_name": "complete",
@@ -134,23 +140,25 @@
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "complete",
+        "process_or_recipe": "missing",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 84,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 13,
-      "enrichment_priority_score": 10,
+      "evidence_url_count": 5,
+      "enrichment_priority_score": 15,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "process_or_recipe",
+        "province_or_region"
       ],
-      "categories": "Culinary Traditions",
-      "country": "Dominican Republic"
+      "categories": [
+        "Oral Traditions",
+        "Performing Arts"
+      ],
+      "country": "India"
     },
     {
       "id": "ich-a5f5da51",
@@ -8284,15 +8292,11 @@
       "id": "ich-a35aaa84",
       "element_name": "Mangú",
       "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -8302,19 +8306,17 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 100,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 13,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+      "evidence_url_count": 17,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Culinary Traditions"
       ],
-      "categories": "Culinary Traditions",
       "country": "Dominican Republic"
     },
     {
@@ -14502,6 +14504,44 @@
       "completion_status": "INCOMPLETE",
       "missing_fields": [
         "province_or_region",
+        "process_or_recipe"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "missing",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 84,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 5,
+      "enrichment_priority_score": 15,
+      "priority_fields": [
+        "process_or_recipe",
+        "province_or_region"
+      ],
+      "categories": [
+        "Oral Traditions",
+        "Performing Arts"
+      ],
+      "country": "India"
+    },
+    {
+      "id": "ich-816f4476",
+      "element_name": "Traditional music of the Morin Khuur",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "province_or_region",
         "process_or_recipe",
         "materials_or_tools"
       ],
@@ -14531,10 +14571,10 @@
         "province_or_region"
       ],
       "categories": [
-        "Oral Traditions",
-        "Performing Arts"
+        "Performing Arts",
+        "Traditional Craftsmanship"
       ],
-      "country": "India"
+      "country": "Mongolia"
     }
   ]
 }

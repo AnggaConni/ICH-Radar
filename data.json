@@ -38390,12 +38390,18 @@
         "https://www.primerahora.com/estilos-de-vida/cocina/notas/sabes-de-donde-vino-el-mangu/",
         "https://rk2026.com/mangu-el-plato-que-define-a-la-republica-dominicana/",
         "https://www.prensa-latina.cu/2023/12/23/mangu-dominicano/",
-        "https://www.chefzeecooks.com/how-to-make-dominican-mangu-dominican-recipes-at-your-service-chef-zee-cooks/"
+        "https://www.chefzeecooks.com/how-to-make-dominican-mangu-dominican-recipes-at-your-service-chef-zee-cooks/",
+        "https://islandhopperguides.com/dominican-republic/dominican-culture/the-rich-history-behind-mangu-in-dominican-republic-culture",
+        "https://richeskarayib.com/mangu-the-word-of-the-dominican-republic",
+        "https://en.wikipedia.org/wiki/Mang%C3%BA",
+        "https://trek.zone/en/dominican-republic/cuisine/mangu"
       ],
       "scraped_at": "2026-07-03T01:55:42.855948Z",
       "location": {
         "country": "Dominican Republic",
-        "provinces": [],
+        "provinces": [
+          "Santo Domingo"
+        ],
         "lat": 19.0974031,
         "lng": -70.3028026
       },
@@ -38410,7 +38416,13 @@
           "cultural heritage",
           "traditional breakfast",
           "African culinary influence"
-        ]
+        ],
+        "drr_category": "Resilient Livelihoods & Food Security",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Indirectly Related to DRR",
+        "drr_mechanism": "By relying on locally grown plantains and simple preparation methods, Mangú provides a readily available, nutritious food source that supports household food security and livelihood continuity, especially after disruptions such as economic shocks or climate‑related impacts.",
+        "hazard_categories": [],
+        "drr_relevance": true
       },
       "resume_tata_cara": {
         "type": "Recipe",
@@ -38549,6 +38561,27 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Culinary Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-10T08:05:26.161892Z"
       }
     },
     {
@@ -68036,7 +68069,11 @@
       "category_valid": true,
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.privateschoolvillage.org/post/what-is-intangible-cultural-heritage-importance-meaning-examples&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
-        "https://www.privateschoolvillage.org/post/what-is-intangible-cultural-heritage-importance-meaning-examples"
+        "https://www.privateschoolvillage.org/post/what-is-intangible-cultural-heritage-importance-meaning-examples",
+        "https://culturalheritageonline.com/magazine/vedic-chanting",
+        "https://rooftopapp.com/art-wiki/vedic-chanting",
+        "https://cultureandheritage.org/2022/05/vedic-chants-rudram_2.html",
+        "https://indiaich-sna.in/tradition-of-vedic-chanting"
       ],
       "scraped_at": "2026-12-09T04:01:46.134495Z",
       "location": {
@@ -68062,11 +68099,172 @@
         ],
         "drr_relevance": false
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "ritual_sequence",
+        "materials_and_tools": [
+          "Vedic texts (Rigveda, Samaveda, Yajurveda, Atharvaveda)",
+          "Human voice"
+        ],
+        "step_by_step": []
+      },
       "shared_heritage_detection": {
         "is_shared": false,
         "confidence_score": 0.85,
-        "related_elements": []
+        "related_elements": [
+          {
+            "country": "India",
+            "element_name": "Vedic Chanting",
+            "relationship_reason": "Same oral tradition of Vedic texts across regions of India"
+          }
+        ]
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "materials_or_tools"
+        ],
+        "remaining_fields": [
+          "province_or_region",
+          "process_or_recipe"
+        ],
+        "checked_at": "2026-12-10T08:05:06.937743Z"
+      }
+    },
+    {
+      "id": "ich-816f4476",
+      "element_name": "Traditional music of the Morin Khuur",
+      "categories": [
+        "Performing Arts",
+        "Traditional Craftsmanship"
+      ],
+      "categories_valid": true,
+      "category": "Performing Arts",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//ich.unesco.org/en/RL/traditional-music-of-the-morin-khuur-00068&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://ich.unesco.org/en/RL/traditional-music-of-the-morin-khuur-00068"
+      ],
+      "scraped_at": "2026-12-10T08:05:39.952439Z",
+      "location": {
+        "country": "Mongolia",
+        "provinces": [],
+        "lat": 46.8250388,
+        "lng": 103.8499736
+      },
+      "resume_analisa": {
+        "description": "The morin khuur is a traditional two-stringed horsehead fiddle central to Mongolia's nomadic culture. It features a trapezoid-shaped hollow body, a fretless neck capped with a carved horse head, two tuning pegs, a soundboard covered with animal skin, and strings and bow made from horsehair. The instrument produces a rich timbre characterized by fundamental tones and overtones, played solo or to accompany dances, long songs (urtiin duu), mythical epics, and pastoral tasks.",
+        "cultural_significance": "Deeply entwined with the nomadic horse cult, the morin khuur extends beyond a musical instrument to serve as an indispensable component of community rituals, festivities, and daily pastoral activities. Specific melodies known as tatlaga are even played to soothe and tame animals. Historically transmitted orally from master to apprentice, it embodies Mongolian sonic identity and cultural memory.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "morin khuur",
+          "traditional music",
+          "horsehead fiddle",
+          "mongolian heritage",
+          "performing arts",
+          "intangible cultural heritage"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.85,
+        "related_elements": [
+          {
+            "country": "China",
+            "element_name": "Matouqin (Horsehead Fiddle) Tradition",
+            "relationship_reason": "Practiced prominently among ethnic Mongolians in Inner Mongolia, sharing morphological design, horsehair strings, and pastoral repertoire."
+          },
+          {
+            "country": "Russian Federation",
+            "element_name": "Igill / Tuvan bowed string instruments",
+            "relationship_reason": "Shares nomadic Central Asian origins, horsehead carving symbolism, and two-stringed horsehair bowing traditions."
+          }
+        ]
       },
       "completion_status": "INCOMPLETE",
       "resource_enriched_at": null,
@@ -68146,15 +68344,15 @@
     }
   ],
   "summary": {
-    "generated_at": "2026-12-09T04:02:04.825589Z",
-    "total_ich_elements": 365,
+    "generated_at": "2026-12-10T08:05:59.338136Z",
+    "total_ich_elements": 366,
     "complete_records": 361,
-    "incomplete_records": 4,
+    "incomplete_records": 5,
     "categories_breakdown": {
-      "Traditional Craftsmanship": 129,
+      "Traditional Craftsmanship": 130,
       "Social Practices & Rituals": 102,
       "Culinary Traditions": 67,
-      "Performing Arts": 47,
+      "Performing Arts": 48,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
       "Oral Traditions": 45,
