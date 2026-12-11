@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:05:59.524287+00:00",
+  "generated_at": "2026-12-11T09:36:58.669087+00:00",
   "inventory_total": 366,
   "completion_status_counts": {
     "COMPLETE": 361,
@@ -8,14 +8,13 @@
   "missing_field_counts": {
     "drr_classification": 294,
     "hazard_categories": 294,
-    "province_or_region": 30,
+    "province_or_region": 29,
     "coordinates": 3,
-    "materials_or_tools": 3,
-    "process_or_recipe": 2
+    "materials_or_tools": 2
   },
-  "average_content_completeness_percent": 93.97,
-  "average_evidence_coverage_percent": 97.27,
-  "records_with_gaps": 316,
+  "average_content_completeness_percent": 94.06,
+  "average_evidence_coverage_percent": 97.47,
+  "records_with_gaps": 315,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -28,7 +27,7 @@
       "missing_fields": [
         "province_or_region"
       ],
-      "count": 16
+      "count": 17
     },
     {
       "missing_fields": [
@@ -64,102 +63,9 @@
         "hazard_categories"
       ],
       "count": 1
-    },
-    {
-      "missing_fields": [
-        "province_or_region",
-        "process_or_recipe"
-      ],
-      "count": 1
-    },
-    {
-      "missing_fields": [
-        "province_or_region",
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "count": 1
     }
   ],
   "enrichment_queue_top_50": [
-    {
-      "id": "ich-816f4476",
-      "element_name": "Traditional music of the Morin Khuur",
-      "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "complete",
-        "hazard_categories": "complete"
-      },
-      "content_completeness_percent": 80,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 19,
-      "priority_fields": [
-        "process_or_recipe",
-        "materials_or_tools",
-        "province_or_region"
-      ],
-      "categories": [
-        "Performing Arts",
-        "Traditional Craftsmanship"
-      ],
-      "country": "Mongolia"
-    },
-    {
-      "id": "ich-df5ed3eb",
-      "element_name": "Vedic Chants",
-      "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "process_or_recipe"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "complete",
-        "hazard_categories": "complete"
-      },
-      "content_completeness_percent": 84,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 5,
-      "enrichment_priority_score": 15,
-      "priority_fields": [
-        "process_or_recipe",
-        "province_or_region"
-      ],
-      "categories": [
-        "Oral Traditions",
-        "Performing Arts"
-      ],
-      "country": "India"
-    },
     {
       "id": "ich-a5f5da51",
       "element_name": "Injera Making",
@@ -1863,6 +1769,76 @@
       ],
       "categories": "Traditional Craftsmanship",
       "country": "Myanmar"
+    },
+    {
+      "id": "ich-1e397911",
+      "element_name": "Arancini (Sicilian Rice Balls)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 17,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Culinary Traditions",
+      "country": "Italy"
+    },
+    {
+      "id": "ich-c1365c80",
+      "element_name": "Ka Nua Ritual",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 9,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Social Practices & Rituals",
+      "country": "Indonesia"
     }
   ],
   "records": [
@@ -14502,34 +14478,28 @@
       "id": "ich-df5ed3eb",
       "element_name": "Vedic Chants",
       "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "process_or_recipe"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "missing",
+        "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 84,
+      "content_completeness_percent": 100,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 5,
-      "enrichment_priority_score": 15,
-      "priority_fields": [
-        "process_or_recipe",
-        "province_or_region"
-      ],
+      "evidence_url_count": 6,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
       "categories": [
         "Oral Traditions",
         "Performing Arts"
@@ -14541,9 +14511,7 @@
       "element_name": "Traditional music of the Morin Khuur",
       "completion_status": "INCOMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "process_or_recipe",
-        "materials_or_tools"
+        "province_or_region"
       ],
       "field_status": {
         "element_name": "complete",
@@ -14555,19 +14523,17 @@
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 80,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 19,
+      "content_completeness_percent": 97,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 5,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "process_or_recipe",
-        "materials_or_tools",
         "province_or_region"
       ],
       "categories": [

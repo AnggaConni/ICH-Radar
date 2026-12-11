@@ -68073,12 +68073,15 @@
         "https://culturalheritageonline.com/magazine/vedic-chanting",
         "https://rooftopapp.com/art-wiki/vedic-chanting",
         "https://cultureandheritage.org/2022/05/vedic-chants-rudram_2.html",
-        "https://indiaich-sna.in/tradition-of-vedic-chanting"
+        "https://indiaich-sna.in/tradition-of-vedic-chanting",
+        "https://hinduculturehub.com/rituals-practices/vedic-chanting"
       ],
       "scraped_at": "2026-12-09T04:01:46.134495Z",
       "location": {
         "country": "India",
-        "provinces": [],
+        "provinces": [
+          "Various regions across India"
+        ],
         "lat": 22.3511148,
         "lng": 78.6677428
       },
@@ -68105,7 +68108,12 @@
           "Vedic texts (Rigveda, Samaveda, Yajurveda, Atharvaveda)",
           "Human voice"
         ],
-        "step_by_step": []
+        "step_by_step": [
+          "Listen to a qualified reciter to internalize the correct tonal inflections and accents",
+          "Memorize verses through repetitive oral practice",
+          "Practice precise pronunciation, pitch, and rhythm under guidance",
+          "Perform the chant in communal or ritual settings"
+        ]
       },
       "shared_heritage_detection": {
         "is_shared": false,
@@ -68194,20 +68202,17 @@
         "last_error": null
       },
       "enrichment_quality": {
-        "status": "PARTIAL",
+        "status": "SUCCESS",
         "targeted_fields": [
-          "province_or_region",
-          "process_or_recipe",
-          "materials_or_tools"
-        ],
-        "filled_fields": [
-          "materials_or_tools"
-        ],
-        "remaining_fields": [
           "province_or_region",
           "process_or_recipe"
         ],
-        "checked_at": "2026-12-10T08:05:06.937743Z"
+        "filled_fields": [
+          "province_or_region",
+          "process_or_recipe"
+        ],
+        "remaining_fields": [],
+        "checked_at": "2026-12-11T09:36:00.146589Z"
       }
     },
     {
@@ -68222,7 +68227,11 @@
       "category_valid": true,
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//ich.unesco.org/en/RL/traditional-music-of-the-morin-khuur-00068&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
-        "https://ich.unesco.org/en/RL/traditional-music-of-the-morin-khuur-00068"
+        "https://ich.unesco.org/en/RL/traditional-music-of-the-morin-khuur-00068",
+        "https://www.irci.jp/rdb/item/13431",
+        "https://mongolianstore.com/traditional-music-of-morin-khuurhorse-headed-fiddle",
+        "https://legendtour.mn/mongolia/info/morin_huur.shtml",
+        "https://www.discovermongolia.mn/blogs/morin-khuur-horse-headed-fiddle"
       ],
       "scraped_at": "2026-12-10T08:05:39.952439Z",
       "location": {
@@ -68249,7 +68258,21 @@
         ],
         "drr_relevance": false
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "ritual_sequence",
+        "materials_and_tools": [
+          "two strings",
+          "bow",
+          "horse‑shaped scroll",
+          "wooden sound box"
+        ],
+        "step_by_step": [
+          "Hold the Morin Khuur upright with the sound box resting between the player’s legs",
+          "Use the bow to set the strings in motion",
+          "Stop the strings from the side with the fingers rather than pressing against a fingerboard",
+          "Play repertoire that accompanies long songs, stories, praise poetry and dance"
+        ]
+      },
       "shared_heritage_detection": {
         "is_shared": true,
         "confidence_score": 0.85,
@@ -68340,11 +68363,27 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "remaining_fields": [
+          "province_or_region"
+        ],
+        "checked_at": "2026-12-11T09:35:37.440723Z"
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-10T08:05:59.338136Z",
+    "generated_at": "2026-12-11T09:36:58.493315Z",
     "total_ich_elements": 366,
     "complete_records": 361,
     "incomplete_records": 5,
