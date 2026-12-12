@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-11T09:36:58.669087+00:00",
-  "inventory_total": 366,
+  "generated_at": "2026-12-12T10:01:27.775783+00:00",
+  "inventory_total": 367,
   "completion_status_counts": {
     "COMPLETE": 361,
-    "INCOMPLETE": 5
+    "INCOMPLETE": 6
   },
   "missing_field_counts": {
-    "drr_classification": 294,
-    "hazard_categories": 294,
-    "province_or_region": 29,
+    "drr_classification": 292,
+    "hazard_categories": 292,
+    "province_or_region": 27,
     "coordinates": 3,
-    "materials_or_tools": 2
+    "materials_or_tools": 3,
+    "process_or_recipe": 1
   },
-  "average_content_completeness_percent": 94.06,
-  "average_evidence_coverage_percent": 97.47,
-  "records_with_gaps": 315,
+  "average_content_completeness_percent": 94.09,
+  "average_evidence_coverage_percent": 97.28,
+  "records_with_gaps": 314,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -35,7 +36,7 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 11
+      "count": 9
     },
     {
       "missing_fields": [
@@ -63,82 +64,53 @@
         "hazard_categories"
       ],
       "count": 1
+    },
+    {
+      "missing_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "count": 1
     }
   ],
   "enrichment_queue_top_50": [
     {
-      "id": "ich-a5f5da51",
-      "element_name": "Injera Making",
-      "completion_status": "COMPLETE",
+      "id": "ich-d6f93cc6",
+      "element_name": "Guliaria of Palaiochori",
+      "completion_status": "INCOMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "process_or_recipe",
+        "materials_or_tools"
       ],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 7,
-      "enrichment_priority_score": 10,
+      "content_completeness_percent": 83,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 16,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "process_or_recipe",
+        "materials_or_tools"
       ],
-      "categories": "Culinary Traditions",
-      "country": "Ethiopia"
-    },
-    {
-      "id": "ich-e59d10d4",
-      "element_name": "Dreamtime Stories (The Dreaming / Tjukurrpa)",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+      "categories": [
+        "Social Practices & Rituals",
+        "Performing Arts"
       ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 16,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Oral Traditions",
-      "country": "Australia"
+      "country": "Greece"
     },
     {
       "id": "ich-a92bc73a",
@@ -1839,6 +1811,41 @@
       ],
       "categories": "Social Practices & Rituals",
       "country": "Indonesia"
+    },
+    {
+      "id": "ich-564ced8e",
+      "element_name": "Anshun Dixi Opera (安顺地戏)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 9,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Performing Arts",
+      "country": "China"
     }
   ],
   "records": [
@@ -8859,15 +8866,11 @@
       "id": "ich-a5f5da51",
       "element_name": "Injera Making",
       "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -8877,34 +8880,28 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 100,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 7,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+      "evidence_url_count": 11,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Culinary Traditions"
       ],
-      "categories": "Culinary Traditions",
       "country": "Ethiopia"
     },
     {
       "id": "ich-e59d10d4",
       "element_name": "Dreamtime Stories (The Dreaming / Tjukurrpa)",
       "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -8914,19 +8911,18 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 100,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 16,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+      "evidence_url_count": 18,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Oral Traditions",
+        "Social Practices & Rituals"
       ],
-      "categories": "Oral Traditions",
       "country": "Australia"
     },
     {
@@ -14541,6 +14537,44 @@
         "Traditional Craftsmanship"
       ],
       "country": "Mongolia"
+    },
+    {
+      "id": "ich-d6f93cc6",
+      "element_name": "Guliaria of Palaiochori",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 83,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 16,
+      "priority_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "categories": [
+        "Social Practices & Rituals",
+        "Performing Arts"
+      ],
+      "country": "Greece"
     }
   ]
 }

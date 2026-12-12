@@ -41200,12 +41200,19 @@
         "https://maskalteff.com/pages/how-to-make-injera",
         "https://simple.wikipedia.org/wiki/Injera",
         "https://debrasnaturalgourmet.com/blogs/recipes/ethiopian-injera-made-with-teff",
-        "https://www.thedaringgourmet.com/authentic-injera-ethiopian-flatbread/"
+        "https://www.thedaringgourmet.com/authentic-injera-ethiopian-flatbread/",
+        "https://teffco.com/what-is-injera",
+        "https://flavorycooking.com/how-often-do-ethiopians-eat-injera",
+        "https://studyguides.com/study-methods/overview/cmkqrs7d22x8v01d5xc0dvep1",
+        "https://medcraveonline.com/BIJ/traditional-knowledge-associated-with-yeast-preservation-and-teff-injera-making-process-in-east-and-west-gojam-zones-of-ethiopia.html"
       ],
       "scraped_at": "2026-07-19T01:43:43.867581Z",
       "location": {
         "country": "Ethiopia",
-        "provinces": [],
+        "provinces": [
+          "East Gojam",
+          "West Gojam"
+        ],
         "lat": 10.2116702,
         "lng": 38.6521203
       },
@@ -41221,7 +41228,12 @@
           "Communal Dining",
           "Teff Grain",
           "Sourdough"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_relevance": false
       },
       "resume_tata_cara": {
         "type": "Fermentation and Baking",
@@ -41332,6 +41344,27 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Culinary Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-12T10:00:30.387378Z"
       }
     },
     {
@@ -41355,19 +41388,25 @@
         "https://ochreart.com.au/understanding-aboriginal-dreaming/",
         "https://en.wikipedia.org/wiki/The_Dreaming",
         "https://parksaustralia.gov.au/kakadu/discover/stories/",
-        "https://museum.wa.gov.au/explore/online-exhibitions/tjukurpa-and-tingari-aboriginal-knowledge-and-ancient-ancestors"
+        "https://museum.wa.gov.au/explore/online-exhibitions/tjukurpa-and-tingari-aboriginal-knowledge-and-ancient-ancestors",
+        "https://japingkaaboriginalart.com/articles/fire-dreaming-waru-tjukurrpa",
+        "https://gccmedia.co/culture/aboriginal-dreamtime-in-australia"
       ],
       "scraped_at": "2026-09-05T01:56:57.145801Z",
       "location": {
         "country": "Australia",
-        "provinces": [],
+        "provinces": [
+          "Western Australia",
+          "Northern Territory",
+          "South Australia"
+        ],
         "lat": -24.7761086,
         "lng": 134.755
       },
       "resume_analisa": {
         "description": "Dreamtime Stories, also known as The Dreaming or Tjukurrpa, are ancient narratives fundamental to Australian Aboriginal culture. They are not merely myths or legends but a living cultural heritage that dates back thousands of years, explaining the creation of the world, the landscape, and the laws governing human behavior. The term 'Dreamtime' was coined by early anthropologists, but 'The Dreaming' or specific language terms like 'Tjukurrpa' (Warlpiri) or 'Altyerr' are often preferred by Indigenous Australians, as they better convey a timeless, ever-present reality rather than a past event or a literal dream. These stories are living repositories of knowledge, embodying moral codes, survival techniques, and profound environmental understanding.",
         "cultural_significance": "The Dreaming is the foundation of Aboriginal spiritual beliefs and a complex, all-encompassing belief system that defines religion, law, and moral systems for Indigenous Australians. It provides identity, dictates spirituality, and establishes intricate relationships between individuals, the land, animals, and other people. Ancestral Beings, who shaped the land and established cultural practices, are central to these narratives, and their spirits are believed to remain present in the country, animals, places, and people. The stories serve to preserve and transmit cultural knowledge, teach moral lessons, and reinforce social structures, connecting Aboriginal people to their land, ancestors, and each other, forming the basis of their worldview.",
-        "drr_relevance": true,
+        "drr_relevance": false,
         "drr_mechanism": "Dreamtime Stories contribute significantly to Disaster Risk Reduction (DRR), ecological resilience, and climate adaptation by embedding traditional ecological knowledge (TEK) and long-term environmental observations. These narratives contain vital information on fire management practices (cultural burning), sustainable hunting methods, plant harvesting cycles, and weather prediction systems. Aboriginal climate culture, rooted in observations of plants, animals, and landscape reactions to weather, is intrinsically linked to Dreamtime spirituality, as seen in stories like the Rainbow Serpent, which reflects understanding of water systems. Furthermore, Dreamtime stories have preserved accurate climate history over millennia, including records of sea-level changes and extreme environmental shifts, demonstrating a deep, generational understanding of environmental dynamics crucial for adaptation. This traditional knowledge is increasingly recognized and integrated into modern DRR strategies for its proven effectiveness in managing natural hazards and building community resilience.",
         "gemini_tags": [
           "Oral Tradition",
@@ -41385,6 +41424,12 @@
           "Storytelling",
           "Ancestral Beings",
           "Cultural Burning"
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": false,
+        "drr_relevance_level": "Directly Related to DRR",
+        "hazard_categories": [
+          "Wildfire"
         ]
       },
       "resume_tata_cara": {
@@ -41409,7 +41454,13 @@
       "shared_heritage_detection": {
         "is_shared": true,
         "confidence_score": 0.95,
-        "related_elements": []
+        "related_elements": [
+          {
+            "country": "Australia",
+            "element_name": "Dreamtime Stories",
+            "relationship_reason": "Shared oral tradition across multiple Aboriginal groups"
+          }
+        ]
       },
       "completion_status": "COMPLETE",
       "resource_enriched_at": null,
@@ -41485,6 +41536,27 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Oral Traditions",
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "SUCCESS",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "remaining_fields": [],
+        "checked_at": "2026-12-12T10:00:53.150692Z"
       }
     },
     {
@@ -68380,18 +68452,152 @@
         ],
         "checked_at": "2026-12-11T09:35:37.440723Z"
       }
+    },
+    {
+      "id": "ich-d6f93cc6",
+      "element_name": "Guliaria of Palaiochori",
+      "categories": [
+        "Social Practices & Rituals",
+        "Performing Arts"
+      ],
+      "categories_valid": true,
+      "category": "Social Practices & Rituals",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.researchgate.net/publication/407485032_THE_GULIARIA_OF_PALAIOCHORI_ON_MOUNT_PANGAION_TRACING_THE_VESTIGES_OF_A_DIONYSIAN_RITUAL&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://www.researchgate.net/publication/407485032_THE_GULIARIA_OF_PALAIOCHORI_ON_MOUNT_PANGAION_TRACING_THE_VESTIGES_OF_A_DIONYSIAN_RITUAL"
+      ],
+      "scraped_at": "2026-12-12T10:01:07.018337Z",
+      "location": {
+        "country": "Greece",
+        "provinces": [
+          "Eastern Macedonia and Thrace"
+        ],
+        "lat": 41.1206665,
+        "lng": 24.4781056
+      },
+      "resume_analisa": {
+        "description": "The Guliaria of Palaiochori is a discontinued pre-Christian ritual custom from the village of Palaiochori on Mount Pangaion in Eastern Macedonia, Greece. Performed traditionally on Clean Monday and last publicly enacted in 1969, the ritual involved male initiates called Guliarides who transformed themselves into unrecognizable, soot-blackened, and nearly naked figures adorned in vegetal coverings. Carrying agricultural tools, they moved rhythmically through the settlement shouting, teasing villagers, and unpredictably disappearing and reappearing.",
+        "cultural_significance": "Remembered by local elders as an ancient tradition rooted in Dionysian mysteries, the Guliaria represents a communal rite of passage and seasonal renewal. Unlike standard carnival entertainment, it preserved deep pre-Christian symbolic elements associated with agricultural fertility, ritual initiation, bodily metamorphosis, secrecy, and communal bonding in a rural agrarian setting.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "rural ritual",
+          "dionysian rites",
+          "clean monday",
+          "initiatory practices",
+          "mount pangaion",
+          "greek folklore"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.85,
+        "related_elements": [
+          {
+            "country": "Bulgaria",
+            "element_name": "Kukeri",
+            "relationship_reason": "Both are ancient agrarian Balkan carnival and seasonal masking rites featuring transformed male initiates who carry tools or noisemakers to symbolically purge evil and ensure seasonal fertility."
+          },
+          {
+            "country": "Romania",
+            "element_name": "Mummers' Plays and Masking Rituals",
+            "relationship_reason": "Rural winter and early spring agrarian performances in the region share symbolic masquerade motifs and ritual cleansing practices tied to pre-Christian seasonal transitions."
+          }
+        ]
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
+      }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-11T09:36:58.493315Z",
-    "total_ich_elements": 366,
+    "generated_at": "2026-12-12T10:01:27.593481Z",
+    "total_ich_elements": 367,
     "complete_records": 361,
-    "incomplete_records": 5,
+    "incomplete_records": 6,
     "categories_breakdown": {
       "Traditional Craftsmanship": 130,
-      "Social Practices & Rituals": 102,
+      "Social Practices & Rituals": 104,
       "Culinary Traditions": 67,
-      "Performing Arts": 48,
+      "Performing Arts": 49,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
       "Oral Traditions": 45,
