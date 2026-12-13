@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T10:01:27.775783+00:00",
+  "generated_at": "2026-12-13T07:55:52.259860+00:00",
   "inventory_total": 367,
   "completion_status_counts": {
     "COMPLETE": 361,
     "INCOMPLETE": 6
   },
   "missing_field_counts": {
-    "drr_classification": 292,
-    "hazard_categories": 292,
+    "drr_classification": 291,
+    "hazard_categories": 291,
     "province_or_region": 27,
     "coordinates": 3,
     "materials_or_tools": 3,
     "process_or_recipe": 1
   },
-  "average_content_completeness_percent": 94.09,
+  "average_content_completeness_percent": 94.11,
   "average_evidence_coverage_percent": 97.28,
   "records_with_gaps": 314,
   "gap_patterns_top_20": [
@@ -28,7 +28,7 @@
       "missing_fields": [
         "province_or_region"
       ],
-      "count": 17
+      "count": 18
     },
     {
       "missing_fields": [
@@ -36,7 +36,7 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 9
+      "count": 8
     },
     {
       "missing_fields": [
@@ -111,43 +111,6 @@
         "Performing Arts"
       ],
       "country": "Greece"
-    },
-    {
-      "id": "ich-a92bc73a",
-      "element_name": "Jesa (Ancestral Rites)",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 12,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Social Practices & Rituals",
-      "country": "South Korea"
     },
     {
       "id": "ich-8ed3db4b",
@@ -1846,6 +1809,41 @@
       ],
       "categories": "Performing Arts",
       "country": "China"
+    },
+    {
+      "id": "ich-33f8cdfc",
+      "element_name": "Nakshi Kantha",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 9,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Traditional Craftsmanship",
+      "country": "Bangladesh"
     }
   ],
   "records": [
@@ -9035,9 +9033,7 @@
       "element_name": "Jesa (Ancestral Rites)",
       "completion_status": "COMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
       "field_status": {
         "element_name": "complete",
@@ -9052,19 +9048,19 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 97,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 12,
-      "enrichment_priority_score": 10,
+      "evidence_url_count": 13,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
-      "categories": "Social Practices & Rituals",
+      "categories": [
+        "Culinary Traditions"
+      ],
       "country": "South Korea"
     },
     {

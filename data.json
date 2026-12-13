@@ -42063,7 +42063,7 @@
     {
       "id": "ich-a92bc73a",
       "element_name": "Jesa (Ancestral Rites)",
-      "category": "Social Practices & Rituals",
+      "category": "Culinary Traditions",
       "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Jesa_spread.jpg",
       "source_urls": [
         "https://en.wikipedia.org/wiki/Jesa",
@@ -42077,7 +42077,8 @@
         "https://www.koreatimes.co.kr/www/opinion/2023/01/696_343516.html",
         "https://www.korea.net/NewsFocus/Culture/view?articleId=134543",
         "https://www.koreafuneral.or.kr/info/info03_02.php",
-        "https://www.amc.seoul.kr/asan/healthinfo/management/managementDetail.do?managementId=106"
+        "https://www.amc.seoul.kr/asan/healthinfo/management/managementDetail.do?managementId=106",
+        "https://en.everybodywiki.com/Commemorating_the_Dead:_Korea%27s_%22Jesa%22_Tradition"
       ],
       "scraped_at": "2026-07-23T01:49:51.414205Z",
       "location": {
@@ -42099,7 +42100,12 @@
           "Memorial Ceremony",
           "Traditional Practice",
           "South Korea"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_relevance": false
       },
       "resume_tata_cara": {
         "type": "Ritual",
@@ -42215,6 +42221,27 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Culinary Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "province_or_region",
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-13T07:52:37.021028Z"
       }
     },
     {
@@ -68589,14 +68616,14 @@
     }
   ],
   "summary": {
-    "generated_at": "2026-12-12T10:01:27.593481Z",
+    "generated_at": "2026-12-13T07:55:52.104207Z",
     "total_ich_elements": 367,
     "complete_records": 361,
     "incomplete_records": 6,
     "categories_breakdown": {
       "Traditional Craftsmanship": 130,
-      "Social Practices & Rituals": 104,
-      "Culinary Traditions": 67,
+      "Social Practices & Rituals": 103,
+      "Culinary Traditions": 68,
       "Performing Arts": 49,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
