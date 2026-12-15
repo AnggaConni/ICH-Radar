@@ -68657,12 +68657,18 @@
       "category_valid": true,
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//revistaconsinter.com/index.php/ojs/article/view/91/161&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
-        "https://revistaconsinter.com/index.php/ojs/article/view/91/161"
+        "https://revistaconsinter.com/index.php/ojs/article/view/91/161",
+        "https://sitiotekopora.eco.br",
+        "https://www.seelearningbrasil.org.br/julho2022/teko-por%C3%A3%3A-a-filosofia-do-bem-viver-na-sabedoria-guarani",
+        "https://www.bauhaus-imaginista.org/articles/804/teko-pora"
       ],
       "scraped_at": "2026-12-14T08:30:34.807293Z",
       "location": {
         "country": "Brazil",
-        "provinces": [],
+        "provinces": [
+          "Minas Gerais",
+          "São Paulo"
+        ],
         "lat": -10.3333333,
         "lng": -53.2
       },
@@ -68673,7 +68679,7 @@
         "drr_category_valid": true,
         "drr_relevance_level": "Not Directly Related to DRR",
         "hazard_categories": [],
-        "drr_mechanism": null,
+        "drr_mechanism": "By fostering strong community ties, cooperative resource management and respect for the environment, Teko Porã enhances the capacity of communities to collectively prepare for, respond to, and recover from hazards, even though it is not a direct risk‑reduction measure.",
         "gemini_tags": [
           "Teko Porã",
           "Nhandereko",
@@ -68685,7 +68691,11 @@
         ],
         "drr_relevance": false
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "ritual_sequence",
+        "materials_and_tools": [],
+        "step_by_step": []
+      },
       "shared_heritage_detection": {
         "is_shared": true,
         "confidence_score": 0.95,
@@ -68776,17 +68786,188 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "province_or_region"
+        ],
+        "remaining_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "checked_at": "2026-12-15T14:34:14.060664Z"
+      }
+    },
+    {
+      "id": "ich-03cc2625",
+      "element_name": "Indigenous Australian cultural fire management (cultural burning)",
+      "categories": [
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category": "Social Practices & Rituals",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//researchnow.flinders.edu.au/en/publications/australian-aboriginal-traditional-knowledge-and-intellectual-crea&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://researchnow.flinders.edu.au/en/publications/australian-aboriginal-traditional-knowledge-and-intellectual-crea",
+        "https://library.fiveable.me/key-terms/introduction-cultural-anthropology/preservation"
+      ],
+      "scraped_at": "2026-12-15T14:34:50.733533Z",
+      "location": {
+        "country": "Australia",
+        "provinces": [
+          "Northern Territory",
+          "Western Australia",
+          "New South Wales",
+          "Queensland"
+        ],
+        "lat": -19.8516101,
+        "lng": 133.2303375
+      },
+      "resume_analisa": {
+        "description": "Cultural fire management, also known as \"cultural burning\", is a traditional practice where Aboriginal peoples deliberately set low‑intensity fires during specific seasons to manage the landscape, promote biodiversity, and reduce fuel loads.",
+        "cultural_significance": "The practice is embedded in Aboriginal law, oral histories, and seasonal calendars, reinforcing connections to Country, transmitting ecological knowledge across generations, and supporting cultural identity.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": false,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [
+          "Wildfire"
+        ],
+        "drr_mechanism": "By regularly burning understorey vegetation, cultural burning lowers the amount of combustible material, thereby decreasing the intensity and spread of uncontrolled wildfires. It also creates fire‑breaks and promotes fire‑adapted plant species, enhancing ecosystem resilience to fire‑related hazards.",
+        "gemini_tags": [
+          "fire management",
+          "cultural burning",
+          "indigenous knowledge",
+          "Australia",
+          "ecosystem resilience"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": {
+        "type": "Traditional ecological practice",
+        "materials_and_tools": [
+          "fire sticks or torch",
+          "knowledge of seasonal calendars",
+          "local plant species for firebreaks",
+          "community coordination"
+        ],
+        "step_by_step": [
+          "1. Consult community elders and seasonal calendars to select the appropriate low‑risk season (often early dry season).",
+          "2. Identify target areas where fuel loads are high or where specific plant species need regeneration.",
+          "3. Clear a narrow perimeter of flammable material to create a safe firebreak.",
+          "4. Ignite a low‑intensity fire using fire sticks or a torch, ensuring the flame stays low and controllable.",
+          "5. Allow the fire to move slowly across the understorey, monitoring wind and weather conditions continuously.",
+          "6. Extinguish any hotspots before the fire spreads beyond the intended area.",
+          "7. Record observations (e.g., fire behavior, ecological response) for transmission to future generations."
+        ]
+      },
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.87,
+        "related_elements": [
+          {
+            "country": "Canada",
+            "element_name": "Indigenous fire stewardship (e.g., First Nations cultural burns)",
+            "relationship_reason": "Similar seasonal, low‑intensity burning practices used to manage forests and reduce wildfire risk."
+          },
+          {
+            "country": "United States",
+            "element_name": "Native American cultural burning",
+            "relationship_reason": "Parallel traditional knowledge systems employing prescribed burns for ecosystem health and hazard mitigation."
+          }
+        ]
+      },
+      "completion_status": "COMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-14T08:30:55.541555Z",
-    "total_ich_elements": 368,
-    "complete_records": 361,
+    "generated_at": "2026-12-15T14:35:00.155553Z",
+    "total_ich_elements": 369,
+    "complete_records": 362,
     "incomplete_records": 7,
     "categories_breakdown": {
       "Traditional Craftsmanship": 130,
-      "Social Practices & Rituals": 104,
+      "Social Practices & Rituals": 105,
       "Culinary Traditions": 69,
       "Performing Arts": 49,
       "Social Practices & Rituals | Performing Arts": 5,
