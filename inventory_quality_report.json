@@ -1,20 +1,22 @@
 {
-  "generated_at": "2026-12-15T14:35:00.303967+00:00",
-  "inventory_total": 369,
+  "generated_at": "2026-12-16T08:54:34.604883+00:00",
+  "inventory_total": 370,
   "completion_status_counts": {
     "COMPLETE": 362,
-    "INCOMPLETE": 7
+    "INCOMPLETE": 7,
+    "UNSET": 1
   },
   "missing_field_counts": {
     "drr_classification": 290,
     "hazard_categories": 290,
-    "province_or_region": 26,
+    "province_or_region": 27,
     "materials_or_tools": 4,
     "coordinates": 3,
-    "process_or_recipe": 2
+    "process_or_recipe": 2,
+    "shared_heritage_metadata": 1
   },
-  "average_content_completeness_percent": 94.13,
-  "average_evidence_coverage_percent": 97.15,
+  "average_content_completeness_percent": 94.12,
+  "average_evidence_coverage_percent": 97.09,
   "records_with_gaps": 314,
   "gap_patterns_top_20": [
     {
@@ -46,13 +48,6 @@
     },
     {
       "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "count": 2
-    },
-    {
-      "missing_fields": [
         "coordinates"
       ],
       "count": 1
@@ -71,21 +66,39 @@
         "hazard_categories"
       ],
       "count": 1
-    }
-  ],
-  "enrichment_queue_top_50": [
+    },
     {
-      "id": "ich-d6f93cc6",
-      "element_name": "Guliaria of Palaiochori",
-      "completion_status": "INCOMPLETE",
       "missing_fields": [
         "process_or_recipe",
         "materials_or_tools"
       ],
+      "count": 1
+    },
+    {
+      "missing_fields": [
+        "province_or_region",
+        "process_or_recipe",
+        "materials_or_tools",
+        "shared_heritage_metadata"
+      ],
+      "count": 1
+    }
+  ],
+  "enrichment_queue_top_50": [
+    {
+      "id": "ich-acba662d",
+      "element_name": "Male rites of passage of the Maasai community in Kenya",
+      "completion_status": "UNSET",
+      "missing_fields": [
+        "province_or_region",
+        "process_or_recipe",
+        "materials_or_tools",
+        "shared_heritage_metadata"
+      ],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "complete",
+        "province_or_region": "missing",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -94,23 +107,24 @@
         "thumbnail": "complete",
         "process_or_recipe": "missing",
         "materials_or_tools": "missing",
-        "shared_heritage_metadata": "complete",
+        "shared_heritage_metadata": "missing",
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 83,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 16,
+      "content_completeness_percent": 73,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 26,
       "priority_fields": [
         "process_or_recipe",
-        "materials_or_tools"
+        "shared_heritage_metadata",
+        "materials_or_tools",
+        "province_or_region"
       ],
       "categories": [
-        "Social Practices & Rituals",
-        "Performing Arts"
+        "Social Practices & Rituals"
       ],
-      "country": "Greece"
+      "country": "Kenya"
     },
     {
       "id": "ich-0be1c636",
@@ -14533,10 +14547,7 @@
       "id": "ich-d6f93cc6",
       "element_name": "Guliaria of Palaiochori",
       "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
@@ -14547,20 +14558,17 @@
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 83,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 16,
-      "priority_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
+      "content_completeness_percent": 100,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
       "categories": [
         "Social Practices & Rituals",
         "Performing Arts"
@@ -14635,6 +14643,47 @@
         "Social Practices & Rituals"
       ],
       "country": "Australia"
+    },
+    {
+      "id": "ich-acba662d",
+      "element_name": "Male rites of passage of the Maasai community in Kenya",
+      "completion_status": "UNSET",
+      "missing_fields": [
+        "province_or_region",
+        "process_or_recipe",
+        "materials_or_tools",
+        "shared_heritage_metadata"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "missing",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "missing",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 73,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 26,
+      "priority_fields": [
+        "process_or_recipe",
+        "shared_heritage_metadata",
+        "materials_or_tools",
+        "province_or_region"
+      ],
+      "categories": [
+        "Social Practices & Rituals"
+      ],
+      "country": "Kenya"
     }
   ]
 }
