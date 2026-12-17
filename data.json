@@ -69160,7 +69160,8 @@
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.toolboxfocusvakmanschap.be/nl/cases-templates-nieuws/hoe-en-waarom-immaterieel-erfgoed-en-vakmanschap-documenteren&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
         "https://www.toolboxfocusvakmanschap.be/nl/cases-templates-nieuws/hoe-en-waarom-immaterieel-erfgoed-en-vakmanschap-documenteren",
-        "https://www.immaterieelerfgoed.be/nl/kennis/projecten/focus-vakmanschap/"
+        "https://www.immaterieelerfgoed.be/nl/kennis/projecten/focus-vakmanschap/",
+        "https://en.wikipedia.org/wiki/Processional_giant"
       ],
       "scraped_at": "2026-12-17T00:45:19.041691Z",
       "location": {
@@ -69169,8 +69170,8 @@
           "West Flanders",
           "Flanders"
         ],
-        "lat": 51.0404747,
-        "lng": 2.9994213
+        "lat": 50.6402809,
+        "lng": 4.6667145
       },
       "resume_analisa": {
         "description": "Crafting processional giants (reuzenmaken), including the sculpting, modeling, and construction of giant heads and armatures, is a specialized folk craft in Flanders, Belgium. These colossal figures, created and maintained by local heritage associations such as Reuzen in Vlaanderen vzw, are carried or wheeled through towns during community processions, pageants, and local festivities.",
@@ -69189,7 +69190,16 @@
         ],
         "drr_relevance": false
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "crafting_process",
+        "materials_and_tools": [
+          "papier-mâché",
+          "wood frame",
+          "fabric",
+          "paint"
+        ],
+        "step_by_step": []
+      },
       "shared_heritage_detection": {
         "is_shared": true,
         "confidence_score": 0.95,
@@ -69280,17 +69290,160 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "materials_or_tools"
+        ],
+        "remaining_fields": [
+          "process_or_recipe"
+        ],
+        "checked_at": "2026-12-17T22:40:26.523446Z"
+      }
+    },
+    {
+      "id": "ich-d1e3a443",
+      "element_name": "Makonde Woodcarvings (Vinyago vya Kimakonde)",
+      "categories": [
+        "Traditional Craftsmanship",
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category": "Traditional Craftsmanship",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.dw.com/sw/vinyago-vya-kimakonde-sanaa-ya-utambulisho-na-urithi/a-78546013&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://www.dw.com/sw/vinyago-vya-kimakonde-sanaa-ya-utambulisho-na-urithi/a-78546013"
+      ],
+      "scraped_at": "2026-12-17T22:40:41.231491Z",
+      "location": {
+        "country": "Tanzania",
+        "provinces": [
+          "Mtwara",
+          "Ruvuma"
+        ],
+        "lat": -10.6990264,
+        "lng": 39.0217984
+      },
+      "resume_analisa": {
+        "description": "Makonde woodcarvings (vinyago vya Kimakonde) are a traditional sculpture art originating among the Makonde community of southern Tanzania and northern Mozambique. Sculptors select specific woods and carefully shape them to depict human faces, animals, revered elders, and cultural narratives. A well-known style known as 'ujamaa' depicts interlocking figures arranged in a connected column or chain, symbolizing family unity and community solidarity.",
+        "cultural_significance": "Makonde woodcarvings serve as a vital medium of cultural identity, collective memory, and ancestral reverence. Traditionally, the carvings accompanied important cultural rituals such as unyago (initiation rites) and traditional community dances including the sindimba. The knowledge and technique are passed down generationally from master carvers to apprentices.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "Makonde Woodcarving",
+          "Vinyago vya Kimakonde",
+          "Tanzania Craftsmanship",
+          "Ujamaa Carvings",
+          "Sindimba"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.95,
+        "related_elements": [
+          {
+            "country": "Mozambique",
+            "element_name": "Makonde Woodcarving",
+            "relationship_reason": "Makonde woodcarving originated among the cross-border Makonde ethnic group spanning southern Tanzania and northern Mozambique (Cabo Delgado), sharing identical artistic forms, initiation symbolism, and carving traditions."
+          }
+        ]
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-17T00:46:10.480350Z",
-    "total_ich_elements": 371,
+    "generated_at": "2026-12-17T22:41:10.462648Z",
+    "total_ich_elements": 372,
     "complete_records": 363,
-    "incomplete_records": 8,
+    "incomplete_records": 9,
     "categories_breakdown": {
-      "Traditional Craftsmanship": 131,
-      "Social Practices & Rituals": 107,
+      "Traditional Craftsmanship": 132,
+      "Social Practices & Rituals": 108,
       "Culinary Traditions": 69,
       "Performing Arts": 49,
       "Social Practices & Rituals | Performing Arts": 5,
