@@ -68999,7 +68999,9 @@
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//ich.unesco.org/en/what-is-intangible-heritage-00003&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
         "https://ich.unesco.org/en/what-is-intangible-heritage-00003",
-        "https://en.ccunesco.ca/blog/2019/10/understanding-intangible-cultural-heritage"
+        "https://en.ccunesco.ca/blog/2019/10/understanding-intangible-cultural-heritage",
+        "https://ich.unesco.org/en/USL/enkipaata-eunoto-and-olng-esherr-three-male-rites-of-passage-of-the-maasai-community-01390",
+        "https://open.substack.com/pub/nomadyvonne/p/the-evolution-and-significance-of"
       ],
       "scraped_at": "2026-12-16T08:54:26.782639Z",
       "location": {
@@ -69015,7 +69017,7 @@
         "drr_category_valid": true,
         "drr_relevance_level": "Not Directly Related to DRR",
         "hazard_categories": [],
-        "drr_mechanism": null,
+        "drr_mechanism": "By fostering strong social bonds, collective identity, and intergenerational knowledge transfer, the rites enhance the community's capacity to cooperate and support each other during disasters, thereby contributing indirectly to resilience.",
         "gemini_tags": [
           "Masai\",\"Rite of Passage\",\"Social Cohesion\"]}",
           "resume_tata_cara",
@@ -69106,17 +69108,189 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "resume_tata_cara": {
+        "type": "ritual_sequence",
+        "materials_and_tools": [
+          "shaving tools (knives)",
+          "meat (cattle)"
+        ],
+        "step_by_step": [
+          "Enkipaata: induction of boys and initial teachings.",
+          "Period of seclusion and training for young men.",
+          "Eunoto: ceremonial shaving of morans to mark transition to adulthood.",
+          "Olng'esherr: communal meat‑eating ceremony that ends moranism and initiates elderhood."
+        ]
+      },
+      "shared_heritage_detection": {
+        "is_shared": false,
+        "confidence_score": 0.0,
+        "related_elements": []
+      },
+      "completion_status": "COMPLETE",
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "process_or_recipe",
+          "materials_or_tools",
+          "shared_heritage_metadata"
+        ],
+        "filled_fields": [
+          "process_or_recipe",
+          "materials_or_tools",
+          "shared_heritage_metadata"
+        ],
+        "remaining_fields": [
+          "province_or_region"
+        ],
+        "checked_at": "2026-12-17T00:44:54.492870Z"
+      }
+    },
+    {
+      "id": "ich-6027c929",
+      "element_name": "Crafting of processional giants (Reuzenmaken)",
+      "categories": [
+        "Traditional Craftsmanship",
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category": "Traditional Craftsmanship",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.toolboxfocusvakmanschap.be/nl/cases-templates-nieuws/hoe-en-waarom-immaterieel-erfgoed-en-vakmanschap-documenteren&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://www.toolboxfocusvakmanschap.be/nl/cases-templates-nieuws/hoe-en-waarom-immaterieel-erfgoed-en-vakmanschap-documenteren",
+        "https://www.immaterieelerfgoed.be/nl/kennis/projecten/focus-vakmanschap/"
+      ],
+      "scraped_at": "2026-12-17T00:45:19.041691Z",
+      "location": {
+        "country": "Belgium",
+        "provinces": [
+          "West Flanders",
+          "Flanders"
+        ],
+        "lat": 51.0404747,
+        "lng": 2.9994213
+      },
+      "resume_analisa": {
+        "description": "Crafting processional giants (reuzenmaken), including the sculpting, modeling, and construction of giant heads and armatures, is a specialized folk craft in Flanders, Belgium. These colossal figures, created and maintained by local heritage associations such as Reuzen in Vlaanderen vzw, are carried or wheeled through towns during community processions, pageants, and local festivities.",
+        "cultural_significance": "Processional giants represent local identity, civic pride, and living folklore. Building and maintaining them relies on collective community collaboration, passing down technical skills in carpentry, sculpting, papier-mâché, and costuming. Audiovisual documentation plays a critical role in safeguarding and transmitting this living craft to future generations.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "Living Heritage Documentation",
+          "Processional Giants",
+          "Reuzen in Vlaanderen",
+          "Traditional Craftsmanship",
+          "Flemish Folklore"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.95,
+        "related_elements": [
+          {
+            "country": "France",
+            "element_name": "Processional giants and dragons of northern France",
+            "relationship_reason": "Shares identical historical origins, folkloric functions, and craft techniques across the Franco-Belgian region (inscribed jointly under UNESCO ICH)."
+          },
+          {
+            "country": "Spain",
+            "element_name": "Gegants i capgrossos (Giants and big-heads)",
+            "relationship_reason": "Shared European tradition of creating oversized anthropomorphic effigies for civic and religious street celebrations."
+          }
+        ]
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-16T08:54:34.427091Z",
-    "total_ich_elements": 370,
-    "complete_records": 362,
+    "generated_at": "2026-12-17T00:46:10.480350Z",
+    "total_ich_elements": 371,
+    "complete_records": 363,
     "incomplete_records": 8,
     "categories_breakdown": {
-      "Traditional Craftsmanship": 130,
-      "Social Practices & Rituals": 106,
+      "Traditional Craftsmanship": 131,
+      "Social Practices & Rituals": 107,
       "Culinary Traditions": 69,
       "Performing Arts": 49,
       "Social Practices & Rituals | Performing Arts": 5,
