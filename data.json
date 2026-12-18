@@ -69318,7 +69318,11 @@
       "category_valid": true,
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.dw.com/sw/vinyago-vya-kimakonde-sanaa-ya-utambulisho-na-urithi/a-78546013&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
-        "https://www.dw.com/sw/vinyago-vya-kimakonde-sanaa-ya-utambulisho-na-urithi/a-78546013"
+        "https://www.dw.com/sw/vinyago-vya-kimakonde-sanaa-ya-utambulisho-na-urithi/a-78546013",
+        "https://www.africantrekkers.com/discovering-tanzanias-rich-cultural-heritage",
+        "https://thetanzaniablog.com/blog/art-craft/dancing-wood-and-living-history",
+        "https://niokolo.store/en/blogs/art-et-artisanat-africain-masques-tableaux-et-traditions/makonde-sculpture-tanzania-wood-carving-the-living-wood-speaks",
+        "https://www.siasafaris.com/makonde-woodcarving-art-and-culture"
       ],
       "scraped_at": "2026-12-17T22:40:41.231491Z",
       "location": {
@@ -69327,8 +69331,8 @@
           "Mtwara",
           "Ruvuma"
         ],
-        "lat": -10.6990264,
-        "lng": 39.0217984
+        "lat": -6.5247123,
+        "lng": 35.7878438
       },
       "resume_analisa": {
         "description": "Makonde woodcarvings (vinyago vya Kimakonde) are a traditional sculpture art originating among the Makonde community of southern Tanzania and northern Mozambique. Sculptors select specific woods and carefully shape them to depict human faces, animals, revered elders, and cultural narratives. A well-known style known as 'ujamaa' depicts interlocking figures arranged in a connected column or chain, symbolizing family unity and community solidarity.",
@@ -69347,7 +69351,26 @@
         ],
         "drr_relevance": false
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "crafting_process",
+        "materials_and_tools": [
+          "African blackwood (mpingo)",
+          "axe",
+          "chisel",
+          "mallet",
+          "knife",
+          "natural oils",
+          "pigments"
+        ],
+        "step_by_step": [
+          "Select a suitable piece of mpingo wood, often guided by a spiritual connection to the material.",
+          "Prepare the wood block and outline the intended figure mentally; no sketches are used.",
+          "Use an axe or large knife to rough out the basic shape.",
+          "Refine details with chisels, knives, and a mallet, employing techniques believed to release spirits from the wood.",
+          "Carve interconnected figures that convey family stories or mythological scenes.",
+          "Finish the sculpture by polishing and applying natural oils or pigments for protection and aesthetic enhancement."
+        ]
+      },
       "shared_heritage_detection": {
         "is_shared": true,
         "confidence_score": 0.95,
@@ -69433,11 +69456,24 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "SUCCESS",
+        "targeted_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "remaining_fields": [],
+        "checked_at": "2026-12-18T22:38:48.532948Z"
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-17T22:41:10.462648Z",
+    "generated_at": "2026-12-18T22:41:22.937772Z",
     "total_ich_elements": 372,
     "complete_records": 363,
     "incomplete_records": 9,
