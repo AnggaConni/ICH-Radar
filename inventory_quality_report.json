@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T22:41:23.115743+00:00",
-  "inventory_total": 372,
+  "generated_at": "2026-12-19T21:54:48.730167+00:00",
+  "inventory_total": 373,
   "completion_status_counts": {
     "COMPLETE": 363,
-    "INCOMPLETE": 9
+    "INCOMPLETE": 10
   },
   "missing_field_counts": {
     "drr_classification": 290,
@@ -11,11 +11,11 @@
     "province_or_region": 27,
     "coordinates": 3,
     "materials_or_tools": 3,
-    "process_or_recipe": 2
+    "process_or_recipe": 1
   },
-  "average_content_completeness_percent": 94.18,
-  "average_evidence_coverage_percent": 97.18,
-  "records_with_gaps": 315,
+  "average_content_completeness_percent": 94.23,
+  "average_evidence_coverage_percent": 97.05,
+  "records_with_gaps": 314,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -71,18 +71,12 @@
         "materials_or_tools"
       ],
       "count": 1
-    },
-    {
-      "missing_fields": [
-        "process_or_recipe"
-      ],
-      "count": 1
     }
   ],
   "enrichment_queue_top_50": [
     {
-      "id": "ich-0be1c636",
-      "element_name": "Teko Porã",
+      "id": "ich-83877e96",
+      "element_name": "Ruwatan Ritual of Kampung Adat Ciptagelar",
       "completion_status": "INCOMPLETE",
       "missing_fields": [
         "process_or_recipe",
@@ -105,8 +99,8 @@
         "hazard_categories": "complete"
       },
       "content_completeness_percent": 83,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 4,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
       "enrichment_priority_score": 16,
       "priority_fields": [
         "process_or_recipe",
@@ -116,43 +110,7 @@
         "Social Practices & Rituals",
         "Oral Traditions"
       ],
-      "country": "Brazil"
-    },
-    {
-      "id": "ich-6027c929",
-      "element_name": "Crafting of processional giants (Reuzenmaken)",
-      "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "process_or_recipe"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "complete",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "complete",
-        "hazard_categories": "complete"
-      },
-      "content_completeness_percent": 87,
-      "evidence_coverage_percent": 75,
-      "evidence_url_count": 3,
-      "enrichment_priority_score": 12,
-      "priority_fields": [
-        "process_or_recipe"
-      ],
-      "categories": [
-        "Traditional Craftsmanship",
-        "Social Practices & Rituals"
-      ],
-      "country": "Belgium"
+      "country": "Indonesia"
     },
     {
       "id": "ich-5a840579",
@@ -1849,6 +1807,41 @@
       ],
       "categories": "Traditional Craftsmanship",
       "country": "Bangladesh"
+    },
+    {
+      "id": "ich-07c38d60",
+      "element_name": "Nón lá (Vietnamese Conical Hat)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 12,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Traditional Craftsmanship",
+      "country": "Vietnam"
     }
   ],
   "records": [
@@ -14569,10 +14562,7 @@
       "id": "ich-0be1c636",
       "element_name": "Teko Porã",
       "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
@@ -14583,20 +14573,17 @@
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 83,
+      "content_completeness_percent": 100,
       "evidence_coverage_percent": 100,
       "evidence_url_count": 4,
-      "enrichment_priority_score": 16,
-      "priority_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
       "categories": [
         "Social Practices & Rituals",
         "Oral Traditions"
@@ -14673,9 +14660,7 @@
       "id": "ich-6027c929",
       "element_name": "Crafting of processional giants (Reuzenmaken)",
       "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "process_or_recipe"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
@@ -14686,19 +14671,17 @@
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "missing",
+        "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 87,
-      "evidence_coverage_percent": 75,
-      "evidence_url_count": 3,
-      "enrichment_priority_score": 12,
-      "priority_fields": [
-        "process_or_recipe"
-      ],
+      "content_completeness_percent": 100,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 5,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
       "categories": [
         "Traditional Craftsmanship",
         "Social Practices & Rituals"
@@ -14736,6 +14719,44 @@
         "Social Practices & Rituals"
       ],
       "country": "Tanzania"
+    },
+    {
+      "id": "ich-83877e96",
+      "element_name": "Ruwatan Ritual of Kampung Adat Ciptagelar",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 83,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 16,
+      "priority_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "categories": [
+        "Social Practices & Rituals",
+        "Oral Traditions"
+      ],
+      "country": "Indonesia"
     }
   ]
 }

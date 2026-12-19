@@ -68721,8 +68721,19 @@
       },
       "resume_tata_cara": {
         "type": "ritual_sequence",
-        "materials_and_tools": [],
-        "step_by_step": []
+        "materials_and_tools": [
+          "local food ingredients",
+          "coffee beans",
+          "traditional coffee brewing equipment",
+          "communal laundry facilities"
+        ],
+        "step_by_step": [
+          "Source local ingredients and coffee beans",
+          "Prepare traditional dishes using indigenous cooking methods",
+          "Brew coffee following customary techniques",
+          "Serve food and coffee in a communal setting",
+          "Provide laundry services using shared facilities"
+        ]
       },
       "shared_heritage_detection": {
         "is_shared": true,
@@ -68816,20 +68827,17 @@
         "last_error": null
       },
       "enrichment_quality": {
-        "status": "PARTIAL",
+        "status": "SUCCESS",
         "targeted_fields": [
-          "province_or_region",
           "process_or_recipe",
           "materials_or_tools"
         ],
         "filled_fields": [
-          "province_or_region"
-        ],
-        "remaining_fields": [
           "process_or_recipe",
           "materials_or_tools"
         ],
-        "checked_at": "2026-12-15T14:34:14.060664Z"
+        "remaining_fields": [],
+        "checked_at": "2026-12-19T21:53:39.130096Z"
       }
     },
     {
@@ -69161,7 +69169,9 @@
       "source_urls": [
         "https://www.toolboxfocusvakmanschap.be/nl/cases-templates-nieuws/hoe-en-waarom-immaterieel-erfgoed-en-vakmanschap-documenteren",
         "https://www.immaterieelerfgoed.be/nl/kennis/projecten/focus-vakmanschap/",
-        "https://en.wikipedia.org/wiki/Processional_giant"
+        "https://en.wikipedia.org/wiki/Processional_giant",
+        "https://ich.unesco.org/en/RL/processional-giants-and-dragons-in-belgium-and-france-00153",
+        "https://web.archive.org/web/20070427153103/http://www.unesco.org/culture/intangible-heritage/05eur_uk.htm"
       ],
       "scraped_at": "2026-12-17T00:45:19.041691Z",
       "location": {
@@ -69180,7 +69190,7 @@
         "drr_category_valid": true,
         "drr_relevance_level": "Not Directly Related to DRR",
         "hazard_categories": [],
-        "drr_mechanism": null,
+        "drr_mechanism": "null",
         "gemini_tags": [
           "Living Heritage Documentation",
           "Processional Giants",
@@ -69198,7 +69208,9 @@
           "fabric",
           "paint"
         ],
-        "step_by_step": []
+        "step_by_step": [
+          "..."
+        ]
       },
       "shared_heritage_detection": {
         "is_shared": true,
@@ -69292,19 +69304,17 @@
         "last_error": null
       },
       "enrichment_quality": {
-        "status": "PARTIAL",
+        "status": "SUCCESS",
         "targeted_fields": [
-          "process_or_recipe",
-          "materials_or_tools"
-        ],
-        "filled_fields": [
-          "materials_or_tools"
-        ],
-        "remaining_fields": [
           "process_or_recipe"
         ],
-        "checked_at": "2026-12-17T22:40:26.523446Z"
-      }
+        "filled_fields": [
+          "process_or_recipe"
+        ],
+        "remaining_fields": [],
+        "checked_at": "2026-12-19T21:53:56.217043Z"
+      },
+      "process_or_recipe": "The construction of a processional giant involves several months of work: (1) design and scaling of the figure; (2) building an internal wooden or metal frame; (3) covering the frame with layers of fabric, papier‑mâché or plaster; (4) sculpting and detailing the surface; (5) painting and decorating with traditional motifs; (6) installing movable parts (e.g., arms, head) and fitting the figure onto a wheeled carriage; (7) regular maintenance and repairs before each procession. This sequence is transmitted through apprenticeships and workshops, as noted in UNESCO documentation describing the need for “months of work and knowledge of many techniques” (UNESCO Intangible Cultural Heritage, 2005)."
     },
     {
       "id": "ich-d1e3a443",
@@ -69470,21 +69480,149 @@
         "remaining_fields": [],
         "checked_at": "2026-12-18T22:38:48.532948Z"
       }
+    },
+    {
+      "id": "ich-83877e96",
+      "element_name": "Ruwatan Ritual of Kampung Adat Ciptagelar",
+      "categories": [
+        "Social Practices & Rituals",
+        "Oral Traditions"
+      ],
+      "categories_valid": true,
+      "category": "Social Practices & Rituals",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=http%3A//repository.upi.edu/65780&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "http://repository.upi.edu/65780"
+      ],
+      "scraped_at": "2026-12-19T21:54:32.448779Z",
+      "location": {
+        "country": "Indonesia",
+        "provinces": [
+          "West Java"
+        ],
+        "lat": -6.8891904,
+        "lng": 107.6404716
+      },
+      "resume_analisa": {
+        "description": "Ruwatan (syukuran) is a traditional ceremonial gathering and thanksgiving ritual held by the Sundanese indigenous community of Kasepuhan Ciptagelar in Kampung Adat Ciptagelar. Within the community, the ritual serves as a foundational platform for transmitting ancestral wisdom, ethical conduct, and respect for the natural environment to the younger generation through oral counsel, advice, and direct elder modeling.",
+        "cultural_significance": "Held by the Kasepuhan indigenous society, the ruwatan ritual reinforces the community's traditional worldview that nature is a sacred divine gift to be protected according to ancestral customs (tata cara leluhur). It serves as an intergenerational medium where village elders (sesepuh) and parents nurture respect for nature and communal responsibility in young children from an early age.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "Kampung Adat Ciptagelar",
+          "Ruwatan",
+          "Masyarakat Adat Sunda",
+          "Kasepuhan",
+          "Kearifan Lokal"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.75,
+        "related_elements": [
+          {
+            "country": "Indonesia",
+            "element_name": "Ruwatan Murwakala in Javanese and Sundanese Traditions",
+            "relationship_reason": "Ruwatan is a widespread traditional thanksgiving and spiritual cleansing ritual across Javanese and Sundanese communities aimed at seeking blessings, protection, and harmony."
+          }
+        ]
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
+      }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-18T22:41:22.937772Z",
-    "total_ich_elements": 372,
+    "generated_at": "2026-12-19T21:54:48.543115Z",
+    "total_ich_elements": 373,
     "complete_records": 363,
-    "incomplete_records": 9,
+    "incomplete_records": 10,
     "categories_breakdown": {
       "Traditional Craftsmanship": 132,
-      "Social Practices & Rituals": 108,
+      "Social Practices & Rituals": 109,
       "Culinary Traditions": 69,
       "Performing Arts": 49,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
-      "Oral Traditions": 45,
+      "Oral Traditions": 46,
       "Traditional Craftsmanship | Social Practices & Rituals | Culinary Traditions": 1,
       "Traditional Craftsmanship | Social Practices & Rituals": 3,
       "Social Practices & Rituals | Culinary Traditions": 2,
