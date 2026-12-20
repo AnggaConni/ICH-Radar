@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T21:54:48.730167+00:00",
-  "inventory_total": 373,
+  "generated_at": "2026-12-20T22:09:47.851424+00:00",
+  "inventory_total": 374,
   "completion_status_counts": {
-    "COMPLETE": 363,
+    "COMPLETE": 364,
     "INCOMPLETE": 10
   },
   "missing_field_counts": {
-    "drr_classification": 290,
-    "hazard_categories": 290,
+    "drr_classification": 289,
+    "hazard_categories": 289,
     "province_or_region": 27,
     "coordinates": 3,
     "materials_or_tools": 3,
     "process_or_recipe": 1
   },
-  "average_content_completeness_percent": 94.23,
-  "average_evidence_coverage_percent": 97.05,
+  "average_content_completeness_percent": 94.26,
+  "average_evidence_coverage_percent": 96.93,
   "records_with_gaps": 314,
   "gap_patterns_top_20": [
     {
@@ -28,7 +28,7 @@
       "missing_fields": [
         "province_or_region"
       ],
-      "count": 19
+      "count": 20
     },
     {
       "missing_fields": [
@@ -36,7 +36,7 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 7
+      "count": 6
     },
     {
       "missing_fields": [
@@ -111,43 +111,6 @@
         "Oral Traditions"
       ],
       "country": "Indonesia"
-    },
-    {
-      "id": "ich-5a840579",
-      "element_name": "Kimjang, making and sharing kimchi",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 20,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Social Practices & Rituals | Culinary Traditions",
-      "country": "Republic of Korea"
     },
     {
       "id": "ich-30933539",
@@ -1842,6 +1805,41 @@
       ],
       "categories": "Traditional Craftsmanship",
       "country": "Vietnam"
+    },
+    {
+      "id": "ich-7f7c0ceb",
+      "element_name": "Nanjing Yunjin Brocade Weaving Skills",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 10,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Traditional Craftsmanship",
+      "country": "China"
     }
   ],
   "records": [
@@ -9762,9 +9760,7 @@
       "element_name": "Kimjang, making and sharing kimchi",
       "completion_status": "COMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
       "field_status": {
         "element_name": "complete",
@@ -9779,19 +9775,19 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 97,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 20,
-      "enrichment_priority_score": 10,
+      "evidence_url_count": 21,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
-      "categories": "Social Practices & Rituals | Culinary Traditions",
+      "categories": [
+        "Culinary Traditions"
+      ],
       "country": "Republic of Korea"
     },
     {
@@ -14757,6 +14753,37 @@
         "Oral Traditions"
       ],
       "country": "Indonesia"
+    },
+    {
+      "id": "ich-482f03ae",
+      "element_name": "Traditional craftsmanship of making Dumbara Ratā Kalāla",
+      "completion_status": "COMPLETE",
+      "missing_fields": [],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 100,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "country": "Sri Lanka"
     }
   ]
 }

@@ -45599,7 +45599,7 @@
     {
       "id": "ich-5a840579",
       "element_name": "Kimjang, making and sharing kimchi",
-      "category": "Social Practices & Rituals | Culinary Traditions",
+      "category": "Culinary Traditions",
       "thumbnail_url": "https://ich.unesco.org/img/photo/thumb/00881-800x450-PH-CLT-ICH-00881-2012.jpg",
       "source_urls": [
         "https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-in-the-republic-of-korea-00881",
@@ -45621,7 +45621,8 @@
         "https://www.feastingathome.com/easy-kimchi-recipe/",
         "https://www.oneofeverything.ca/blog/kimchi-the-beginners-guide-to-fermenting",
         "https://www.liveeatlearn.com/how-to-make-kimchi/",
-        "https://www.thekoreanvegan.com/white-kimchi-recipe/"
+        "https://www.thekoreanvegan.com/white-kimchi-recipe/",
+        "https://koreahowto.tistory.com/21"
       ],
       "scraped_at": "2026-08-05T01:31:29.781198Z",
       "location": {
@@ -45643,7 +45644,13 @@
           "Social Ritual",
           "Intergenerational Transmission",
           "Culinary Heritage"
-        ]
+        ],
+        "drr_category": "Resilient Livelihoods & Food Security",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Indirectly Related to DRR",
+        "drr_mechanism": "Kimjang involves large‑scale preparation and fermentation of kimchi before winter, ensuring a stored food supply that sustains households and communities during cold months or periods when fresh produce is scarce, thereby enhancing food security and community resilience.",
+        "hazard_categories": [],
+        "drr_relevance": true
       },
       "resume_tata_cara": {
         "type": "Fermentation of vegetables",
@@ -45775,6 +45782,27 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Culinary Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "province_or_region",
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-20T22:09:15.469504Z"
       }
     },
     {
@@ -69608,24 +69636,168 @@
         "last_checked_at": null,
         "last_error": null
       }
+    },
+    {
+      "id": "ich-482f03ae",
+      "element_name": "Traditional craftsmanship of making Dumbara Ratā Kalāla",
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "categories_valid": true,
+      "category": "Traditional Craftsmanship",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//ich.unesco.org/en/RL/traditional-craftsmanship-of-making-dumbara-rat-kalla-01693&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://ich.unesco.org/en/RL/traditional-craftsmanship-of-making-dumbara-rat-kalla-01693",
+        "https://slncu.lk/si/partnerships-networks-si/ich-si/dumbara-rata-kalala-si/"
+      ],
+      "scraped_at": "2026-12-20T22:09:29.377004Z",
+      "location": {
+        "country": "Sri Lanka",
+        "provinces": [
+          "Central Province"
+        ],
+        "lat": 7.3822285,
+        "lng": 80.7231438
+      },
+      "resume_analisa": {
+        "description": "Dumbara Ratā Kalāla (or Dumbara mats) are traditional hand-made mats crafted in the villages of Kalasirigama and Alokagama in Sri Lanka by the Kinnara community. Made from the natural fibres of the hana plant, these intricate mats are adorned with symbolic motifs and designs, traditionally utilized as wall hangings, tapestries, or cushion covers.",
+        "cultural_significance": "Historically supplied to royal palaces and the ruling elite between the fifteenth and nineteenth centuries as an obligatory service, Dumbara mats hold immense cultural identity and value for Sri Lankans. Knowledge and skills of harvesting, dyeing, and loom-weaving are preserved and passed down through generations within the community through observation and practice.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "Traditional Craftsmanship",
+          "Weaving",
+          "Sri Lanka Heritage",
+          "Dumbara Mats",
+          "Hana Fibre"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": {
+        "type": "Craftsmanship Process",
+        "materials_and_tools": [
+          "Hana plant leaves (fibres)",
+          "Flat log",
+          "Sharp-edged piece of wood (scraping tool)",
+          "Water (for washing)",
+          "Traditional herbal dyes made with natural materials from the Dumbara valley",
+          "Weaving loom",
+          "Lath (a flat, narrow strip of wood with a hole at one end)"
+        ],
+        "step_by_step": [
+          "Harvest and gather mature leaves from the hana plant.",
+          "Separate the plant fibres by firmly pressing the leaf against a log and scraping away the fleshy parts using a sharp-edged piece of wood.",
+          "Wash the extracted plant fibres thoroughly in water to remove any remaining pulp or residue.",
+          "Spread the cleaned fibres under the sun until they are completely dried.",
+          "Comb through the dried fibres to untangle and align the strands.",
+          "Dye the processed fibres using natural herbal dyes prepared from plants and materials gathered from the Dumbara valley.",
+          "Set up the yarns on a weaving loom to establish the base structure of the mat.",
+          "Insert strands of dyed fibre through the hole at the tip of the wooden lath.",
+          "Pull the lath through the yarns on the loom to interweave intricate geometric and symbolic motifs into the mat until completion."
+        ]
+      },
+      "shared_heritage_detection": {
+        "is_shared": false,
+        "confidence_score": 0.1,
+        "related_elements": []
+      },
+      "completion_status": "COMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
+      }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-19T21:54:48.543115Z",
-    "total_ich_elements": 373,
-    "complete_records": 363,
+    "generated_at": "2026-12-20T22:09:47.670502Z",
+    "total_ich_elements": 374,
+    "complete_records": 364,
     "incomplete_records": 10,
     "categories_breakdown": {
-      "Traditional Craftsmanship": 132,
+      "Traditional Craftsmanship": 133,
       "Social Practices & Rituals": 109,
-      "Culinary Traditions": 69,
+      "Culinary Traditions": 70,
       "Performing Arts": 49,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
       "Oral Traditions": 46,
       "Traditional Craftsmanship | Social Practices & Rituals | Culinary Traditions": 1,
       "Traditional Craftsmanship | Social Practices & Rituals": 3,
-      "Social Practices & Rituals | Culinary Traditions": 2,
+      "Social Practices & Rituals | Culinary Traditions": 1,
       "Social Practices & Rituals | Traditional Craftsmanship": 1,
       "Culinary Traditions | Social Practices & Rituals": 2,
       "Performing Arts | Traditional Craftsmanship": 2,
