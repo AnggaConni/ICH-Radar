@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T01:13:00.138379+00:00",
-  "inventory_total": 375,
+  "generated_at": "2026-12-22T23:41:13.270772+00:00",
+  "inventory_total": 376,
   "completion_status_counts": {
     "COMPLETE": 364,
-    "INCOMPLETE": 11
+    "INCOMPLETE": 12
   },
   "missing_field_counts": {
     "drr_classification": 288,
     "hazard_categories": 288,
-    "province_or_region": 27,
-    "materials_or_tools": 4,
+    "province_or_region": 26,
     "coordinates": 3,
+    "materials_or_tools": 3,
     "process_or_recipe": 2
   },
-  "average_content_completeness_percent": 94.26,
-  "average_evidence_coverage_percent": 96.93,
+  "average_content_completeness_percent": 94.29,
+  "average_evidence_coverage_percent": 97.01,
   "records_with_gaps": 314,
   "gap_patterns_top_20": [
     {
@@ -67,14 +67,12 @@
     },
     {
       "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
+        "process_or_recipe"
       ],
       "count": 1
     },
     {
       "missing_fields": [
-        "province_or_region",
         "process_or_recipe",
         "materials_or_tools"
       ],
@@ -83,47 +81,8 @@
   ],
   "enrichment_queue_top_50": [
     {
-      "id": "ich-e21ac1e5",
-      "element_name": "Algerian Zellige Tilework",
-      "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "complete",
-        "hazard_categories": "complete"
-      },
-      "content_completeness_percent": 80,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 19,
-      "priority_fields": [
-        "process_or_recipe",
-        "materials_or_tools",
-        "province_or_region"
-      ],
-      "categories": [
-        "Traditional Craftsmanship"
-      ],
-      "country": "Algeria"
-    },
-    {
-      "id": "ich-83877e96",
-      "element_name": "Ruwatan Ritual of Kampung Adat Ciptagelar",
+      "id": "ich-0abe88b8",
+      "element_name": "Maya House (La Casa Maya)",
       "completion_status": "INCOMPLETE",
       "missing_fields": [
         "process_or_recipe",
@@ -152,6 +111,41 @@
       "priority_fields": [
         "process_or_recipe",
         "materials_or_tools"
+      ],
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "country": "Mexico"
+    },
+    {
+      "id": "ich-83877e96",
+      "element_name": "Ruwatan Ritual of Kampung Adat Ciptagelar",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "process_or_recipe"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 87,
+      "evidence_coverage_percent": 75,
+      "evidence_url_count": 3,
+      "enrichment_priority_score": 12,
+      "priority_fields": [
+        "process_or_recipe"
       ],
       "categories": [
         "Social Practices & Rituals",
@@ -14725,8 +14719,7 @@
       "element_name": "Ruwatan Ritual of Kampung Adat Ciptagelar",
       "completion_status": "INCOMPLETE",
       "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
+        "process_or_recipe"
       ],
       "field_status": {
         "element_name": "complete",
@@ -14739,18 +14732,17 @@
         "source_urls": "complete",
         "thumbnail": "complete",
         "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
+        "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 83,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 16,
+      "content_completeness_percent": 87,
+      "evidence_coverage_percent": 75,
+      "evidence_url_count": 3,
+      "enrichment_priority_score": 12,
       "priority_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
+        "process_or_recipe"
       ],
       "categories": [
         "Social Practices & Rituals",
@@ -14793,15 +14785,45 @@
       "id": "ich-e21ac1e5",
       "element_name": "Algerian Zellige Tilework",
       "completion_status": "INCOMPLETE",
+      "missing_fields": [],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 100,
+      "evidence_coverage_percent": 75,
+      "evidence_url_count": 3,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "country": "Algeria"
+    },
+    {
+      "id": "ich-0abe88b8",
+      "element_name": "Maya House (La Casa Maya)",
+      "completion_status": "INCOMPLETE",
       "missing_fields": [
-        "province_or_region",
         "process_or_recipe",
         "materials_or_tools"
       ],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -14814,19 +14836,18 @@
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 80,
+      "content_completeness_percent": 83,
       "evidence_coverage_percent": 25,
       "evidence_url_count": 1,
-      "enrichment_priority_score": 19,
+      "enrichment_priority_score": 16,
       "priority_fields": [
         "process_or_recipe",
-        "materials_or_tools",
-        "province_or_region"
+        "materials_or_tools"
       ],
       "categories": [
         "Traditional Craftsmanship"
       ],
-      "country": "Algeria"
+      "country": "Mexico"
     }
   ]
 }

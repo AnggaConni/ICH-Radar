@@ -69553,7 +69553,9 @@
       "category_valid": true,
       "thumbnail_url": "https://api.microlink.io/?url=http%3A//repository.upi.edu/65780&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
-        "http://repository.upi.edu/65780"
+        "http://repository.upi.edu/65780",
+        "https://ciptagelar.com",
+        "https://etnis.id/featured/ritual-adat-dalam-budaya-pertanian-di-kasepuhan-ciptagelar"
       ],
       "scraped_at": "2026-12-19T21:54:32.448779Z",
       "location": {
@@ -69561,8 +69563,8 @@
         "provinces": [
           "West Java"
         ],
-        "lat": -6.8891904,
-        "lng": 107.6404716
+        "lat": -2.4833826,
+        "lng": 117.8902853
       },
       "resume_analisa": {
         "description": "Ruwatan (syukuran) is a traditional ceremonial gathering and thanksgiving ritual held by the Sundanese indigenous community of Kasepuhan Ciptagelar in Kampung Adat Ciptagelar. Within the community, the ritual serves as a foundational platform for transmitting ancestral wisdom, ethical conduct, and respect for the natural environment to the younger generation through oral counsel, advice, and direct elder modeling.",
@@ -69571,7 +69573,7 @@
         "drr_category_valid": true,
         "drr_relevance_level": "Not Directly Related to DRR",
         "hazard_categories": [],
-        "drr_mechanism": null,
+        "drr_mechanism": "The ruwatan ceremony brings community members together in a shared act of gratitude and oral teaching, strengthening social bonds and collective identity, which enhances the community’s capacity to respond collectively to hazards and recover after events.",
         "gemini_tags": [
           "Kampung Adat Ciptagelar",
           "Ruwatan",
@@ -69581,7 +69583,15 @@
         ],
         "drr_relevance": false
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "ritual_sequence",
+        "materials_and_tools": [
+          "traditional food offerings (e.g., bubur sumsum)",
+          "ceremonial rice bundles (pocongan padi)",
+          "ritual utensils"
+        ],
+        "step_by_step": []
+      },
       "shared_heritage_detection": {
         "is_shared": true,
         "confidence_score": 0.75,
@@ -69667,6 +69677,20 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "materials_or_tools"
+        ],
+        "remaining_fields": [
+          "process_or_recipe"
+        ],
+        "checked_at": "2026-12-22T23:40:30.927912Z"
       }
     },
     {
@@ -69824,12 +69848,16 @@
       "category_valid": true,
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//alawwel.com/ur/articles/story-9456-ur-20e4e3ba75&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
-        "https://alawwel.com/ur/articles/story-9456-ur-20e4e3ba75"
+        "https://alawwel.com/ur/articles/story-9456-ur-20e4e3ba75",
+        "https://www.youtube.com/watch?v=45hMz0gwLW8",
+        "https://algeriatourismguide.com/en/algerian-zellige-unesco"
       ],
       "scraped_at": "2026-12-22T01:12:44.290005Z",
       "location": {
         "country": "Algeria",
-        "provinces": [],
+        "provinces": [
+          "Msila"
+        ],
         "lat": 36.7729333,
         "lng": 3.0588445
       },
@@ -69850,7 +69878,24 @@
         ],
         "drr_relevance": false
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "crafting_process",
+        "materials_and_tools": [
+          "natural clay",
+          "mineral pigments for glaze",
+          "kiln",
+          "hand cutting tools (saw, chisel)"
+        ],
+        "step_by_step": [
+          "Shape natural clay into slabs or tiles",
+          "Dry the shaped clay",
+          "Fire the dried clay in a kiln to harden",
+          "Apply mineral glaze in rich colours",
+          "Fire again to fuse the glaze",
+          "Hand‑cut the glazed tiles into precise geometric shapes (stars, polygons)",
+          "Assemble the pieces into interlocking patterns on walls, courtyards, arches, fountains"
+        ]
+      },
       "shared_heritage_detection": {
         "is_shared": true,
         "confidence_score": 0.95,
@@ -69936,16 +69981,151 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "SUCCESS",
+        "targeted_fields": [
+          "province_or_region",
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "remaining_fields": [],
+        "checked_at": "2026-12-22T23:40:00.939925Z"
+      }
+    },
+    {
+      "id": "ich-0abe88b8",
+      "element_name": "Maya House (La Casa Maya)",
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "categories_valid": true,
+      "category": "Traditional Craftsmanship",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.unesco.org/es/articles/la-casa-maya-proceso-de-arquitectura-vernacula-pragmatica-y-tradicionalmente-sustentable&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://www.unesco.org/es/articles/la-casa-maya-proceso-de-arquitectura-vernacula-pragmatica-y-tradicionalmente-sustentable"
+      ],
+      "scraped_at": "2026-12-22T23:41:05.381203Z",
+      "location": {
+        "country": "Mexico",
+        "provinces": [
+          "Campeche"
+        ],
+        "lat": 19.0,
+        "lng": -90.5
+      },
+      "resume_analisa": {
+        "description": "The Maya House (La Casa Maya) is a vernacular architectural typology of the Maya people, constructed with locally sourced materials and traditional building knowledge that reflects the community’s cosmology, social organization, and deep environmental adaptation.",
+        "cultural_significance": "It represents the continuity of Maya cultural identity, embodying ancestral knowledge, sustainable construction practices, and a symbolic relationship between built space and the natural landscape.",
+        "drr_category": "Resilient Housing & Settlement Practices",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": "The design uses locally available, lightweight materials and construction forms adapted to climate, topography, and vegetation, which naturally mitigate environmental stresses such as flooding, drought and temperature extremes, thereby enhancing the settlement’s overall resilience.",
+        "gemini_tags": [
+          "vernacular architecture",
+          "Maya house",
+          "sustainable construction",
+          "traditional building knowledge"
+        ],
+        "drr_relevance": true
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": false,
+        "confidence_score": 0.0,
+        "related_elements": []
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-22T01:12:59.987443Z",
-    "total_ich_elements": 375,
+    "generated_at": "2026-12-22T23:41:13.085571Z",
+    "total_ich_elements": 376,
     "complete_records": 364,
-    "incomplete_records": 11,
+    "incomplete_records": 12,
     "categories_breakdown": {
-      "Traditional Craftsmanship": 134,
+      "Traditional Craftsmanship": 135,
       "Social Practices & Rituals": 109,
       "Culinary Traditions": 70,
       "Performing Arts": 49,
