@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-20T22:09:47.851424+00:00",
-  "inventory_total": 374,
+  "generated_at": "2026-12-22T01:13:00.138379+00:00",
+  "inventory_total": 375,
   "completion_status_counts": {
     "COMPLETE": 364,
-    "INCOMPLETE": 10
+    "INCOMPLETE": 11
   },
   "missing_field_counts": {
-    "drr_classification": 289,
-    "hazard_categories": 289,
+    "drr_classification": 288,
+    "hazard_categories": 288,
     "province_or_region": 27,
+    "materials_or_tools": 4,
     "coordinates": 3,
-    "materials_or_tools": 3,
-    "process_or_recipe": 1
+    "process_or_recipe": 2
   },
   "average_content_completeness_percent": 94.26,
   "average_evidence_coverage_percent": 96.93,
@@ -36,7 +36,7 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 6
+      "count": 5
     },
     {
       "missing_fields": [
@@ -71,9 +71,56 @@
         "materials_or_tools"
       ],
       "count": 1
+    },
+    {
+      "missing_fields": [
+        "province_or_region",
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "count": 1
     }
   ],
   "enrichment_queue_top_50": [
+    {
+      "id": "ich-e21ac1e5",
+      "element_name": "Algerian Zellige Tilework",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "province_or_region",
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "missing",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 80,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 19,
+      "priority_fields": [
+        "process_or_recipe",
+        "materials_or_tools",
+        "province_or_region"
+      ],
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "country": "Algeria"
+    },
     {
       "id": "ich-83877e96",
       "element_name": "Ruwatan Ritual of Kampung Adat Ciptagelar",
@@ -111,43 +158,6 @@
         "Oral Traditions"
       ],
       "country": "Indonesia"
-    },
-    {
-      "id": "ich-30933539",
-      "element_name": "Fried Wheat Gluten (Mianjin)",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Culinary Traditions",
-      "country": "China"
     },
     {
       "id": "ich-58aabffd",
@@ -10529,15 +10539,11 @@
       "id": "ich-30933539",
       "element_name": "Fried Wheat Gluten (Mianjin)",
       "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -10547,19 +10553,17 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+      "content_completeness_percent": 100,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 5,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Culinary Traditions"
       ],
-      "categories": "Culinary Traditions",
       "country": "China"
     },
     {
@@ -14784,6 +14788,45 @@
         "Traditional Craftsmanship"
       ],
       "country": "Sri Lanka"
+    },
+    {
+      "id": "ich-e21ac1e5",
+      "element_name": "Algerian Zellige Tilework",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "province_or_region",
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "missing",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 80,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 19,
+      "priority_fields": [
+        "process_or_recipe",
+        "materials_or_tools",
+        "province_or_region"
+      ],
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "country": "Algeria"
     }
   ]
 }

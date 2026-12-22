@@ -49411,12 +49411,18 @@
       "category": "Culinary Traditions",
       "thumbnail_url": "https://passtheflamingo.com/wp-content/uploads/2020/01/IMG_20200112_170703-1024x768.jpg",
       "source_urls": [
-        "https://passtheflamingo.com/2020/01/13/a-historical-chinese-recipe/"
+        "https://passtheflamingo.com/2020/01/13/a-historical-chinese-recipe/",
+        "https://www.theworldofchinese.com/2019/11/gluttons-for-gluten",
+        "https://enapp.chinadaily.com.cn/a/201911/17/AP5dd0e1e0a310aba8ca8cb321.html",
+        "https://grokipedia.com/page/Latiao",
+        "https://www.facebook.com/TasteAtlas/posts/kao-mianjin-china-taste-china-what-might-look-like-spiralized-sausages-on-a-skew/1493591882800402"
       ],
       "scraped_at": "2026-08-21T00:41:00Z",
       "location": {
         "country": "China",
-        "provinces": [],
+        "provinces": [
+          "Hunan"
+        ],
         "lat": 34.5412252,
         "lng": 108.9237067
       },
@@ -49430,7 +49436,12 @@
           "Traditional food processing",
           "Wheat gluten",
           "Song Dynasty food"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_relevance": false
       },
       "resume_tata_cara": {
         "type": "Food preparation technique and recipe (frying gluten)",
@@ -49536,6 +49547,27 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Culinary Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-22T01:12:21.242963Z"
       }
     },
     {
@@ -69780,15 +69812,140 @@
         "last_checked_at": null,
         "last_error": null
       }
+    },
+    {
+      "id": "ich-e21ac1e5",
+      "element_name": "Algerian Zellige Tilework",
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "categories_valid": true,
+      "category": "Traditional Craftsmanship",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//alawwel.com/ur/articles/story-9456-ur-20e4e3ba75&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://alawwel.com/ur/articles/story-9456-ur-20e4e3ba75"
+      ],
+      "scraped_at": "2026-12-22T01:12:44.290005Z",
+      "location": {
+        "country": "Algeria",
+        "provinces": [],
+        "lat": 36.7729333,
+        "lng": 3.0588445
+      },
+      "resume_analisa": {
+        "description": "Zellige tilework is a traditional art of geometric mosaic terracotta tiling. Inscribed on UNESCO's Intangible Cultural Heritage list for Algeria, the craft involves shaping, cutting, and assembling glazed ceramic pieces into intricate geometric patterns used to ornament traditional architecture, public monuments, and historic buildings.",
+        "cultural_significance": "Zellige represents centuries of Maghrebi architectural craftsmanship and Islamic aesthetic tradition. It embodies deep cultural and artistic identity in North Africa, serving as a prominent decorative art form while also reflecting complex historical ties and shared heritage debates between Algeria and neighboring Morocco.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "Zellige",
+          "Algerian Zellige",
+          "Traditional Craftsmanship",
+          "Mosaic Tilework",
+          "UNESCO Intangible Cultural Heritage"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.95,
+        "related_elements": [
+          {
+            "country": "Morocco",
+            "element_name": "Moroccan Zellige",
+            "relationship_reason": "Zellige is an intricate mosaic tilework tradition historically rooted across the Maghreb region; Morocco considers Zellige a foundational pillar of its own national architectural heritage and has contested exclusive national recognition."
+          }
+        ]
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
+      }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-20T22:09:47.670502Z",
-    "total_ich_elements": 374,
+    "generated_at": "2026-12-22T01:12:59.987443Z",
+    "total_ich_elements": 375,
     "complete_records": 364,
-    "incomplete_records": 10,
+    "incomplete_records": 11,
     "categories_breakdown": {
-      "Traditional Craftsmanship": 133,
+      "Traditional Craftsmanship": 134,
       "Social Practices & Rituals": 109,
       "Culinary Traditions": 70,
       "Performing Arts": 49,
