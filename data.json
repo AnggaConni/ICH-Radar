@@ -70009,7 +70009,10 @@
       "category_valid": true,
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.unesco.org/es/articles/la-casa-maya-proceso-de-arquitectura-vernacula-pragmatica-y-tradicionalmente-sustentable&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
-        "https://www.unesco.org/es/articles/la-casa-maya-proceso-de-arquitectura-vernacula-pragmatica-y-tradicionalmente-sustentable"
+        "https://www.unesco.org/es/articles/la-casa-maya-proceso-de-arquitectura-vernacula-pragmatica-y-tradicionalmente-sustentable",
+        "https://topyucatan.com/notas/the-yucatan-culture/como-se-hacen-las-casas-mayas-de-yucatan",
+        "https://yucatantoday.com/blog/la-casa-tradicional-maya",
+        "https://www.a-tierra.mx/post/casa-tradicional-maya-en-la-arquitectura-de-yucatan"
       ],
       "scraped_at": "2026-12-22T23:41:05.381203Z",
       "location": {
@@ -70017,8 +70020,8 @@
         "provinces": [
           "Campeche"
         ],
-        "lat": 19.0,
-        "lng": -90.5
+        "lat": 23.6585116,
+        "lng": -102.0077097
       },
       "resume_analisa": {
         "description": "The Maya House (La Casa Maya) is a vernacular architectural typology of the Maya people, constructed with locally sourced materials and traditional building knowledge that reflects the community’s cosmology, social organization, and deep environmental adaptation.",
@@ -70036,7 +70039,29 @@
         ],
         "drr_relevance": true
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "crafting_process",
+        "materials_and_tools": [
+          "bajarete wood poles",
+          "bejuco vines (lianas) for binding",
+          "red earth (embarro)",
+          "zacate (grass)",
+          "water",
+          "palm leaves (huano) for roofing",
+          "stone layers for floor",
+          "sascab (crushed limestone) for floor finish",
+          "clay comal (interior element)"
+        ],
+        "step_by_step": [
+          "Gather materials from the forest and ground: bajarete wood, bejucos, palm leaves, stones, red earth, zacate, water, and sascab.",
+          "Cut and shape wooden poles to form the structural frame and arches.",
+          "Tie the wooden framework together using bejuco vines, avoiding nails or metal fasteners.",
+          "Apply the embarro mixture (red earth, zacate, water) to the walls to create a protective earthen coating.",
+          "Lay stone layers on the floor and compact a final layer of sascab to create a stable surface.",
+          "Construct a steeply pitched roof by thatching palm leaves (huano) over the wooden frame.",
+          "Finish interior surfaces, optionally placing a clay or metal comal for cooking."
+        ]
+      },
       "shared_heritage_detection": {
         "is_shared": false,
         "confidence_score": 0.0,
@@ -70116,17 +70141,172 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "SUCCESS",
+        "targeted_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "remaining_fields": [],
+        "checked_at": "2026-12-23T23:39:31.379382Z"
+      }
+    },
+    {
+      "id": "ich-15a74ea9",
+      "element_name": "Lễ Cấp Sắc of the Dao Thanh Y (Dao Thanh Y Maturity Ritual)",
+      "categories": [
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category": "Social Practices & Rituals",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.youtube.com/watch%3Fv%3DkbbPNarksdo&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=kbbPNarksdo"
+      ],
+      "scraped_at": "2026-12-23T23:40:25.982453Z",
+      "location": {
+        "country": "Vietnam",
+        "provinces": [
+          "Tuyên Quang"
+        ],
+        "lat": 22.3382057,
+        "lng": 105.0715846
+      },
+      "resume_analisa": {
+        "description": "Lễ cấp sắc (maturity ordination or spirit-naming ceremony) is an essential rite of passage among the Dao Thanh Y people, marking an individual's transition into adulthood and social responsibility within the community. Rooted in indigenous customary knowledge, the ritual confers an adult spiritual name (tên âm) along with moral teachings inscribed in an ordination charter that strictly forbids wrongdoing and harmful deeds.",
+        "cultural_significance": "Celebrated at least once in a lifetime, Lễ cấp sắc holds deep spiritual and social importance for the individual, lineage, and entire village community. It demonstrates gratitude and veneration towards ancestors and village deities, enforces traditional moral codes, strengthens communal cohesion, and affirms the distinctive indigenous cultural identity of the Dao Thanh Y.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "Dao Thanh Y",
+          "Lễ cấp sắc",
+          "Indigenous Knowledge",
+          "Rites of Passage",
+          "Tuyen Quang",
+          "National Intangible Cultural Heritage"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": {
+        "type": "Ritual and initiation practice",
+        "materials_and_tools": [
+          "Ceremonial offerings and feast preparations",
+          "Ordination certificate/charter (sắc cấp)",
+          "Spiritual name documentation (tên âm)",
+          "Altar setups and ritual paraphernalia for the shamans"
+        ],
+        "step_by_step": [
+          "The host family prepares offerings and brings them to the residence of the head shaman (thầy cả) to formally report and request permission to conduct the maturity ritual.",
+          "The shaman (Thầy Mo) visits the local earth god shrine (miếu thờ thổ địa) of the village to pray and divine an auspicious date for holding the ceremony.",
+          "The shamans and ceremonial assistants arrive at the initiate's family home to set up ritual spaces, altars, and required ceremonial accoutrements.",
+          "The master shaman (thầy cả) leads the central liturgical rites—which can take place indoors, outdoors, or in a combined setting—bestowing the secret lineage spiritual name (tên âm), reading and conferring the ordination decrees (sắc cấp), and imparting moral commandments urging lifelong virtuous conduct."
+        ]
+      },
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.85,
+        "related_elements": [
+          {
+            "country": "China",
+            "element_name": "Yao Du Jie (Yao Initiation Ritual)",
+            "relationship_reason": "The Yao (Dao) ethnic subgroups in Southern China practice a closely related initiation and spiritual ordination ritual known as Du Jie."
+          }
+        ]
+      },
+      "completion_status": "COMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-22T23:41:13.085571Z",
-    "total_ich_elements": 376,
-    "complete_records": 364,
+    "generated_at": "2026-12-23T23:40:47.850091Z",
+    "total_ich_elements": 377,
+    "complete_records": 365,
     "incomplete_records": 12,
     "categories_breakdown": {
       "Traditional Craftsmanship": 135,
-      "Social Practices & Rituals": 109,
+      "Social Practices & Rituals": 110,
       "Culinary Traditions": 70,
       "Performing Arts": 49,
       "Social Practices & Rituals | Performing Arts": 5,
