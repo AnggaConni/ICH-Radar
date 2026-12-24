@@ -50383,12 +50383,16 @@
         "https://secretgreekescape.com/philoxenia-friend-to-the-stranger/",
         "https://www.greeka.com/culture/",
         "https://www.greekpod101.com/blog/2021/04/23/a-brief-overview-of-greek-culture/",
-        "https://www.greekcourses.com/blog/what-makes-greek-culture-unique"
+        "https://www.greekcourses.com/blog/what-makes-greek-culture-unique",
+        "https://www.eftopia.com/blog/filoxenia-hospitality",
+        "https://www.getgreece.com/facts/facts-about-greek-hospitality"
       ],
       "scraped_at": "2026-08-25T00:39:55.275270Z",
       "location": {
         "country": "Greece",
-        "provinces": [],
+        "provinces": [
+          "Thessaly"
+        ],
         "lat": 38.9953683,
         "lng": 21.9877132
       },
@@ -50403,7 +50407,13 @@
           "Community",
           "Mediterranean Tradition",
           "Ancient Roots"
-        ]
+        ],
+        "drr_category": "Social Cohesion & Mutual Aid",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Indirectly Related to DRR",
+        "drr_mechanism": "By fostering strong social networks and a culture of mutual assistance, filoxenia enables communities to share resources, provide temporary shelter, and coordinate support during emergencies, thereby enhancing overall resilience.",
+        "hazard_categories": [],
+        "drr_relevance": true
       },
       "resume_tata_cara": {
         "type": "Social Interaction Protocol",
@@ -50512,6 +50522,28 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Social Practices & Rituals",
+        "Culinary Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "province_or_region",
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-24T23:21:53.804275Z"
       }
     },
     {
@@ -70297,17 +70329,143 @@
         "last_checked_at": null,
         "last_error": null
       }
+    },
+    {
+      "id": "ich-13deaae9",
+      "element_name": "Traditional Indigenous Medicine practices of Aquismón (San Luis Potosí, Mexico)",
+      "categories": [
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category": "Social Practices & Rituals",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//doi.org/10.7769/gesec.v15i1.3344&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://doi.org/10.7769/gesec.v15i1.3344"
+      ],
+      "scraped_at": "2026-12-24T23:22:45.176517Z",
+      "location": {
+        "country": "Mexico",
+        "provinces": [
+          "San Luis Potosí"
+        ],
+        "lat": 22.5000001,
+        "lng": -100.4949145
+      },
+      "resume_analisa": {
+        "description": "The community of Aquismón preserves a body of knowledge and practices known as traditional indigenous medicine. It includes the identification, collection, and preparation of medicinal plants, ritual prayers, and holistic care for ailments, pregnancy, childbirth, and spiritual well‑being. Knowledge is transmitted orally across generations and is integrated into community life and emerging community‑based tourism initiatives.",
+        "cultural_significance": "These practices embody the community’s worldview, linking health to the environment, spirituality, and collective identity. They reinforce cultural continuity, empower local healers (parteras and curanderos), and contribute to the community’s sense of autonomy and pride.",
+        "drr_category": "Traditional Healing & Health Resilience",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": "When formal health services are disrupted by disasters (e.g., floods or earthquakes), the community’s own medicinal knowledge provides immediate health care, reducing morbidity and supporting recovery. The practice ensures continuity of treatment, mental‑spiritual support, and basic wound care, thereby enhancing health resilience during emergencies.",
+        "gemini_tags": [
+          "traditional medicine",
+          "indigenous knowledge",
+          "cultural heritage",
+          "health resilience"
+        ],
+        "drr_relevance": true
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.75,
+        "related_elements": [
+          {
+            "country": "Guatemala",
+            "element_name": "Traditional Maya medicinal practices",
+            "relationship_reason": "Both involve plant‑based healing, ritual accompaniment of childbirth, and intergenerational transmission of health knowledge within indigenous communities."
+          }
+        ]
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
+      }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-23T23:40:47.850091Z",
-    "total_ich_elements": 377,
+    "generated_at": "2026-12-24T23:22:53.183397Z",
+    "total_ich_elements": 378,
     "complete_records": 365,
-    "incomplete_records": 12,
+    "incomplete_records": 13,
     "categories_breakdown": {
       "Traditional Craftsmanship": 135,
-      "Social Practices & Rituals": 110,
-      "Culinary Traditions": 70,
+      "Social Practices & Rituals": 111,
+      "Culinary Traditions": 71,
       "Performing Arts": 49,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
