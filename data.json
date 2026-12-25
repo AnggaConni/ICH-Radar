@@ -70341,7 +70341,8 @@
       "category_valid": true,
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//doi.org/10.7769/gesec.v15i1.3344&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
-        "https://doi.org/10.7769/gesec.v15i1.3344"
+        "https://doi.org/10.7769/gesec.v15i1.3344",
+        "https://www.researchgate.net/publication/377511185_Medicina_tradicional_como_patrimonio_cultural_inmaterial_Los_saberes_ancestrales_y_el_turismo_comunitario_en_el_municipio_de_Aquismon_San_Luis_Potosi"
       ],
       "scraped_at": "2026-12-24T23:22:45.176517Z",
       "location": {
@@ -70349,8 +70350,8 @@
         "provinces": [
           "San Luis Potosí"
         ],
-        "lat": 22.5000001,
-        "lng": -100.4949145
+        "lat": 23.6585116,
+        "lng": -102.0077097
       },
       "resume_analisa": {
         "description": "The community of Aquismón preserves a body of knowledge and practices known as traditional indigenous medicine. It includes the identification, collection, and preparation of medicinal plants, ritual prayers, and holistic care for ailments, pregnancy, childbirth, and spiritual well‑being. Knowledge is transmitted orally across generations and is integrated into community life and emerging community‑based tourism initiatives.",
@@ -70368,7 +70369,13 @@
         ],
         "drr_relevance": true
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "ritual_sequence",
+        "materials_and_tools": [
+          "medicinal plants (various species)"
+        ],
+        "step_by_step": []
+      },
       "shared_heritage_detection": {
         "is_shared": true,
         "confidence_score": 0.75,
@@ -70454,14 +70461,153 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "materials_or_tools"
+        ],
+        "remaining_fields": [
+          "process_or_recipe"
+        ],
+        "checked_at": "2026-12-25T23:18:04.927579Z"
+      }
+    },
+    {
+      "id": "ich-2ba79d09",
+      "element_name": "The Glens Storytelling Festival",
+      "categories": [
+        "Oral Traditions"
+      ],
+      "categories_valid": true,
+      "category": "Oral Traditions",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.heritagefund.org.uk/funding/good-practice-guidance/intangible-cultural-heritage&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://www.heritagefund.org.uk/funding/good-practice-guidance/intangible-cultural-heritage"
+      ],
+      "scraped_at": "2026-12-25T23:18:46.419480Z",
+      "location": {
+        "country": "United Kingdom",
+        "provinces": [
+          "County Antrim"
+        ],
+        "lat": 54.8647255,
+        "lng": -6.1436379
+      },
+      "resume_analisa": {
+        "description": "An annual two‑day festival held in the Glens of Antrim that celebrates and promotes local storytelling, traditional music and oral heritage of the community.",
+        "cultural_significance": "The festival reinforces community identity, preserves dialects, myths, legends and songs unique to the Glens, and provides a platform for inter‑generational transmission of oral knowledge.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "storytelling",
+          "oral tradition",
+          "community festival"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.62,
+        "related_elements": [
+          {
+            "country": "Scotland",
+            "element_name": "Scottish storytelling gatherings",
+            "relationship_reason": "Both involve community‑led oral storytelling events that preserve regional dialects and folklore, reflecting a shared Celtic oral tradition."
+          }
+        ]
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-24T23:22:53.183397Z",
-    "total_ich_elements": 378,
+    "generated_at": "2026-12-25T23:18:54.243014Z",
+    "total_ich_elements": 379,
     "complete_records": 365,
-    "incomplete_records": 13,
+    "incomplete_records": 14,
     "categories_breakdown": {
       "Traditional Craftsmanship": 135,
       "Social Practices & Rituals": 111,
@@ -70469,7 +70615,7 @@
       "Performing Arts": 49,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
-      "Oral Traditions": 46,
+      "Oral Traditions": 47,
       "Traditional Craftsmanship | Social Practices & Rituals | Culinary Traditions": 1,
       "Traditional Craftsmanship | Social Practices & Rituals": 3,
       "Social Practices & Rituals | Culinary Traditions": 1,

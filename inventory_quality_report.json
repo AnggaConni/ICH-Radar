@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T23:22:53.315405+00:00",
-  "inventory_total": 378,
+  "generated_at": "2026-12-25T23:18:54.423885+00:00",
+  "inventory_total": 379,
   "completion_status_counts": {
     "COMPLETE": 365,
-    "INCOMPLETE": 13
+    "INCOMPLETE": 14
   },
   "missing_field_counts": {
     "drr_classification": 287,
@@ -11,11 +11,11 @@
     "province_or_region": 25,
     "coordinates": 3,
     "materials_or_tools": 3,
-    "process_or_recipe": 2
+    "process_or_recipe": 3
   },
-  "average_content_completeness_percent": 94.35,
-  "average_evidence_coverage_percent": 96.83,
-  "records_with_gaps": 313,
+  "average_content_completeness_percent": 94.33,
+  "average_evidence_coverage_percent": 96.7,
+  "records_with_gaps": 314,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -46,6 +46,12 @@
     },
     {
       "missing_fields": [
+        "process_or_recipe"
+      ],
+      "count": 2
+    },
+    {
+      "missing_fields": [
         "coordinates"
       ],
       "count": 1
@@ -67,12 +73,6 @@
     },
     {
       "missing_fields": [
-        "process_or_recipe"
-      ],
-      "count": 1
-    },
-    {
-      "missing_fields": [
         "process_or_recipe",
         "materials_or_tools"
       ],
@@ -81,8 +81,8 @@
   ],
   "enrichment_queue_top_50": [
     {
-      "id": "ich-13deaae9",
-      "element_name": "Traditional Indigenous Medicine practices of Aquismón (San Luis Potosí, Mexico)",
+      "id": "ich-2ba79d09",
+      "element_name": "The Glens Storytelling Festival",
       "completion_status": "INCOMPLETE",
       "missing_fields": [
         "process_or_recipe",
@@ -113,9 +113,9 @@
         "materials_or_tools"
       ],
       "categories": [
-        "Social Practices & Rituals"
+        "Oral Traditions"
       ],
-      "country": "Mexico"
+      "country": "United Kingdom"
     },
     {
       "id": "ich-83877e96",
@@ -152,6 +152,41 @@
         "Oral Traditions"
       ],
       "country": "Indonesia"
+    },
+    {
+      "id": "ich-13deaae9",
+      "element_name": "Traditional Indigenous Medicine practices of Aquismón (San Luis Potosí, Mexico)",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "process_or_recipe"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 87,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 12,
+      "priority_fields": [
+        "process_or_recipe"
+      ],
+      "categories": [
+        "Social Practices & Rituals"
+      ],
+      "country": "Mexico"
     },
     {
       "id": "ich-492577ef",
@@ -1807,41 +1842,6 @@
       ],
       "categories": "Traditional Craftsmanship",
       "country": "China"
-    },
-    {
-      "id": "ich-c28d942e",
-      "element_name": "Hanji (Korean Traditional Handmade Paper)",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "complete",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 93,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 7,
-      "enrichment_priority_score": 7,
-      "priority_fields": [
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Traditional Craftsmanship",
-      "country": "South Korea"
     }
   ],
   "records": [
@@ -14872,6 +14872,41 @@
       "element_name": "Traditional Indigenous Medicine practices of Aquismón (San Luis Potosí, Mexico)",
       "completion_status": "INCOMPLETE",
       "missing_fields": [
+        "process_or_recipe"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 87,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 12,
+      "priority_fields": [
+        "process_or_recipe"
+      ],
+      "categories": [
+        "Social Practices & Rituals"
+      ],
+      "country": "Mexico"
+    },
+    {
+      "id": "ich-2ba79d09",
+      "element_name": "The Glens Storytelling Festival",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
         "process_or_recipe",
         "materials_or_tools"
       ],
@@ -14900,9 +14935,9 @@
         "materials_or_tools"
       ],
       "categories": [
-        "Social Practices & Rituals"
+        "Oral Traditions"
       ],
-      "country": "Mexico"
+      "country": "United Kingdom"
     }
   ]
 }
