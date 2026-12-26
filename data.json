@@ -69587,7 +69587,8 @@
       "source_urls": [
         "http://repository.upi.edu/65780",
         "https://ciptagelar.com",
-        "https://etnis.id/featured/ritual-adat-dalam-budaya-pertanian-di-kasepuhan-ciptagelar"
+        "https://etnis.id/featured/ritual-adat-dalam-budaya-pertanian-di-kasepuhan-ciptagelar",
+        "https://www.tempo.co/hiburan/telusuri-misteri-kampung-adat-nusantara-baduy-kampung-ciptagelar-hingga-cikondang-137280"
       ],
       "scraped_at": "2026-12-19T21:54:32.448779Z",
       "location": {
@@ -69622,7 +69623,13 @@
           "ceremonial rice bundles (pocongan padi)",
           "ritual utensils"
         ],
-        "step_by_step": []
+        "step_by_step": [
+          "Gather community members and elders in the village space",
+          "Elders initiate the ruwatan by offering thanks and invoking blessings",
+          "Oral teachings and advice are shared through conversation and chants",
+          "Participants partake in communal food offerings as a sign of gratitude",
+          "The ceremony concludes with collective affirmation of communal solidarity"
+        ]
       },
       "shared_heritage_detection": {
         "is_shared": true,
@@ -69711,18 +69718,15 @@
         "last_error": null
       },
       "enrichment_quality": {
-        "status": "PARTIAL",
+        "status": "SUCCESS",
         "targeted_fields": [
-          "process_or_recipe",
-          "materials_or_tools"
-        ],
-        "filled_fields": [
-          "materials_or_tools"
-        ],
-        "remaining_fields": [
           "process_or_recipe"
         ],
-        "checked_at": "2026-12-22T23:40:30.927912Z"
+        "filled_fields": [
+          "process_or_recipe"
+        ],
+        "remaining_fields": [],
+        "checked_at": "2026-12-26T22:38:36.013025Z"
       }
     },
     {
@@ -70601,15 +70605,168 @@
         "last_checked_at": null,
         "last_error": null
       }
+    },
+    {
+      "id": "ich-d0af79f0",
+      "element_name": "Han Embroidery (Hanxiu)",
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "categories_valid": true,
+      "category": "Traditional Craftsmanship",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.dxswb.net/shijian/587838.html&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://www.dxswb.net/shijian/587838.html"
+      ],
+      "scraped_at": "2026-12-26T22:38:52.487786Z",
+      "location": {
+        "country": "China",
+        "provinces": [
+          "Hubei"
+        ],
+        "lat": 39.0000001,
+        "lng": 116.0
+      },
+      "resume_analisa": {
+        "description": "Han Embroidery (Hanxiu) is a traditional Chinese embroidery style native to the Jingsha, Wuhan, and Honghu regions of Hubei Province. Rooted in ancient Chu culture, it originated during the Han Dynasty, flourished during the Tang Dynasty, and peaked in the Qing Dynasty. It integrates northern and southern embroidery traditions, featuring distinct techniques such as flat gold padded embroidery and vibrant, dense needlework.",
+        "cultural_significance": "Han Embroidery embodies the historical cultural lineage of the ancient Chu Kingdom and reflects local artistic aesthetics. Guided by the principle of 'no rigid pattern, vibrancy and liveliness first' (花无正果，热闹为先), the craft represents community identity, folk spirituality, and ornamental heritage along the middle reaches of the Yangtze River.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "intangible cultural heritage",
+          "Han Embroidery",
+          "Hanxiu",
+          "traditional craftsmanship",
+          "Chinese embroidery",
+          "Chu culture",
+          "textile art"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": {
+        "type": "craftsmanship",
+        "materials_and_tools": [
+          "Fabric base cloth (silk or satin)",
+          "Fine embroidery needles",
+          "Colored silk threads",
+          "Flat gold embroidery threads",
+          "Embroidery frame or hoop",
+          "Pattern tracing tools"
+        ],
+        "step_by_step": [
+          "Design composition: Trace traditional motifs onto the base fabric using balanced, symmetrical, or continuous compositions, commonly featuring auspicious animal symbols (such as the iconic phoenix) combined with floral designs or cultural figures.",
+          "Outward-to-inward sequence planning: Adhere to the core rule of 'commencing from the outer perimeter and moving progressively inward' (从外围起绣，逐层向内走针).",
+          "Foundational stitching: Execute primary needlework techniques including pu (layering/laying flat), ya (pressing), and zhi (interlacing) to build foundational structural blocks across the outer borders.",
+          "Detail and contour locking: Apply suo (locking/chain stitching), kou (buttonhole fastening), and pan (coiling) to delineate sharp outlines and intricate decorative margins.",
+          "Overlapping and color shading: Employ tao (interlocking/overlapping stitches) to blend thread tones seamlessly and build gradient depths toward the design's core.",
+          "Flat gold padded embroidery (Pingjin Jiaxiu): Inlay and fasten metallic gold threads over padded layers to accentuate key relief contours and create opulent textural contrast.",
+          "Surface closure: Continue filling stitches layer by layer until the cloth background is completely covered, achieving the signature 'bold, rich, and seamless' (粗而不漏) full-surface aesthetic."
+        ]
+      },
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.85,
+        "related_elements": [
+          {
+            "country": "China",
+            "element_name": "Xiang Embroidery (Xiangxiu)",
+            "relationship_reason": "Shares common historical roots in the ancient Chu textile traditions of the Yangtze River basin."
+          },
+          {
+            "country": "China",
+            "element_name": "Shu Embroidery (Shuxiu)",
+            "relationship_reason": "Shares traditional Chinese silk thread manipulation techniques and regional decorative symbolism."
+          }
+        ]
+      },
+      "completion_status": "COMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
+      }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-25T23:18:54.243014Z",
-    "total_ich_elements": 379,
-    "complete_records": 365,
+    "generated_at": "2026-12-26T22:39:18.547173Z",
+    "total_ich_elements": 380,
+    "complete_records": 366,
     "incomplete_records": 14,
     "categories_breakdown": {
-      "Traditional Craftsmanship": 135,
+      "Traditional Craftsmanship": 136,
       "Social Practices & Rituals": 111,
       "Culinary Traditions": 71,
       "Performing Arts": 49,

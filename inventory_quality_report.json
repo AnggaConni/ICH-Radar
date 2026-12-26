@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T23:18:54.423885+00:00",
-  "inventory_total": 379,
+  "generated_at": "2026-12-26T22:39:18.702353+00:00",
+  "inventory_total": 380,
   "completion_status_counts": {
-    "COMPLETE": 365,
+    "COMPLETE": 366,
     "INCOMPLETE": 14
   },
   "missing_field_counts": {
@@ -11,11 +11,11 @@
     "province_or_region": 25,
     "coordinates": 3,
     "materials_or_tools": 3,
-    "process_or_recipe": 3
+    "process_or_recipe": 2
   },
-  "average_content_completeness_percent": 94.33,
-  "average_evidence_coverage_percent": 96.7,
-  "records_with_gaps": 314,
+  "average_content_completeness_percent": 94.38,
+  "average_evidence_coverage_percent": 96.58,
+  "records_with_gaps": 313,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -46,12 +46,6 @@
     },
     {
       "missing_fields": [
-        "process_or_recipe"
-      ],
-      "count": 2
-    },
-    {
-      "missing_fields": [
         "coordinates"
       ],
       "count": 1
@@ -68,6 +62,12 @@
         "coordinates",
         "drr_classification",
         "hazard_categories"
+      ],
+      "count": 1
+    },
+    {
+      "missing_fields": [
+        "process_or_recipe"
       ],
       "count": 1
     },
@@ -116,42 +116,6 @@
         "Oral Traditions"
       ],
       "country": "United Kingdom"
-    },
-    {
-      "id": "ich-83877e96",
-      "element_name": "Ruwatan Ritual of Kampung Adat Ciptagelar",
-      "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "process_or_recipe"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "complete",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "complete",
-        "hazard_categories": "complete"
-      },
-      "content_completeness_percent": 87,
-      "evidence_coverage_percent": 75,
-      "evidence_url_count": 3,
-      "enrichment_priority_score": 12,
-      "priority_fields": [
-        "process_or_recipe"
-      ],
-      "categories": [
-        "Social Practices & Rituals",
-        "Oral Traditions"
-      ],
-      "country": "Indonesia"
     },
     {
       "id": "ich-13deaae9",
@@ -1842,6 +1806,41 @@
       ],
       "categories": "Traditional Craftsmanship",
       "country": "China"
+    },
+    {
+      "id": "ich-c28d942e",
+      "element_name": "Hanji (Korean Traditional Handmade Paper)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 7,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Traditional Craftsmanship",
+      "country": "South Korea"
     }
   ],
   "records": [
@@ -14711,9 +14710,7 @@
       "id": "ich-83877e96",
       "element_name": "Ruwatan Ritual of Kampung Adat Ciptagelar",
       "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "process_or_recipe"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
@@ -14724,19 +14721,17 @@
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "missing",
+        "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 87,
-      "evidence_coverage_percent": 75,
-      "evidence_url_count": 3,
-      "enrichment_priority_score": 12,
-      "priority_fields": [
-        "process_or_recipe"
-      ],
+      "content_completeness_percent": 100,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 4,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
       "categories": [
         "Social Practices & Rituals",
         "Oral Traditions"
@@ -14938,6 +14933,37 @@
         "Oral Traditions"
       ],
       "country": "United Kingdom"
+    },
+    {
+      "id": "ich-d0af79f0",
+      "element_name": "Han Embroidery (Hanxiu)",
+      "completion_status": "COMPLETE",
+      "missing_fields": [],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 100,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
+      "categories": [
+        "Traditional Craftsmanship"
+      ],
+      "country": "China"
     }
   ]
 }
