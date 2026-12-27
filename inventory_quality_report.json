@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-26T22:39:18.702353+00:00",
-  "inventory_total": 380,
+  "generated_at": "2026-12-27T22:47:51.351580+00:00",
+  "inventory_total": 381,
   "completion_status_counts": {
-    "COMPLETE": 366,
+    "COMPLETE": 367,
     "INCOMPLETE": 14
   },
   "missing_field_counts": {
     "drr_classification": 287,
     "hazard_categories": 287,
-    "province_or_region": 25,
+    "province_or_region": 26,
     "coordinates": 3,
-    "materials_or_tools": 3,
-    "process_or_recipe": 2
+    "materials_or_tools": 2,
+    "process_or_recipe": 1
   },
-  "average_content_completeness_percent": 94.38,
-  "average_evidence_coverage_percent": 96.58,
+  "average_content_completeness_percent": 94.43,
+  "average_evidence_coverage_percent": 96.52,
   "records_with_gaps": 313,
   "gap_patterns_top_20": [
     {
@@ -28,7 +28,7 @@
       "missing_fields": [
         "province_or_region"
       ],
-      "count": 20
+      "count": 21
     },
     {
       "missing_fields": [
@@ -70,53 +70,9 @@
         "process_or_recipe"
       ],
       "count": 1
-    },
-    {
-      "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "count": 1
     }
   ],
   "enrichment_queue_top_50": [
-    {
-      "id": "ich-2ba79d09",
-      "element_name": "The Glens Storytelling Festival",
-      "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "complete",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "complete",
-        "hazard_categories": "complete"
-      },
-      "content_completeness_percent": 83,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 16,
-      "priority_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "categories": [
-        "Oral Traditions"
-      ],
-      "country": "United Kingdom"
-    },
     {
       "id": "ich-13deaae9",
       "element_name": "Traditional Indigenous Medicine practices of Aquismón (San Luis Potosí, Mexico)",
@@ -1841,6 +1797,41 @@
       ],
       "categories": "Traditional Craftsmanship",
       "country": "South Korea"
+    },
+    {
+      "id": "ich-dbde646d",
+      "element_name": "Sangkhalok Ceramic Ware",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "missing",
+        "hazard_categories": "missing"
+      },
+      "content_completeness_percent": 93,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 7,
+      "enrichment_priority_score": 7,
+      "priority_fields": [
+        "drr_classification",
+        "hazard_categories"
+      ],
+      "categories": "Traditional Craftsmanship",
+      "country": "Thailand"
     }
   ],
   "records": [
@@ -14901,10 +14892,7 @@
       "id": "ich-2ba79d09",
       "element_name": "The Glens Storytelling Festival",
       "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
+      "missing_fields": [],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
@@ -14915,20 +14903,17 @@
         "cultural_significance": "complete",
         "source_urls": "complete",
         "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 83,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 16,
-      "priority_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
+      "content_completeness_percent": 100,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 0,
+      "priority_fields": [],
       "categories": [
         "Oral Traditions"
       ],
@@ -14964,6 +14949,41 @@
         "Traditional Craftsmanship"
       ],
       "country": "China"
+    },
+    {
+      "id": "ich-533a4a6e",
+      "element_name": "Hungarian string band tradition",
+      "completion_status": "COMPLETE",
+      "missing_fields": [
+        "province_or_region"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "missing",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 97,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 3,
+      "priority_fields": [
+        "province_or_region"
+      ],
+      "categories": [
+        "Performing Arts"
+      ],
+      "country": "Hungary"
     }
   ]
 }
