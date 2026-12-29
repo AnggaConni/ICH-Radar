@@ -55120,7 +55120,9 @@
         "http://encykorea.aks.ac.kr/Contents/Item/E0078028",
         "https://www.ichpedia.org/contents/view/11311",
         "http://www.foodnews.co.kr/news/articleView.html?idxno=24505",
-        "http://www.chungryangae.com/bbs/board.php?bo_table=sub02_02&wr_id=1"
+        "http://www.chungryangae.com/bbs/board.php?bo_table=sub02_02&wr_id=1",
+        "https://qazinform.com/amp/unesco-likely-to-list-korean-jang-making-culture-as-cultural-heritage-4b8a56",
+        "https://en.yna.co.kr/view/AEN20241105002152315"
       ],
       "scraped_at": "2026-09-01T02:35:21.899454Z",
       "location": {
@@ -55132,7 +55134,7 @@
       "resume_analisa": {
         "description": "Korean Jang-making Culture, known as 'Jangdamgeugi' (장 담그기), encompasses the comprehensive knowledge, beliefs, and practices associated with preparing, managing, and utilizing 'jang' – traditional fermented soy products such as doenjang (soybean paste), ganjang (soy sauce), and gochujang (red chili paste). These fermented condiments are fundamental to the Korean diet and have been a staple for centuries, forming the backbone of Korean cuisine.",
         "cultural_significance": "The practice of Jangdamgeugi boasts a rich history, with records dating back to the Three Kingdoms period, highlighting its enduring presence in Korean society. It is intricately woven into various aspects of Korean culture, including food preparation, residential customs, seasonal traditions, folk beliefs for prosperity and health, and traditional scientific understanding. The communal act of making jang, often involving families and neighbors during the winter or early spring, fosters a strong sense of community and facilitates the intergenerational transmission of traditional knowledge. The 'jangdokdae' (the outdoor area where fermentation jars are kept) is regarded as a symbolic space representing the family's well-being and continuity. A unique aspect is the tradition of 'ssi-ganjang' (aged soy sauce), which can be preserved for decades, symbolizing a family's history and ensuring a consistent flavor in their cooking. Furthermore, jang provides essential amino acids, contributing to a balanced diet, particularly in a rice-based culinary tradition.",
-        "drr_relevance": true,
+        "drr_relevance": false,
         "drr_mechanism": "The traditional practice of Jang-making significantly contributes to disaster risk reduction by serving as a method for long-term food preservation. This ensures food security and enhances resilience against potential food shortages, especially during natural disasters or harsh seasonal conditions when fresh produce is scarce. This ancient wisdom for survival, predating modern refrigeration, relies on fermentation and salting to extend the shelf life of protein-rich soybeans, thereby providing a stable food supply.",
         "gemini_tags": [
           "Korean cuisine",
@@ -55143,7 +55145,11 @@
           "Food security",
           "Traditional knowledge",
           "Culinary heritage"
-        ]
+        ],
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": []
       },
       "resume_tata_cara": {
         "type": "Traditional Food Preparation / Fermentation",
@@ -55277,6 +55283,28 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "categories": [
+        "Culinary Traditions"
+      ],
+      "categories_valid": true,
+      "category_valid": true,
+      "drr_classification": "Not Directly Related to DRR",
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "drr_classification",
+          "hazard_categories"
+        ],
+        "filled_fields": [
+          "drr_classification"
+        ],
+        "remaining_fields": [
+          "province_or_region",
+          "hazard_categories"
+        ],
+        "checked_at": "2026-12-29T02:09:57.287234Z"
       }
     },
     {
@@ -70924,18 +70952,137 @@
         "last_checked_at": null,
         "last_error": null
       }
+    },
+    {
+      "id": "ich-65575d07",
+      "element_name": "Samba",
+      "categories": [
+        "Performing Arts"
+      ],
+      "categories_valid": true,
+      "category": "Performing Arts",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//teachy.ai/en/summaries/elementary-school/5th-grade/arts-en/cultural-heritage-tangible-and-intangible-or-traditional-summary-2c0b2&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://teachy.ai/en/summaries/elementary-school/5th-grade/arts-en/cultural-heritage-tangible-and-intangible-or-traditional-summary-2c0b2"
+      ],
+      "scraped_at": "2026-12-29T02:10:27.744237Z",
+      "location": {
+        "country": "Brazil",
+        "provinces": [
+          "Rio de Janeiro"
+        ],
+        "lat": -22.9110137,
+        "lng": -43.2093727
+      },
+      "resume_analisa": {
+        "description": "Samba is a Brazilian musical and dance expression that combines rhythmic percussion, melodic chants, and coordinated body movements, traditionally performed during festivals, celebrations, and community gatherings.",
+        "cultural_significance": "Samba embodies Brazil's Afro‑Brazilian heritage, serving as a symbol of national identity, social cohesion, and cultural continuity; it is central to Carnaval and other communal festivities.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "Samba",
+          "Brazil",
+          "Performing Arts"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": false,
+        "confidence_score": 0.0,
+        "related_elements": []
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
+      }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-27T22:47:51.163933Z",
-    "total_ich_elements": 381,
+    "generated_at": "2026-12-29T02:10:34.901467Z",
+    "total_ich_elements": 382,
     "complete_records": 367,
-    "incomplete_records": 14,
+    "incomplete_records": 15,
     "categories_breakdown": {
       "Traditional Craftsmanship": 136,
       "Social Practices & Rituals": 111,
       "Culinary Traditions": 71,
-      "Performing Arts": 50,
+      "Performing Arts": 51,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
       "Oral Traditions": 47,

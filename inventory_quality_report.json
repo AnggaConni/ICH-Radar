@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-27T22:47:51.351580+00:00",
-  "inventory_total": 381,
+  "generated_at": "2026-12-29T02:10:35.097568+00:00",
+  "inventory_total": 382,
   "completion_status_counts": {
     "COMPLETE": 367,
-    "INCOMPLETE": 14
+    "INCOMPLETE": 15
   },
   "missing_field_counts": {
-    "drr_classification": 287,
-    "hazard_categories": 287,
+    "drr_classification": 286,
+    "hazard_categories": 286,
     "province_or_region": 26,
     "coordinates": 3,
-    "materials_or_tools": 2,
-    "process_or_recipe": 1
+    "materials_or_tools": 3,
+    "process_or_recipe": 2
   },
-  "average_content_completeness_percent": 94.43,
-  "average_evidence_coverage_percent": 96.52,
-  "records_with_gaps": 313,
+  "average_content_completeness_percent": 94.42,
+  "average_evidence_coverage_percent": 96.34,
+  "records_with_gaps": 314,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -28,7 +28,7 @@
       "missing_fields": [
         "province_or_region"
       ],
-      "count": 21
+      "count": 22
     },
     {
       "missing_fields": [
@@ -36,7 +36,7 @@
         "drr_classification",
         "hazard_categories"
       ],
-      "count": 4
+      "count": 3
     },
     {
       "missing_fields": [
@@ -70,9 +70,53 @@
         "process_or_recipe"
       ],
       "count": 1
+    },
+    {
+      "missing_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "count": 1
     }
   ],
   "enrichment_queue_top_50": [
+    {
+      "id": "ich-65575d07",
+      "element_name": "Samba",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 83,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 16,
+      "priority_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "categories": [
+        "Performing Arts"
+      ],
+      "country": "Brazil"
+    },
     {
       "id": "ich-13deaae9",
       "element_name": "Traditional Indigenous Medicine practices of Aquismón (San Luis Potosí, Mexico)",
@@ -107,43 +151,6 @@
         "Social Practices & Rituals"
       ],
       "country": "Mexico"
-    },
-    {
-      "id": "ich-492577ef",
-      "element_name": "Korean Jang-making Culture",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 89,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 6,
-      "enrichment_priority_score": 10,
-      "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Culinary Traditions",
-      "country": "South Korea"
     },
     {
       "id": "ich-9603bca3",
@@ -11810,9 +11817,7 @@
       "element_name": "Korean Jang-making Culture",
       "completion_status": "COMPLETE",
       "missing_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
       "field_status": {
         "element_name": "complete",
@@ -11827,19 +11832,19 @@
         "process_or_recipe": "complete",
         "materials_or_tools": "complete",
         "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
       },
-      "content_completeness_percent": 89,
+      "content_completeness_percent": 97,
       "evidence_coverage_percent": 100,
-      "evidence_url_count": 6,
-      "enrichment_priority_score": 10,
+      "evidence_url_count": 8,
+      "enrichment_priority_score": 3,
       "priority_fields": [
-        "province_or_region",
-        "drr_classification",
-        "hazard_categories"
+        "province_or_region"
       ],
-      "categories": "Culinary Traditions",
+      "categories": [
+        "Culinary Traditions"
+      ],
       "country": "South Korea"
     },
     {
@@ -14984,6 +14989,43 @@
         "Performing Arts"
       ],
       "country": "Hungary"
+    },
+    {
+      "id": "ich-65575d07",
+      "element_name": "Samba",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 83,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 16,
+      "priority_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "categories": [
+        "Performing Arts"
+      ],
+      "country": "Brazil"
     }
   ]
 }
