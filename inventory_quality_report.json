@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-29T02:10:35.097568+00:00",
-  "inventory_total": 382,
+  "generated_at": "2026-12-30T00:06:35.018876+00:00",
+  "inventory_total": 383,
   "completion_status_counts": {
     "COMPLETE": 367,
-    "INCOMPLETE": 15
+    "INCOMPLETE": 16
   },
   "missing_field_counts": {
     "drr_classification": 286,
     "hazard_categories": 286,
     "province_or_region": 26,
+    "materials_or_tools": 4,
     "coordinates": 3,
-    "materials_or_tools": 3,
-    "process_or_recipe": 2
+    "process_or_recipe": 3
   },
-  "average_content_completeness_percent": 94.42,
-  "average_evidence_coverage_percent": 96.34,
-  "records_with_gaps": 314,
+  "average_content_completeness_percent": 94.39,
+  "average_evidence_coverage_percent": 96.21,
+  "records_with_gaps": 315,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -46,6 +46,13 @@
     },
     {
       "missing_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "count": 2
+    },
+    {
+      "missing_fields": [
         "coordinates"
       ],
       "count": 1
@@ -68,13 +75,6 @@
     {
       "missing_fields": [
         "process_or_recipe"
-      ],
-      "count": 1
-    },
-    {
-      "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
       ],
       "count": 1
     }
@@ -116,6 +116,44 @@
         "Performing Arts"
       ],
       "country": "Brazil"
+    },
+    {
+      "id": "ich-60d3033b",
+      "element_name": "Ifugao Rice Rituals (Baki)",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 83,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 16,
+      "priority_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "categories": [
+        "Social Practices & Rituals",
+        "Oral Traditions"
+      ],
+      "country": "Philippines"
     },
     {
       "id": "ich-13deaae9",
@@ -1804,41 +1842,6 @@
       ],
       "categories": "Traditional Craftsmanship",
       "country": "South Korea"
-    },
-    {
-      "id": "ich-dbde646d",
-      "element_name": "Sangkhalok Ceramic Ware",
-      "completion_status": "COMPLETE",
-      "missing_fields": [
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "complete",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "complete",
-        "materials_or_tools": "complete",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "missing",
-        "hazard_categories": "missing"
-      },
-      "content_completeness_percent": 93,
-      "evidence_coverage_percent": 100,
-      "evidence_url_count": 7,
-      "enrichment_priority_score": 7,
-      "priority_fields": [
-        "drr_classification",
-        "hazard_categories"
-      ],
-      "categories": "Traditional Craftsmanship",
-      "country": "Thailand"
     }
   ],
   "records": [
@@ -15026,6 +15029,44 @@
         "Performing Arts"
       ],
       "country": "Brazil"
+    },
+    {
+      "id": "ich-60d3033b",
+      "element_name": "Ifugao Rice Rituals (Baki)",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 83,
+      "evidence_coverage_percent": 50,
+      "evidence_url_count": 2,
+      "enrichment_priority_score": 16,
+      "priority_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "categories": [
+        "Social Practices & Rituals",
+        "Oral Traditions"
+      ],
+      "country": "Philippines"
     }
   ]
 }
