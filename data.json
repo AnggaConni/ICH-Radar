@@ -71085,7 +71085,10 @@
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.irci.jp/jp/wp-content/uploads/sites/2/2025/05/ICHandSC_5_Martin.pdf&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
         "https://www.irci.jp/jp/wp-content/uploads/sites/2/2025/05/ICHandSC_5_Martin.pdf",
-        "https://www.irci.jp/wp_files/wp-content/uploads/2025/05/ICHandSC_5_Martin.pdf"
+        "https://www.irci.jp/wp_files/wp-content/uploads/2025/05/ICHandSC_5_Martin.pdf",
+        "https://ifugaoheritagegalleries.ss.ucla.edu/rice-rituals",
+        "https://ehrafworldcultures.yale.edu/cultures/oa19/documents/039",
+        "https://www.scribd.com/document/634113274/08-AGREEN-Report-March2021-Ifugao-Philippines"
       ],
       "scraped_at": "2026-12-30T00:06:10.576940Z",
       "location": {
@@ -71093,8 +71096,8 @@
         "provinces": [
           "Ifugao"
         ],
-        "lat": 16.87,
-        "lng": 121.22
+        "lat": 12.7503486,
+        "lng": 122.7312101
       },
       "resume_analisa": {
         "description": "Ifugao rice rituals form the core of the Baki indigenous religious system and traditional agricultural knowledge among the Ifugao people of the Cordillera terraces. Conducted by ritual specialists known as mumbaki, these ceremonies are intimately linked to each phase of the traditional rice cultivation cycle—including field preparation, planting, harvesting, and post-harvest thanksgiving. Transmitted orally through rigorous apprenticeship and kinship lineages, the rites invoke ancestral spirits and agricultural deities through intricate chants, prayers, and sacred sequences to ensure bountiful crops, community well-being, and harmony with the sacred terrace landscape.",
@@ -71103,7 +71106,7 @@
         "drr_category_valid": true,
         "drr_relevance_level": "Not Directly Related to DRR",
         "hazard_categories": [],
-        "drr_mechanism": null,
+        "drr_mechanism": "The rice rituals (Baki) are performed at key stages of the rice cultivation cycle to ensure successful planting, growth, and harvest. By reinforcing agricultural success and communal cooperation, they help maintain food security and livelihood stability, which indirectly enhances community resilience to climate‑related hazards such as drought or flood.",
         "gemini_tags": [
           "traditional agriculture",
           "indigenous knowledge",
@@ -71115,7 +71118,27 @@
         ],
         "drr_relevance": false
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "ritual_sequence",
+        "materials_and_tools": [
+          "first rice bundles (Lukya)",
+          "rice seeds (Panal/hopnak)",
+          "rice seedlings (Bolnat/Pingil)",
+          "food offerings for feast (Kulpi)",
+          "ritual objects for leaf‑growth ceremony (Hagophop)",
+          "protective offerings for pest control (Tagtag/dog‑al)",
+          "grain‑formation offerings (Paad)"
+        ],
+        "step_by_step": [
+          "Bringing out of the first rice bundles from the previous harvest (Lukya)",
+          "Sowing of rice seeds (Panal/hopnak)",
+          "Transplanting of rice seedlings (Bolnat/Pingil)",
+          "Feast after the transplanting of seedlings (Kulpi)",
+          "Ritual when rice plants grow new leaves (Hagophop)",
+          "Ritual for protection of rice from pests (Tagtag/dog‑al)",
+          "Ritual when rice plants form grains (Paad)"
+        ]
+      },
       "shared_heritage_detection": {
         "is_shared": true,
         "confidence_score": 0.75,
@@ -71201,17 +71224,150 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "SUCCESS",
+        "targeted_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "remaining_fields": [],
+        "checked_at": "2026-12-31T00:20:56.401702Z"
+      }
+    },
+    {
+      "id": "ich-dcc800c6",
+      "element_name": "Chud Thai: Knowledge, Craftsmanship and Practices of the Thai National Costume",
+      "categories": [
+        "Traditional Craftsmanship",
+        "Social Practices & Rituals"
+      ],
+      "categories_valid": true,
+      "category": "Traditional Craftsmanship",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.facebook.com/ditpkorea&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://www.facebook.com/ditpkorea"
+      ],
+      "scraped_at": "2026-12-31T00:21:19.214603Z",
+      "location": {
+        "country": "Thailand",
+        "provinces": [],
+        "lat": 14.8971921,
+        "lng": 100.83273
+      },
+      "resume_analisa": {
+        "description": "Chud Thai refers to the traditional national costume of Thailand, encompassing the specialized traditional knowledge, craftsmanship, and cultural customs of making, wearing, and preserving the ensemble across generations.",
+        "cultural_significance": "Chud Thai represents Thai cultural identity and royal legacy. Recognized as an intangible cultural heritage element, it embodies not only aesthetic design and textile craftsmanship, but also the traditional knowledge, values, and social practices associated with national attire across life-cycle events and ceremonial occasions.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "Chud Thai",
+          "Thai national costume",
+          "traditional knowledge and practices",
+          "craftsmanship",
+          "intangible cultural heritage"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": false,
+        "confidence_score": 0.0,
+        "related_elements": []
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-30T00:06:34.831516Z",
-    "total_ich_elements": 383,
+    "generated_at": "2026-12-31T00:21:43.618342Z",
+    "total_ich_elements": 384,
     "complete_records": 367,
-    "incomplete_records": 16,
+    "incomplete_records": 17,
     "categories_breakdown": {
-      "Traditional Craftsmanship": 136,
-      "Social Practices & Rituals": 112,
+      "Traditional Craftsmanship": 137,
+      "Social Practices & Rituals": 113,
       "Culinary Traditions": 71,
       "Performing Arts": 51,
       "Social Practices & Rituals | Performing Arts": 5,
