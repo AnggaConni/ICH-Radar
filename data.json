@@ -71251,7 +71251,11 @@
       "category_valid": true,
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.facebook.com/ditpkorea&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
-        "https://www.facebook.com/ditpkorea"
+        "https://www.facebook.com/ditpkorea",
+        "https://www.mfa.go.th/en/content/unescochudthai-eng?cate=5d5bcb4e15e39c306000683e&menu=5d5bd3cb15e39c306002a9ad",
+        "https://www.thailand.go.th/useful-information-detail/-chud-thai-knowledge-craftsmanship-and-practices-of-the-thai-national-costume-2",
+        "https://thailand.go.th/useful-information-detail/chud-thai-knowledge-craftsmanship-and-practices-of-the-thai-national-costume-exhibition",
+        "https://www.thaigov.go.th/en/news/171924"
       ],
       "scraped_at": "2026-12-31T00:21:19.214603Z",
       "location": {
@@ -71277,7 +71281,24 @@
         ],
         "drr_relevance": false
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "crafting_process",
+        "materials_and_tools": [
+          "handwoven silk or cotton textiles",
+          "embroidery threads",
+          "brocade weaving loom",
+          "needles",
+          "Sadung Khrueang Mai embroidery tools"
+        ],
+        "step_by_step": [
+          "Design concept based on royal court tradition",
+          "Selection of appropriate handwoven fabric from regional artisans",
+          "Weaving of silk or cotton textiles",
+          "Application of decorative embroidery techniques such as Sadung Khrueang Mai",
+          "Brocade weaving for ornamental elements",
+          "Tailoring and assembly of the costume components"
+        ]
+      },
       "shared_heritage_detection": {
         "is_shared": false,
         "confidence_score": 0.0,
@@ -71357,22 +71378,172 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "PARTIAL",
+        "targeted_fields": [
+          "province_or_region",
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "remaining_fields": [
+          "province_or_region"
+        ],
+        "checked_at": "2026-12-31T23:59:11.287604Z"
+      }
+    },
+    {
+      "id": "ich-2906c761",
+      "element_name": "Traditional Pastoral Culture of Southern Khorasan",
+      "categories": [
+        "Social Practices & Rituals",
+        "Oral Traditions"
+      ],
+      "categories_valid": true,
+      "category": "Social Practices & Rituals",
+      "category_valid": true,
+      "thumbnail_url": "https://api.microlink.io/?url=https%3A//pc.richt.ir/article-4-2638-fa.html&screenshot=true&meta=false&embed=screenshot.url",
+      "source_urls": [
+        "https://pc.richt.ir/article-4-2638-fa.html"
+      ],
+      "scraped_at": "2026-12-31T23:59:28.691170Z",
+      "location": {
+        "country": "Iran",
+        "provinces": [
+          "Razavi Khorasan",
+          "South Khorasan"
+        ],
+        "lat": 35.4795009,
+        "lng": 59.0237291
+      },
+      "resume_analisa": {
+        "description": "Traditional pastoral culture in Southern Khorasan encompasses an extensive complex of indigenous knowledge, skills, beliefs, oral literature, and customs developed around small-ruminant livestock farming. Practiced across districts such as Torbat-e Jam, Taybad, Bakharz, Saleh Abad, Qaen, and Ferdows, it governs livestock maintenance, shepherd lifestyles, livestock naming and classification according to age, color, and breed, milking, processing animal products, seasonal grazing, and associated ritual practices.",
+        "cultural_significance": "Beyond subsistence production, pastoralism in Southern Khorasan embodies a dynamic cultural system linking communities to their ecological landscape. The practice preserves rich dialectal vocabularies, folktales, shepherd songs, traditional proverbs, and local couplets (dobeiti) transmitted orally across generations through master-apprentice relationships between elder shepherds and community youth.",
+        "drr_category": "Not Directly Related to DRR",
+        "drr_category_valid": true,
+        "drr_relevance_level": "Not Directly Related to DRR",
+        "hazard_categories": [],
+        "drr_mechanism": null,
+        "gemini_tags": [
+          "Traditional Ecological Knowledge",
+          "Indigenous Pastoralism",
+          "Shepherd Culture",
+          "Southern Khorasan",
+          "Oral Literature"
+        ],
+        "drr_relevance": false
+      },
+      "resume_tata_cara": null,
+      "shared_heritage_detection": {
+        "is_shared": true,
+        "confidence_score": 0.85,
+        "related_elements": [
+          {
+            "country": "Afghanistan",
+            "element_name": "Traditional Pastoralism of Western Afghanistan",
+            "relationship_reason": "Shares identical ecological border zones, transhumance routes, and livestock-handling lore between Khorasan and western Afghan pastoralists."
+          },
+          {
+            "country": "Turkmenistan",
+            "element_name": "Turkmen Pastoralist Husbandry and Breeding Knowledge",
+            "relationship_reason": "Shares regional arid-steppe grazing methods, sheep breed classification systems, and oral pastoral lore."
+          }
+        ]
+      },
+      "completion_status": "INCOMPLETE",
+      "resource_enriched_at": null,
+      "resource_enrichment_attempted_at": null,
+      "resource_enrichment_status": "not_assessed",
+      "resource_mapping": {
+        "knowledge_resources": [],
+        "material_resources": [],
+        "human_resources": [],
+        "place_resources": [],
+        "institutional_resources": []
+      },
+      "value_chain": {
+        "production": [],
+        "products": [],
+        "services": [],
+        "experience": [],
+        "education": []
+      },
+      "opportunity_analysis": {
+        "livelihood_potential": 0,
+        "tourism_potential": 0,
+        "education_potential": 0,
+        "creative_industry_potential": 0,
+        "digital_potential": 0
+      },
+      "resource_mobilization": {
+        "public_sector": [],
+        "private_sector": [],
+        "academic": [],
+        "community": [],
+        "potential_funding": []
+      },
+      "opportunity_score_evidence": {
+        "livelihood_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "tourism_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "education_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "creative_industry_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        },
+        "digital_potential": {
+          "rationale": "",
+          "evidence_urls": [],
+          "evidence_status": "not_assessed"
+        }
+      },
+      "resource_intelligence_review": {
+        "schema_version": 2,
+        "status": "not_assessed",
+        "validation_status": "not_run",
+        "evidence_url_count": 0,
+        "evidence_item_count": 0,
+        "uncited_item_count": 0,
+        "invalid_evidence_url_count": 0,
+        "opportunity_scores_with_evidence": 0,
+        "opportunity_scores_without_evidence": 5,
+        "human_review_required": true,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "last_checked_at": null,
+        "last_error": null
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-31T00:21:43.618342Z",
-    "total_ich_elements": 384,
+    "generated_at": "2026-12-31T23:59:57.317137Z",
+    "total_ich_elements": 385,
     "complete_records": 367,
-    "incomplete_records": 17,
+    "incomplete_records": 18,
     "categories_breakdown": {
       "Traditional Craftsmanship": 137,
-      "Social Practices & Rituals": 113,
+      "Social Practices & Rituals": 114,
       "Culinary Traditions": 71,
       "Performing Arts": 51,
       "Social Practices & Rituals | Performing Arts": 5,
       "Oral Traditions | Performing Arts": 3,
-      "Oral Traditions": 48,
+      "Oral Traditions": 49,
       "Traditional Craftsmanship | Social Practices & Rituals | Culinary Traditions": 1,
       "Traditional Craftsmanship | Social Practices & Rituals": 3,
       "Social Practices & Rituals | Culinary Traditions": 1,

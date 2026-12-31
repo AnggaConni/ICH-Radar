@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T00:21:43.777331+00:00",
-  "inventory_total": 384,
+  "generated_at": "2026-12-31T23:59:57.451208+00:00",
+  "inventory_total": 385,
   "completion_status_counts": {
     "COMPLETE": 367,
-    "INCOMPLETE": 17
+    "INCOMPLETE": 18
   },
   "missing_field_counts": {
     "drr_classification": 286,
@@ -13,9 +13,9 @@
     "coordinates": 3,
     "process_or_recipe": 3
   },
-  "average_content_completeness_percent": 94.4,
-  "average_evidence_coverage_percent": 96.16,
-  "records_with_gaps": 315,
+  "average_content_completeness_percent": 94.41,
+  "average_evidence_coverage_percent": 96.17,
+  "records_with_gaps": 316,
   "gap_patterns_top_20": [
     {
       "missing_fields": [
@@ -28,7 +28,7 @@
       "missing_fields": [
         "province_or_region"
       ],
-      "count": 22
+      "count": 23
     },
     {
       "missing_fields": [
@@ -40,6 +40,13 @@
     },
     {
       "missing_fields": [
+        "materials_or_tools"
+      ],
+      "count": 2
+    },
+    {
+      "missing_fields": [
+        "process_or_recipe",
         "materials_or_tools"
       ],
       "count": 2
@@ -70,64 +77,9 @@
         "process_or_recipe"
       ],
       "count": 1
-    },
-    {
-      "missing_fields": [
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "count": 1
-    },
-    {
-      "missing_fields": [
-        "province_or_region",
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "count": 1
     }
   ],
   "enrichment_queue_top_50": [
-    {
-      "id": "ich-dcc800c6",
-      "element_name": "Chud Thai: Knowledge, Craftsmanship and Practices of the Thai National Costume",
-      "completion_status": "INCOMPLETE",
-      "missing_fields": [
-        "province_or_region",
-        "process_or_recipe",
-        "materials_or_tools"
-      ],
-      "field_status": {
-        "element_name": "complete",
-        "country": "complete",
-        "province_or_region": "missing",
-        "coordinates": "complete",
-        "categories": "complete",
-        "description": "complete",
-        "cultural_significance": "complete",
-        "source_urls": "complete",
-        "thumbnail": "complete",
-        "process_or_recipe": "missing",
-        "materials_or_tools": "missing",
-        "shared_heritage_metadata": "complete",
-        "drr_classification": "complete",
-        "hazard_categories": "complete"
-      },
-      "content_completeness_percent": 80,
-      "evidence_coverage_percent": 25,
-      "evidence_url_count": 1,
-      "enrichment_priority_score": 19,
-      "priority_fields": [
-        "process_or_recipe",
-        "materials_or_tools",
-        "province_or_region"
-      ],
-      "categories": [
-        "Traditional Craftsmanship",
-        "Social Practices & Rituals"
-      ],
-      "country": "Thailand"
-    },
     {
       "id": "ich-65575d07",
       "element_name": "Samba",
@@ -164,6 +116,44 @@
         "Performing Arts"
       ],
       "country": "Brazil"
+    },
+    {
+      "id": "ich-2906c761",
+      "element_name": "Traditional Pastoral Culture of Southern Khorasan",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "complete",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "missing",
+        "materials_or_tools": "missing",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 83,
+      "evidence_coverage_percent": 25,
+      "evidence_url_count": 1,
+      "enrichment_priority_score": 16,
+      "priority_fields": [
+        "process_or_recipe",
+        "materials_or_tools"
+      ],
+      "categories": [
+        "Social Practices & Rituals",
+        "Oral Traditions"
+      ],
+      "country": "Iran"
     },
     {
       "id": "ich-13deaae9",
@@ -15077,14 +15067,49 @@
       "element_name": "Chud Thai: Knowledge, Craftsmanship and Practices of the Thai National Costume",
       "completion_status": "INCOMPLETE",
       "missing_fields": [
-        "province_or_region",
+        "province_or_region"
+      ],
+      "field_status": {
+        "element_name": "complete",
+        "country": "complete",
+        "province_or_region": "missing",
+        "coordinates": "complete",
+        "categories": "complete",
+        "description": "complete",
+        "cultural_significance": "complete",
+        "source_urls": "complete",
+        "thumbnail": "complete",
+        "process_or_recipe": "complete",
+        "materials_or_tools": "complete",
+        "shared_heritage_metadata": "complete",
+        "drr_classification": "complete",
+        "hazard_categories": "complete"
+      },
+      "content_completeness_percent": 97,
+      "evidence_coverage_percent": 100,
+      "evidence_url_count": 5,
+      "enrichment_priority_score": 3,
+      "priority_fields": [
+        "province_or_region"
+      ],
+      "categories": [
+        "Traditional Craftsmanship",
+        "Social Practices & Rituals"
+      ],
+      "country": "Thailand"
+    },
+    {
+      "id": "ich-2906c761",
+      "element_name": "Traditional Pastoral Culture of Southern Khorasan",
+      "completion_status": "INCOMPLETE",
+      "missing_fields": [
         "process_or_recipe",
         "materials_or_tools"
       ],
       "field_status": {
         "element_name": "complete",
         "country": "complete",
-        "province_or_region": "missing",
+        "province_or_region": "complete",
         "coordinates": "complete",
         "categories": "complete",
         "description": "complete",
@@ -15097,20 +15122,19 @@
         "drr_classification": "complete",
         "hazard_categories": "complete"
       },
-      "content_completeness_percent": 80,
+      "content_completeness_percent": 83,
       "evidence_coverage_percent": 25,
       "evidence_url_count": 1,
-      "enrichment_priority_score": 19,
+      "enrichment_priority_score": 16,
       "priority_fields": [
         "process_or_recipe",
-        "materials_or_tools",
-        "province_or_region"
+        "materials_or_tools"
       ],
       "categories": [
-        "Traditional Craftsmanship",
-        "Social Practices & Rituals"
+        "Social Practices & Rituals",
+        "Oral Traditions"
       ],
-      "country": "Thailand"
+      "country": "Iran"
     }
   ]
 }
