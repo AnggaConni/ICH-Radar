@@ -71408,7 +71408,9 @@
       "category_valid": true,
       "thumbnail_url": "https://api.microlink.io/?url=https%3A//pc.richt.ir/article-4-2638-fa.html&screenshot=true&meta=false&embed=screenshot.url",
       "source_urls": [
-        "https://pc.richt.ir/article-4-2638-fa.html"
+        "https://pc.richt.ir/article-4-2638-fa.html",
+        "https://www.tehrantimes.com/news/523007/Culinary-tourism-an-overlooked-potential-of-South-Khorasan",
+        "https://www.youtube.com/watch?v=B2rgp0pIfpc"
       ],
       "scraped_at": "2026-12-31T23:59:28.691170Z",
       "location": {
@@ -71417,8 +71419,8 @@
           "Razavi Khorasan",
           "South Khorasan"
         ],
-        "lat": 35.4795009,
-        "lng": 59.0237291
+        "lat": 32.6475314,
+        "lng": 54.5643516
       },
       "resume_analisa": {
         "description": "Traditional pastoral culture in Southern Khorasan encompasses an extensive complex of indigenous knowledge, skills, beliefs, oral literature, and customs developed around small-ruminant livestock farming. Practiced across districts such as Torbat-e Jam, Taybad, Bakharz, Saleh Abad, Qaen, and Ferdows, it governs livestock maintenance, shepherd lifestyles, livestock naming and classification according to age, color, and breed, milking, processing animal products, seasonal grazing, and associated ritual practices.",
@@ -71437,7 +71439,37 @@
         ],
         "drr_relevance": false
       },
-      "resume_tata_cara": null,
+      "resume_tata_cara": {
+        "type": "culinary_recipe",
+        "materials_and_tools": [
+          "lentils",
+          "beans",
+          "local vegetables",
+          "meat",
+          "eggplant",
+          "curd (kashk)",
+          "lamb",
+          "chickpeas",
+          "white beans",
+          "onion",
+          "potatoes",
+          "tomatoes",
+          "dried lime",
+          "flour",
+          "water",
+          "cooking pot",
+          "stove"
+        ],
+        "step_by_step": [
+          "Gather all listed ingredients",
+          "Prepare legumes by soaking and boiling as needed",
+          "Chop vegetables and meat",
+          "Combine ingredients in a cooking pot",
+          "Add spices and dried lime",
+          "Simmer until flavors meld",
+          "Serve the dish according to local customs"
+        ]
+      },
       "shared_heritage_detection": {
         "is_shared": true,
         "confidence_score": 0.85,
@@ -71528,11 +71560,24 @@
         "reviewed_at": null,
         "last_checked_at": null,
         "last_error": null
+      },
+      "enrichment_quality": {
+        "status": "SUCCESS",
+        "targeted_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "filled_fields": [
+          "process_or_recipe",
+          "materials_or_tools"
+        ],
+        "remaining_fields": [],
+        "checked_at": "2027-01-02T00:29:34.155933Z"
       }
     }
   ],
   "summary": {
-    "generated_at": "2026-12-31T23:59:57.317137Z",
+    "generated_at": "2027-01-02T00:30:17.579434Z",
     "total_ich_elements": 385,
     "complete_records": 367,
     "incomplete_records": 18,
